@@ -1,5 +1,29 @@
 [
   {
+    "generatedAt": "2026-11-30T03:40:58.305Z",
+    "date": "2026-11-30",
+    "topic": "深層学習と学習",
+    "templateName": "neuro-ai-bridge",
+    "riskScore": 0,
+    "paperTitle": "Quantitative thalami volumetry in premature infants using cranial 3D ultrasound and automatic segmentation with deep learning approaches.",
+    "paperLink": "https://pubmed.ncbi.nlm.nih.gov/43106613/",
+    "formatted": "研究者もエンジニアも、この論文は必読です。\n\n脳科学とAI——その境界線が消えつつある。\n\n深層学習と学習に関する本研究が、\n両分野を橋渡しする決定的な知見を示しています。\n\n🔬 深層学習 × 学習 × 畳み込みニューラルネットワーク(CNN) × Transformer\n\n📊 注目すべきデータ：\n→ For the first time, this study tests automatic thalamic segmentation in cranial three-dimensional ultrasound (cUS-3D) using supervised learning of two convolutional neural...\n\n注目すべきは、\n脳の情報処理原理と\n最新のAIアルゴリズムの間に\n驚くほどの類似性が見られること。\n\nニューロAI・計算論の知見が\n次世代の計算モデルを設計するヒントになる。\nこの研究はその仮説を強力に支持しています。\n\n神経科学者とAIエンジニア、\n今こそ対話が必要な時です。\n\n📄 Quantitative thalami volumetry in premature infants using cranial 3D ultrasound and automatic segmentation with deep learning approaches.\n🔗 https://pubmed.ncbi.nlm.nih.gov/43106613/\n\n---\n\nあなたの分野から見て、この知見はどう映りますか？\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #NeuroAI #認知科学",
+    "summaryJP": "深層学習と学習 — 脳科学とAIをつなぐ研究（ニューロAI・計算論）",
+    "paperAuthors": "Philippe Quetin, Khac-Lan Nguyen, Matthieu Martin, Eduardo Davila, Flora Estermann, Marilyne Grinand",
+    "publishedDate": "2026-11-28",
+    "paperId": "43106613",
+    "paperSource": "pubmed",
+    "themeArea": "ニューロAI・計算論",
+    "jpKeywords": [
+      "深層学習",
+      "学習",
+      "畳み込みニューラルネットワーク(CNN)",
+      "Transformer"
+    ],
+    "abstractExcerpt": "Brain abnormalities responsible for neurodevelopmental disorders in premature infants combine destructive lesions and developmental abnormalities that restrict brain growth. Automatic magnetic resonance imaging segmentation methods can…",
+    "figureUrls": []
+  },
+  {
     "generatedAt": "2026-11-29T03:13:30.088Z",
     "date": "2026-11-29",
     "topic": "学習と強化学習",
@@ -1222,27 +1246,6 @@
       "コネクトーム"
     ],
     "abstractExcerpt": "Minor hallucinations (MHs) affect up to 40% of patients with Parkinson's disease (PD) and are early indicators of cognitive decline. Unlike previous group-level studies, connectome-based brain fingerprinting enables the capture of…",
-    "figureUrls": []
-  },
-  {
-    "generatedAt": "2026-10-11T01:13:16.450Z",
-    "date": "2026-10-11",
-    "topic": "注意機構",
-    "templateName": "three-insights",
-    "riskScore": 0,
-    "paperTitle": "STSC-GNN: A sequence-derived topology-aware graph neural network for solvent-conditioned prediction of peptide structural composition.",
-    "paperLink": "https://pubmed.ncbi.nlm.nih.gov/42854309/",
-    "formatted": "研究者もエンジニアも、この論文は必読です。\n\nこの研究から得られる3つの重要な示唆。\n\n注意機構の最新成果を整理しました。\n\n🔬 注意機構\n\n📊 注目すべきデータ：\n→ Three graph neural network backbones, GCN, GAT, and GIN, were evaluated on the Test set using MAE and Accuracy at a tolerance of 0.10, with performance assessed across five...\n→ GIN achieved the lowest Test MAE and highest Test Accuracy among the evaluated STSC-GNN variants on the independent Test set, with an MAE of 0.0977&#x202f;&#xb1;&#x202f;0.0005 and...\n\n①【方法論の革新】\nこの研究が採用したアプローチ自体が、\n神経デコーディングの今後の標準になり得る。\n\n②【分野横断の波及効果】\n神経科学に留まらず、\nAI設計やデータサイエンスへの応用可能性が高い。\n\n③【未解決の問い】\nこの成果が新たに投げかける問いにも注目すべき。\n次のブレイクスルーの種はここにある。\n\n📄 STSC-GNN: A sequence-derived topology-aware graph neural network for solvent-conditioned prediction of peptide structural composition.\n🔗 https://pubmed.ncbi.nlm.nih.gov/42854309/\n\n---\n\nこの研究の次の展開、あなたはどう予測しますか？\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #認知科学 #BCI",
-    "summaryJP": "注意機構 — 注目すべき3つの示唆（神経デコーディング）",
-    "paperAuthors": "Hasnain Ali",
-    "publishedDate": "2026-10-09",
-    "paperId": "42854309",
-    "paperSource": "pubmed",
-    "themeArea": "神経デコーディング",
-    "jpKeywords": [
-      "注意機構"
-    ],
-    "abstractExcerpt": "Peptide structural composition is strongly influenced by the surrounding solvent environment, making environment-dependent structural prediction important for understanding peptide conformational behavior and structural plasticity.…",
     "figureUrls": []
   }
 ]

@@ -1,23 +1,24 @@
 {
-  "generatedAt": "2026-11-29T03:13:30.088Z",
-  "date": "2026-11-29",
-  "topic": "学習と強化学習",
-  "templateName": "future-vision",
+  "generatedAt": "2026-11-30T03:40:58.305Z",
+  "date": "2026-11-30",
+  "topic": "深層学習と学習",
+  "templateName": "neuro-ai-bridge",
   "riskScore": 0,
-  "paperTitle": "Co-adaptive learning and domain adaptation bridge the translational gap in neuroprosthetic control: a review.",
-  "paperLink": "https://pubmed.ncbi.nlm.nih.gov/43105299/",
-  "formatted": "10年後「あの論文が転換点だった」と言われるかもしれない。\n\n2030年の脳科学は、今とは全く違う風景になる。\n\nその布石の一つが、\n学習と強化学習の最新研究です。\n\n🔬 学習 × 強化学習 × クローズドループ制御\n\n📊 注目すべきデータ：\n→ This integrated approach may help reduce long-term prosthetic device abandonment and advance accessible, robust assistive neurotechnology for clinical populations worldwide.\n\nこの研究が切り開く可能性：\n\n→ より精密なAIアーキテクチャの設計\n→ 神経疾患の早期診断・介入戦略\n→ ヒトの認知能力の理解と拡張\n\n基礎研究の一報が、\nこれだけの応用可能性を秘めている。\n\n研究者もエンジニアも、この流れは見逃せません。\n\n📄 Co-adaptive learning and domain adaptation bridge the translational gap in neuroprosthetic control: a review.\n🔗 https://pubmed.ncbi.nlm.nih.gov/43105299/\n\n---\n\nあなたの分野から見て、この知見はどう映りますか？\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #ニューロテック #BrainComputerInterface",
-  "summaryJP": "学習と強化学習 — 次世代へ続く布石（BCI・ニューラルインターフェース）",
-  "paperAuthors": "Ishika K Kanakath",
+  "paperTitle": "Quantitative thalami volumetry in premature infants using cranial 3D ultrasound and automatic segmentation with deep learning approaches.",
+  "paperLink": "https://pubmed.ncbi.nlm.nih.gov/43106613/",
+  "formatted": "研究者もエンジニアも、この論文は必読です。\n\n脳科学とAI——その境界線が消えつつある。\n\n深層学習と学習に関する本研究が、\n両分野を橋渡しする決定的な知見を示しています。\n\n🔬 深層学習 × 学習 × 畳み込みニューラルネットワーク(CNN) × Transformer\n\n📊 注目すべきデータ：\n→ For the first time, this study tests automatic thalamic segmentation in cranial three-dimensional ultrasound (cUS-3D) using supervised learning of two convolutional neural...\n\n注目すべきは、\n脳の情報処理原理と\n最新のAIアルゴリズムの間に\n驚くほどの類似性が見られること。\n\nニューロAI・計算論の知見が\n次世代の計算モデルを設計するヒントになる。\nこの研究はその仮説を強力に支持しています。\n\n神経科学者とAIエンジニア、\n今こそ対話が必要な時です。\n\n📄 Quantitative thalami volumetry in premature infants using cranial 3D ultrasound and automatic segmentation with deep learning approaches.\n🔗 https://pubmed.ncbi.nlm.nih.gov/43106613/\n\n---\n\nあなたの分野から見て、この知見はどう映りますか？\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #NeuroAI #認知科学",
+  "summaryJP": "深層学習と学習 — 脳科学とAIをつなぐ研究（ニューロAI・計算論）",
+  "paperAuthors": "Philippe Quetin, Khac-Lan Nguyen, Matthieu Martin, Eduardo Davila, Flora Estermann, Marilyne Grinand",
   "publishedDate": "2026-11-28",
-  "paperId": "43105299",
+  "paperId": "43106613",
   "paperSource": "pubmed",
-  "themeArea": "BCI・ニューラルインターフェース",
+  "themeArea": "ニューロAI・計算論",
   "jpKeywords": [
+    "深層学習",
     "学習",
-    "強化学習",
-    "クローズドループ制御"
+    "畳み込みニューラルネットワーク(CNN)",
+    "Transformer"
   ],
-  "abstractExcerpt": "Myoelectric and neural prosthetic devices frequently fail in daily clinical use despite laboratory success, a persistent translational gap driven by domain shift, the non-stationary nature of biological signals arising from neural…",
+  "abstractExcerpt": "Brain abnormalities responsible for neurodevelopmental disorders in premature infants combine destructive lesions and developmental abnormalities that restrict brain growth. Automatic magnetic resonance imaging segmentation methods can…",
   "figureUrls": []
 }
