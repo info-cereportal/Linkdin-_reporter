@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T11:09:42.415Z",
+  "generatedAt": "2026-12-02T17:48:39.968Z",
   "schemaVersion": 1,
   "categories": {
     "papers": {
@@ -8,52 +8,52 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "Evaluating Neural Data Tokenizers: A Framework for Assessing Learned Representations of Spiking Activity",
-          "url": "https://arxiv.org/abs/2611.38540",
-          "publishedDate": "Tue, 01 Dec 2026 00:00:00 -0500",
+          "title": "Identifying direction and temporal weighting in predictive cognitive maps",
+          "url": "https://arxiv.org/abs/2612.00566",
+          "publishedDate": "Wed, 02 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Foundation models of brain activity aim to learn representations from large-scale neural recordings that generalize across sessions, subjects, species, and downstream tasks. Transformer-based models have emerged as a promising architecture…",
-          "authors": "Federico D'Agostino, Alex Gilbert, Susanne Keller, Jaivardhan Kapoor, Nicolas Reategui, Vedang Lad, Matthias Kuemmerer, Jai Bhagat, Emin Orhan, Hasan A. Bedel, Nikos Karantzas, Fabian H. Sinz, Surya Ganguli, Jakob H. Macke, Alexander S. Ecker, Katrin Franke, Sophia Sanborn, Matthias Bethge, Andreas S. Tolias, Konstantin F. Willeke"
+          "summary": "The successor representation (SR) describes a current state through discounted occupancy of future states. Interpreting neural data in these terms requires identifying both temporal direction and temporal weighting. We examine which…",
+          "authors": "Yongzhang Ji"
         },
         {
-          "title": "Curved geometry of collective neural activity across the mouse brain",
-          "url": "https://arxiv.org/abs/2611.38947",
-          "publishedDate": "Tue, 01 Dec 2026 00:00:00 -0500",
+          "title": "Modeling Human Highway-Merging Decisions as Gaze-Dependent Evidence Accumulation",
+          "url": "https://arxiv.org/abs/2612.00592",
+          "publishedDate": "Wed, 02 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Neural populations exhibit statistical structure beyond firing rates and pairwise correlations, yet how its higher-order dependencies vary across brain regions remains unknown. We model this structure using curved neural networks, in which…",
-          "authors": "Pablo A. Morales, Théo Marchal, Hideaki Shimazaki"
+          "summary": "Models of human driver behavior support the development and testing of advanced driver assistance and automated driving systems, from interaction-aware planning to safety validation in simulation. Drift-diffusion models (DDMs), which…",
+          "authors": "Muhammad Akmal Mohammed Zaffir, Takahiro Wada, Arkady Zgonnikov"
         },
         {
-          "title": "Minimum Energy Principle for Dynamic Brain Network Interactions",
-          "url": "https://arxiv.org/abs/2611.39115",
-          "publishedDate": "Tue, 01 Dec 2026 00:00:00 -0500",
+          "title": "Designing for Sonic Beauty: Event-Conserving Sonification through Harmonic Optimization",
+          "url": "https://arxiv.org/abs/2612.00852",
+          "publishedDate": "Wed, 02 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Traditional network models, such as Granger causality and structural equation modeling, do not explicitly isolate the cyclic interactions present in dynamic brain networks. We introduce a new network framework grounded in the minimum…",
-          "authors": "Moo K. Chung, Anass B El-Yaagoubi, Anqi Qiu, Hernando Ombao"
+          "summary": "Can the event rhythms of everyday life and nature become sounds that people find beautiful? To demonstrate how mathematical sound design can enhance the aesthetic appeal of event-based sonification, I propose event-conserving harmonic…",
+          "authors": "Yuji Ikegaya"
         },
         {
-          "title": "Global Response Normalization in CTNet for Cross-Session Motor Imagery EEG",
-          "url": "https://arxiv.org/abs/2611.39636",
-          "publishedDate": "Tue, 01 Dec 2026 00:00:00 -0500",
+          "title": "Communicative goals shape the survival of linguistic diversity under social contact",
+          "url": "https://arxiv.org/abs/2612.01160",
+          "publishedDate": "Wed, 02 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Global response normalization (GRN) adjusts feature gains for each trial. We test this mechanism in cross-session motor imagery EEG decoding with CTNet. Prespecified comparisons pair training across five seeds, and an affine bridge…",
-          "authors": "Chi-Sheng Chen, Yuun-Wen Chen"
+          "summary": "When communities come into contact, their ways of speaking often become more similar. Yet sometimes, differences between groups persist. Why does this happen? These contrasting outcomes may reflect two basic motivations for using language:…",
+          "authors": "Alicia M. Chen, Rebecca Saxe, Robert D. Hawkins"
         },
         {
-          "title": "Absent from the Brain or Absent from the Recording? Why Reverse Predictivity Alone Cannot Tell",
-          "url": "https://arxiv.org/abs/2611.40116",
-          "publishedDate": "Tue, 01 Dec 2026 00:00:00 -0500",
+          "title": "Noema: Toward a Digital Visual Brain with One Promptable Model",
+          "url": "https://arxiv.org/abs/2612.01183",
+          "publishedDate": "Wed, 02 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Comparing neural networks and the brain focuses on how accurately the model can predict recorded brain activity. Recent research on reverse predictivity reverses this question, treating model units that brain activity fails to predict as…",
-          "authors": "Xin Zhang, Hanyao Zeng, Victor S. Sheng"
+          "summary": "Models of the human brain are typically built and evaluated for individual goals: predicting measured responses to stimuli, decoding perceptual content, or completing a pattern of activity given partial input. However, a true model of the…",
+          "authors": "Yanchen Wang, Yunlong Xu, Josh Wilson, Ruohan Zhang, Joy Hsu, Ehsan Adeli"
         },
         {
-          "title": "Reproducible Recurrent Patterns in Resting-State Brain Networks",
-          "url": "https://arxiv.org/abs/2611.40171",
-          "publishedDate": "Tue, 01 Dec 2026 00:00:00 -0500",
+          "title": "BACE: Behavior-Adaptive Connectivity Estimation from Multi-Region Neural Recordings",
+          "url": "https://arxiv.org/abs/2510.20831",
+          "publishedDate": "Wed, 02 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Spontaneous brain activity at rest exhibits structured relationships across regions and time. Whether its recurrent interactions carry a reproducible signature, rather than apparent recurrence arising from sampling and measurement noise,…",
-          "authors": "Moo K. Chung"
+          "summary": "Understanding how distributed brain regions coordinate during behavior requires models that are both predictive and interpretable. We introduce Behavior-Adaptive Connectivity Estimation (BACE), an end-to-end framework for learning…",
+          "authors": "Mehrnaz Asadi, Sina Javadzadeh, Rahil Soroushmojdehi, S. Alireza Seyyed Mousavi, Terence D. Sanger"
         }
       ]
     },
@@ -63,7 +63,31 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "Their loved one changed, and they didn’t know why. A chance meeting at a bar gave them closure",
+          "title": "Bipartisan group of lawmakers oppose Medicare pay cut for doctors",
+          "url": "https://www.statnews.com/2026/12/02/health-news-bipartisan-lawmakers-oppose-medicare-pay-cut-for-doctors/?utm_campaign=rss",
+          "publishedDate": "Wed, 02 Dec 2026 12:55:43 +0000",
+          "source": "statnews.com",
+          "summary": "A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT.",
+          "authors": "Theresa Gaffney and Daniel Payne"
+        },
+        {
+          "title": "Dengue fever infections have jumped since 2000, new report shows",
+          "url": "https://www.statnews.com/2026/12/01/dengue-fever-infections-increase-climate-change-urbanization-lancet/?utm_campaign=rss",
+          "publishedDate": "Tue, 01 Dec 2026 23:30:00 +0000",
+          "source": "statnews.com",
+          "summary": "The viral infection dengue is spreading more rapidly — and widely — as the world warms and urbanizes, a worrisome trend.",
+          "authors": "Lenny Bernstein"
+        },
+        {
+          "title": "STAT+: A profile of Judy Faulkner, and a new FDA leader",
+          "url": "https://www.statnews.com/2026/12/01/judy-faulkner-epic-systems-profile-sara-brenner-fda-acting-commissioner-dc-diagnosis/?utm_campaign=rss",
+          "publishedDate": "Tue, 01 Dec 2026 15:27:42 +0000",
+          "source": "statnews.com",
+          "summary": "RFK Jr. taps a new team to lead the FDA, and a deep dive on the CEO of Epic Systems.",
+          "authors": "John Wilkerson"
+        },
+        {
+          "title": "STAT+: Their loved one changed, and they didn’t know why. A chance meeting at a bar gave them closure",
           "url": "https://www.statnews.com/2026/12/01/cte-study-boston-university-diagnosis-living-people/?utm_campaign=rss",
           "publishedDate": "Tue, 01 Dec 2026 09:30:00 +0000",
           "source": "statnews.com",
@@ -85,30 +109,6 @@
           "source": "statnews.com",
           "summary": "At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation.",
           "authors": "Associated Press"
-        },
-        {
-          "title": "Why it&#8217;s harder than ever to see a primary care doctor",
-          "url": "https://www.statnews.com/2026/11/30/health-news-why-its-so-hard-to-see-a-primary-care-doctor/?utm_campaign=rss",
-          "publishedDate": "Mon, 30 Nov 2026 13:18:30 +0000",
-          "source": "statnews.com",
-          "summary": "Why primary care is such a mess in the United States, even when \"everything is on your side\":",
-          "authors": "Amanda Erickson"
-        },
-        {
-          "title": "The stories we’re grateful for this year",
-          "url": "https://www.statnews.com/2026/11/27/favorite-stat-stories-health-news-morning-rounds/?utm_campaign=rss",
-          "publishedDate": "Fri, 27 Nov 2026 15:49:05 +0000",
-          "source": "statnews.com",
-          "summary": "STAT staffers have put together a list of the stories we’re thankful for this year — check out our favorites.",
-          "authors": "O. Rose Broderick"
-        },
-        {
-          "title": "Pregnancy is the &#8216;perfect storm&#8217; for eating disorders, but doctors keep missing them",
-          "url": "https://www.statnews.com/2026/11/27/pregnancy-eating-disorders-expanded-doctor-screening-needed/?utm_campaign=rss",
-          "publishedDate": "Fri, 27 Nov 2026 09:30:00 +0000",
-          "source": "statnews.com",
-          "summary": "Many women struggle with eating disorders before and after childbirth, but they often slip through the cracks of the U.S. health care system.",
-          "authors": "Gabriela Galvin"
         }
       ]
     },
@@ -118,51 +118,51 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "Revolutionary multi-organ chip reveals how cancer spreads through the human body",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261128193137.htm",
-          "publishedDate": "Mon, 30 Nov 2026 19:56:43 EST",
+          "title": "AI reveals why deadly brain cancer may be so difficult to stop",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
+          "publishedDate": "Wed, 02 Dec 2026 07:25:20 EST",
           "source": "sciencedaily.com",
-          "summary": "Scientists at Columbia University have developed a groundbreaking multi-organ chip that recreates how cancer spreads through the bloodstream and invades distant organs. Using miniature human bone and lung tissues connected by a simulated…",
+          "summary": "A new AI-powered technology reveals how aggressive brain cancer cells change their shape and movement as they invade healthy tissue and respond to treatment. The findings could help scientists develop more effective ways to stop…",
           "authors": ""
         },
         {
-          "title": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA",
-          "url": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/?utm_campaign=rss",
-          "publishedDate": "Tue, 01 Dec 2026 00:37:14 +0000",
+          "title": "Ultra-processed foods may change your brain in just two weeks",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261128193123.htm",
+          "publishedDate": "Wed, 02 Dec 2026 07:13:08 EST",
+          "source": "sciencedaily.com",
+          "summary": "Just two weeks of eating ultraprocessed foods may alter how young adults’ brains respond to rewarding foods. Researchers found changes in a brain region involved in reward and self-control among participants aged 18 to 21, who also ate…",
+          "authors": ""
+        },
+        {
+          "title": "A common vitamin could help fight fatty liver disease at its roots",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130220647.htm",
+          "publishedDate": "Wed, 02 Dec 2026 05:58:12 EST",
+          "source": "sciencedaily.com",
+          "summary": "Researchers have identified a hidden genetic driver of fatty liver disease and discovered that a familiar vitamin may help counteract it. A small RNA molecule called miR-93 disrupts healthy liver metabolism, triggering fat accumulation,…",
+          "authors": ""
+        },
+        {
+          "title": "STAT+: How Shaq’s company piggybacked onto a $16 million Medicaid contract",
+          "url": "https://www.statnews.com/2026/12/02/how-states-use-piggyback-contracts-medicaid-work-rules/?utm_campaign=rss",
+          "publishedDate": "Wed, 02 Dec 2026 09:30:00 +0000",
           "source": "statnews.com",
-          "summary": "Sara Brenner has been appointed as acting head of the Food and Drug Administration, health secretary Robert F. Kennedy Jr. announced Monday night",
-          "authors": "Margaret Manto"
+          "summary": "States are bypassing standard bidding practices and using piggyback contracts in their race to develop new compliance systems for Medicaid work.",
+          "authors": "Samantha Liss — KFF Health News"
         },
         {
-          "title": "One of the most widely used food additives may trigger gut inflammation",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261128014312.htm",
-          "publishedDate": "Mon, 30 Nov 2026 18:22:26 EST",
+          "title": "Popular artificial sweetener contains a chemical that can break apart human DNA",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm",
+          "publishedDate": "Wed, 02 Dec 2026 04:02:11 EST",
           "source": "sciencedaily.com",
-          "summary": "A common food additive found in countless everyday products may have a troubling effect on gut health. Scientists discovered that prolonged xanthan gum consumption in rats triggered colon inflammation, disrupted gut bacteria, and weakened…",
+          "summary": "A chemical found in the popular artificial sweetener sucralose and produced during its digestion can damage DNA in human cells, laboratory experiments reveal. Researchers also uncovered concerning effects on gut health and gene activity,…",
           "authors": ""
         },
         {
-          "title": "STAT+: Medicare Advantage threats, and ‘shocking’ employer costs",
-          "url": "https://www.statnews.com/2026/11/30/medicare-advantage-2027-outlook-unitedhealth-optum-new-york-clinics/?utm_campaign=rss",
-          "publishedDate": "Mon, 30 Nov 2026 18:07:18 +0000",
-          "source": "statnews.com",
-          "summary": "A Medicare Advantage vibe check, and UnitedHealth faces questions about clinic plans.",
-          "authors": "Bob Herman"
-        },
-        {
-          "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
-          "publishedDate": "Mon, 30 Nov 2026 07:34:53 EST",
+          "title": "This common treatment for achilles tendon pain is no better than a placebo",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261128193131.htm",
+          "publishedDate": "Tue, 01 Dec 2026 22:55:12 EST",
           "source": "sciencedaily.com",
-          "summary": "New research challenges a Nobel Prize-winning understanding of hearing, revealing that low-frequency sounds trigger synchronized vibrations across distant regions of the inner ear. The discovery could transform scientists’ understanding of…",
-          "authors": ""
-        },
-        {
-          "title": "Vitamin B12 may be far more important for healthy aging than we thought",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261130004236.htm",
-          "publishedDate": "Mon, 30 Nov 2026 06:56:34 EST",
-          "source": "sciencedaily.com",
-          "summary": "Scientists at Cornell University have uncovered previously unknown roles of vitamin B12 that could have significant implications for metabolism, muscle health, and aging. Their research reveals that B12 deficiency disrupts energy…",
+          "summary": "A new clinical trial suggests that popular injections for persistent Achilles tendon pain may offer far less benefit than previously hoped. Researchers found no meaningful improvement in pain or disability compared with a placebo treatment…",
           "authors": ""
         }
       ]
@@ -173,52 +173,52 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "SPARC: Task-Free Class-Incremental Learning for Deep Spiking Neural Networks under a Local Rule",
-          "url": "https://arxiv.org/abs/2611.38823",
-          "publishedDate": "Tue, 01 Dec 2026 00:00:00 -0500",
+          "title": "Retrieving the Union of Tied Memories: From Binary Rules to Bistable Networks and Analog Circuits",
+          "url": "https://arxiv.org/abs/2612.00248",
+          "publishedDate": "Wed, 02 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "On-device continual learning in deep SNNs must address catastrophic forgetting while relying on neuromorphic-compatible local learning rules. We present SPARC, a task-free class-incremental framework that combines one-bit latent replay…",
-          "authors": "Lorenzo Capuano, Alessio Caviglia, Filippo Marostica, Alessandro Savino, Stefano Di Carlo"
+          "summary": "When a cue matches several stored memories equally well, a content-addressable memory must either choose among them or keep them all. We use these ties as a probe of retrieval dynamics, comparing how (i) binary, (ii) continuous, and (iii)…",
+          "authors": "Ryan C. Cerauli, P. Myles Eugenio, Anthony F. Beavers"
         },
         {
-          "title": "SpikeToken: Learning Subword Vocabularies and Tokenizing Bytes with Spiking Networks",
-          "url": "https://arxiv.org/abs/2611.39140",
-          "publishedDate": "Tue, 01 Dec 2026 00:00:00 -0500",
+          "title": "The Long, Winding and Dark Road to Symbolic Recovery: Are We Selecting in the Right Direction?",
+          "url": "https://arxiv.org/abs/2612.00395",
+          "publishedDate": "Wed, 02 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Neuromorphic language models have recently garnered attention as a way to improve the efficiency of generative language modeling. These models require tokenization algorithms to convert incoming bytes to tokens; however, most use…",
-          "authors": "Dalton Diez, James Ghawaly Jr"
+          "summary": "Symbolic Regression (SR) is one of the most widely used applications of Genetic Programming (GP), able to find human-interpretable, closed-form equation models starting from training data. Modern SR algorithms typically deliver several…",
+          "authors": "Anna V. Kononova, Gabriel Kronberger, Fabricio Olivetti de França, Julia Reuter, Alberto Tonda, Christine Zarges"
         },
         {
-          "title": "SpikeBill: An Open Cost Simulator for Large Spiking Neural Networks on Multi-Chip Neuromorphic Systems",
-          "url": "https://arxiv.org/abs/2611.39354",
-          "publishedDate": "Tue, 01 Dec 2026 00:00:00 -0500",
+          "title": "Think Again: Self-challenging Interventions for Autonomous ML Research",
+          "url": "https://arxiv.org/abs/2612.01040",
+          "publishedDate": "Wed, 02 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Spiking neural network (SNN) papers report energy as operation counts times 45 nm per-operation energies, which leaves out weight-memory reads, spike routing, step synchronisation and static power. We present SpikeBill, an open simulator…",
-          "authors": "Hyunseok Oh, Youngki Lee"
+          "summary": "Autonomous machine learning research agents can become stuck making small local changes rather than exploring new architectures. We introduce Think Again, a research harness that periodically asks agents to challenge a central assumption…",
+          "authors": "Utshaho Gupta, Andrew Ma, Tanvir Bhathal"
         },
         {
-          "title": "Automatic Generation of Multi-Objective Optimization Benchmark Problems via Evolutionary Algorithms and Large Language Models",
-          "url": "https://arxiv.org/abs/2611.40474",
-          "publishedDate": "Tue, 01 Dec 2026 00:00:00 -0500",
+          "title": "FinchGE: A Modular Python Library for Grammatical Evolution",
+          "url": "https://arxiv.org/abs/2612.01412",
+          "publishedDate": "Wed, 02 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "This study proposes a method that integrates large language models (LLMs) with evolutionary algorithms to automatically generate multi-objective optimization benchmark problems. Existing mathematically defined benchmark problems often lack…",
-          "authors": "Koki Onomura, Yuto Araki, Yuhiro Ono, Tomohiro Harada"
+          "summary": "Grammatical Evolution (GE) is an evolutionary algorithm that uses context-free grammars to map genotypes to well-structured solution phenotypes. Although GE is widely adopted in evolutionary computing research, the lack of sufficient…",
+          "authors": "Sudarshan Pant, Michael O'Neill"
         },
         {
-          "title": "Multi-Objective Multi-Agent Path Finding Based on Two-Stage Evolutionary Algorithms",
-          "url": "https://arxiv.org/abs/2611.40491",
-          "publishedDate": "Tue, 01 Dec 2026 00:00:00 -0500",
+          "title": "Spike-SFT: Selective Parameter Enhancement and Fusion for Efficient Spiking Neural Networks",
+          "url": "https://arxiv.org/abs/2612.01617",
+          "publishedDate": "Wed, 02 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Multi-agent path finding (MAPF) is a critical problem in applications such as warehouse automation and autonomous driving. In real-world settings, multiple conflicting objectives, such as minimizing path length and ensuring safety, often…",
-          "authors": "Haruto Ando, Yoshiki Nogata, Tomohiro Harada, Fumito Uwano"
+          "summary": "Spiking Neural Networks (SNNs) promise energy-efficient inference, but adapting large pre-trained SNNs to new tasks is expensive because BPTT memory and runtime scale with the number of simulation steps T. We observe that weights in…",
+          "authors": "Xiubo Liang, Jinxing Han, Hongyi Duan, Zhenxing Li, Yuke Li, Haoqi Zhu, Yu Zhao, Hongzhi Wang"
         },
         {
-          "title": "What must be built in? Small spiking networks learning $4\\times4$ Sudoku across levels of skill encapsulation",
-          "url": "https://arxiv.org/abs/2611.41343",
-          "publishedDate": "Tue, 01 Dec 2026 00:00:00 -0500",
+          "title": "NeuroInk: Retinomorphic Spiking Sequence Modeling for Handwritten Text Recognition",
+          "url": "https://arxiv.org/abs/2612.01648",
+          "publishedDate": "Wed, 02 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Hand-wired spiking networks can solve Sudoku, but their constraints are designed, not learned. We ask how much of a solver must be built in before a small spiking network can learn the rest. In $4\\times4$ Sudoku every uniquely solvable…",
-          "authors": "Shuyao Gao (aSSIST University, Seoul, South Korea), Minghao Huang (aSSIST University, Seoul, South Korea)"
+          "summary": "Static-input Spiking Neural Networks (SNNs) commonly create temporal dynamics by repeating the same image over multiple timesteps. For handwritten text recognition, however, this convention is input-redundant: the image contains no native…",
+          "authors": "Xiubo Liang, Jinxing Han, Hongyi Duan, Qizhen Jiang, Yuke Li, Haoqi Zhu, Yu Zhao, Hongzhi Wang"
         }
       ]
     },
@@ -228,20 +228,20 @@
       "itemCount": 2,
       "items": [
         {
-          "title": "EdgeWizard: Motion-Resilient EEG Wearable with On-Device Processing",
-          "url": "https://arxiv.org/abs/2611.40625",
-          "publishedDate": "Tue, 01 Dec 2026 00:00:00 -0500",
+          "title": "A 65 nm Sleep Monitoring IC with Integrated Multi-Modal Neural Interface and Mixed-Precision Deep Learning Accelerator",
+          "url": "https://arxiv.org/abs/2612.01100",
+          "publishedDate": "Wed, 02 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Existing EEG systems struggle with degraded signal fidelity under motion and limited responsiveness due to latency and power constraints of tethered processing - limiting their use in real-world Brain-Computer Interface (BCI) applications.…",
-          "authors": "Teck Lun Goh, Rohan Juneja, Vishruti Ranjan, Tulika Mitra, Li-Shiuan Peh"
+          "summary": "Sleep modulation has shown promise for treating sleep disorders and enhancing memory consolidation, motivating low-power wearable devices for overnight sleep monitoring and real-time sleep staging. This paper presents a multi-modal sleep…",
+          "authors": "Yuhan Hou, Yaqian Xu, Xinyu Chen, Savanna Blade, He Jia, Andrew Abdel Malak, Andrew G. Richardson, Xilin Liu"
         },
         {
-          "title": "Time-Based Sampling in Shift-Invariant Spaces",
-          "url": "https://arxiv.org/abs/2611.38969",
-          "publishedDate": "Tue, 01 Dec 2026 00:00:00 -0500",
+          "title": "Minimized Data Traffic for Ultra-Precise Distributed Wireless Synchronization",
+          "url": "https://arxiv.org/abs/2612.01674",
+          "publishedDate": "Wed, 02 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Time encoding replaces the clocked amplitude sampler of an analog-to-digital converter by an asynchronous circuit that records only firing instants. Shift-invariant (SI) signals carry a fixed number of coefficients per period, yet…",
-          "authors": "Hila Naaman, Yhonatan Kvich, Yonina C. Eldar"
+          "summary": "In recent and future wireless communication networks, synchronization plays a crucial role, especially in the implementation of high-precision localization systems such as Time-Difference-of-Arrival (TDoA), which require ultra-precise…",
+          "authors": "Sebastian Klob, Thomas Maul, Jörg Robert"
         }
       ]
     }
