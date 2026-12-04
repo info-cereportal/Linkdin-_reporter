@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:46:36.659Z",
+  "generatedAt": "2026-12-04T11:14:45.770Z",
   "schemaVersion": 1,
   "categories": {
     "papers": {
@@ -8,52 +8,52 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "Illusory-motion signals emerge in a connectome-constrained model of the fly visual system trained on optic flow",
-          "url": "https://arxiv.org/abs/2612.02908",
-          "publishedDate": "Thu, 03 Dec 2026 00:00:00 -0500",
+          "title": "Diffusion-based restoration and learning of motor cortical representations for continuous movement decoding",
+          "url": "https://arxiv.org/abs/2612.05765",
+          "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Stationary patterns with repeating asymmetric luminance steps appear to move, and both humans and flies respond to them. We asked whether such responses arise in FlyVis, a recurrent network whose wiring follows the fly visual connectome…",
-          "authors": "Eiji Watanabe"
+          "summary": "For chronic intracortical neural recordings, accurate continuous movement trajectory decoding requires careful consideration of neural signal heterogeneity and the dynamical relationships between high-dimensional neural population activity…",
+          "authors": "Jia Li, Bin Min, Zhouyu Ji, Kai Liu, Ke Qin, Junxian Li, Shurui Li, Zhengze Wang, Tianmeng He, Andrzej Cichocki, Chengyu Li, Tzyy-Ping Jung, Jing Jin"
         },
         {
-          "title": "Illusion-image-index: an index of 47,000 visual-illusion images from the web, with model labels checked by a blind human rater",
-          "url": "https://arxiv.org/abs/2612.02924",
-          "publishedDate": "Thu, 03 Dec 2026 00:00:00 -0500",
+          "title": "Grounding consciousness, valence, and pain in the representational dynamics of neural and artificial systems",
+          "url": "https://arxiv.org/abs/2612.06262",
+          "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Images of visual illusions are spread over scientists' pages, illusion blogs, Wikimedia Commons and photo sites. Most of them cannot be redistributed, and existing illusion datasets for machine learning hold a few hundred curated items. We…",
-          "authors": "Eiji Watanabe"
+          "summary": "The Dynamical Emergence Theory of consciousness (Moyal, Fekete, & Edelman 2020) identifies a system's basic phenomenal experience with its self-diagnosis --- a process whereby the system's current state-space trajectory emerges as…",
+          "authors": "Shimon Edelman"
         },
         {
-          "title": "Cyclic Brain Network Gradients in Epilepsy",
-          "url": "https://arxiv.org/abs/2612.03116",
-          "publishedDate": "Thu, 03 Dec 2026 00:00:00 -0500",
+          "title": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
+          "url": "https://arxiv.org/abs/2612.06281",
+          "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Conventional network gradients assign a value to each node to summarize variation in brain connectivity. However, differences between these node values cannot capture circulation around closed loops. We extend network-gradient analysis…",
-          "authors": "Moo K. Chung, Klevest Gjini, Aaron F. Struck"
+          "summary": "We study how recurrence shapes sparse-reward learning in linear recurrent networks trained with a linearised REINFORCE rule in a high-dimensional teacher-student setting. We show that learning is governed by the temporal responses of the…",
+          "authors": "Dimitra Maoutsa"
         },
         {
-          "title": "Mechanistic Theory of Foraging on a Continuous Resource Landscape",
-          "url": "https://arxiv.org/abs/2612.04161",
-          "publishedDate": "Thu, 03 Dec 2026 00:00:00 -0500",
+          "title": "Optimal degrees of pure and mixed selectivity in a multimodal network model with sensory asymmetries",
+          "url": "https://arxiv.org/abs/2612.05311",
+          "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Food resources are often not found in neat, separate patches but vary continuously in space, with richer and poorer places, which animals sense through noisy cues. A mechanistic link between the cognitive process that drives an animal's…",
-          "authors": "Lisa Blum Moyse, Albin Salazar, Zachary Kilpatrick, Ahmed El Hady"
+          "summary": "Cerebellar-like circuits combine input streams that differ in how many stimuli they carry and in how reliable they are, and their expanded layers contain purely selective and mixed (multimodal) cells in proportions that vary between…",
+          "authors": "Arvin G. Subramaniam, Valerie Wang, Minhuan Li, Benjamin S. Ruben, Cengiz Pehlevan"
         },
         {
-          "title": "How the shape of the STDP window lets one neuron learn repeating spike patterns",
-          "url": "https://arxiv.org/abs/2612.04176",
-          "publishedDate": "Thu, 03 Dec 2026 00:00:00 -0500",
+          "title": "Spectral Parameterization Reveals a Dissociation Between Chronological Age Prediction and Clinical Discrimination in EEG Brain-Age Modeling",
+          "url": "https://arxiv.org/abs/2612.05334",
+          "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "A leaky integrate-and-fire neuron with spike-timing-dependent plasticity (STDP) learns to detect a spike pattern that repeats at random times in Poisson activity of equal rate, and its latency moves to the pattern onset. Earlier work found…",
-          "authors": "Mohammad Danesh, Alireza Valizadeh"
+          "summary": "Electroencephalography (EEG) brain-age models fit chronological age regressions on reference cohorts and evaluate the residual brain-age gap (BAG) as a clinical marker. Whether lower chronological age error improves clinical discrimination…",
+          "authors": "Jasmeet Singh Bindra, Siddharth Panwar"
         },
         {
-          "title": "Learning interpretable Schur forms of recurrent weight matrices",
-          "url": "https://arxiv.org/abs/2612.02840",
-          "publishedDate": "Thu, 03 Dec 2026 00:00:00 -0500",
+          "title": "A Unified Algebraic and Geometric Framework for Neural Fragility, Source-Sink Dynamics, and Propagation in VAR($p$) Epilepsy Networks",
+          "url": "https://arxiv.org/abs/2612.06084",
+          "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Recurrent neural networks are widely used in neuroscience and machine learning, but their weight matrices often appear dense and unstructured, defying clean interpretation. The Schur decomposition expresses any recurrent weight matrix in…",
-          "authors": "Alexander Lanine, Liana Akobian, N Alex Cayco-Gajic"
+          "summary": "An important problem in the surgical treatment of focal epilepsy is to distinguish regions involved in seizure generation from those recruited during propagation. Neural fragility and source-sink analysis approach this problem through the…",
+          "authors": "Malik Amir, Andreas Hatziiliou, Georges Matar, Alexander G. Weil"
         }
       ]
     },
@@ -62,6 +62,30 @@
       "sublabel": "statnews.com",
       "itemCount": 6,
       "items": [
+        {
+          "title": "STAT+: Psychedelic treatments could tip the U.S. health care system into uncharted territory",
+          "url": "https://www.statnews.com/2026/12/04/psychedelic-therapy-insurance-infrastructure-questions-fda-approval/?utm_campaign=rss",
+          "publishedDate": "Fri, 04 Dec 2026 09:30:00 +0000",
+          "source": "statnews.com",
+          "summary": "Psychedelics treatments may soon get a nod from the FDA. What happens next?",
+          "authors": "Meghana Keshavan"
+        },
+        {
+          "title": "Deaths of two young marathoners raise new research questions about rhabdomyolysis",
+          "url": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/?utm_campaign=rss",
+          "publishedDate": "Fri, 04 Dec 2026 09:30:00 +0000",
+          "source": "statnews.com",
+          "summary": "After two healthy athletes die, researchers have new questions about the rare muscle condition rhabdomyolysis.",
+          "authors": "Elizabeth Cooney"
+        },
+        {
+          "title": "STAT+: Why food policy experts are side-eying Kennedy’s big ultra-processed foods announcement",
+          "url": "https://www.statnews.com/2026/12/04/school-lunch-rules-upf-definition-analysis-new-regulations-impact/?utm_campaign=rss",
+          "publishedDate": "Fri, 04 Dec 2026 09:30:00 +0000",
+          "source": "statnews.com",
+          "summary": "Big new policies on school lunches and ultra-processed foods leave big questions among nutrition experts.",
+          "authors": "Sarah Todd"
+        },
         {
           "title": "STAT+: Anti-aging exosome treatments are booming, despite FDA warnings and a lack of scientific backing",
           "url": "https://www.statnews.com/2026/12/03/exosome-treatments-boom-unapproved-therapy-market-growth/?utm_campaign=rss",
@@ -85,30 +109,6 @@
           "source": "statnews.com",
           "summary": "Americans' likelihood to feel the strain of health costs varies dramatically by the state they live in, polling finds. That gap could widen with coming state policies.",
           "authors": "O. Rose Broderick and Daniel Payne"
-        },
-        {
-          "title": "Required training in pain and addiction treatment is being dropped for medical residents",
-          "url": "https://www.statnews.com/2026/12/03/acgme-medical-residents-pain-management-addiction-training-dropped/?utm_campaign=rss",
-          "publishedDate": "Thu, 03 Dec 2026 09:30:00 +0000",
-          "source": "statnews.com",
-          "summary": "A decade after asking every medical resident to be taught to recognize substance use disorders, an accreditor is pulling back.",
-          "authors": "Theresa Gaffney"
-        },
-        {
-          "title": "STAT+: Fiji, measles, and vaccines: the investigations Democrats are launching into RFK Jr.",
-          "url": "https://www.statnews.com/2026/12/03/democrats-probe-rfk-jr-ethics-vaccines-measles/?utm_campaign=rss",
-          "publishedDate": "Thu, 03 Dec 2026 09:30:00 +0000",
-          "source": "statnews.com",
-          "summary": "Democrats are gearing up for tough probes of RFK Jr. when they return to power.",
-          "authors": "Chelsea Cirruzzo"
-        },
-        {
-          "title": "STAT+: Men popularized longevity. Women may be the first to benefit",
-          "url": "https://www.statnews.com/2026/12/03/longevity-science-delaying-menopause-ovarian-aging/?utm_campaign=rss",
-          "publishedDate": "Thu, 03 Dec 2026 09:30:00 +0000",
-          "source": "statnews.com",
-          "summary": "Postponing menopause is a promising frontier of longevity research that experts say may be within reach in 10 years.",
-          "authors": "Sarah Todd"
         }
       ]
     },
@@ -118,52 +118,52 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "STAT+: Will states delay enforcement of Medicaid work requirements?",
-          "url": "https://www.statnews.com/2026/12/03/medicaid-work-requirements-loom-measles-outbreak-vaccines-dc-diagnosis/?utm_campaign=rss",
-          "publishedDate": "Thu, 03 Dec 2026 15:35:51 +0000",
+          "title": "STAT+: Why food policy experts are side-eying Kennedy’s big ultra-processed foods announcement",
+          "url": "https://www.statnews.com/2026/12/04/school-lunch-rules-upf-definition-analysis-new-regulations-impact/?utm_campaign=rss",
+          "publishedDate": "Fri, 04 Dec 2026 09:30:00 +0000",
           "source": "statnews.com",
-          "summary": "States are struggling with new Medicaid rules, and how to curb the measles crisis.",
-          "authors": "John Wilkerson"
+          "summary": "Big new policies on school lunches and ultra-processed foods leave big questions among nutrition experts.",
+          "authors": "Sarah Todd"
         },
         {
-          "title": "A nutrient found in red meat and fitness supplements may fuel inflammation",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261130004239.htm",
-          "publishedDate": "Thu, 03 Dec 2026 05:50:49 EST",
+          "title": "STAT+: Science advocates step up efforts to halt rule giving White House more say over research grants",
+          "url": "https://www.statnews.com/2026/12/04/omb-uniform-guidance-science-advocates-lobby-against-political-control/?utm_campaign=rss",
+          "publishedDate": "Fri, 04 Dec 2026 09:30:00 +0000",
+          "source": "statnews.com",
+          "summary": "Science advocates are pushing lawmakers to permanently block a White House proposal to tighten its grip on research grants and other federal contracts",
+          "authors": "Anil Oza"
+        },
+        {
+          "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
+          "publishedDate": "Fri, 04 Dec 2026 02:36:17 EST",
           "source": "sciencedaily.com",
-          "summary": "Yale researchers have discovered that L-carnitine, a nutrient abundant in red meat and popular fitness supplements, can unexpectedly amplify inflammation. In mice experiencing sepsis-like inflammation, the molecule activated an immune…",
+          "summary": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this switch strengthened…",
           "authors": ""
         },
         {
-          "title": "This popular fermented food could help flush nanoplastics from your body",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261202040834.htm",
-          "publishedDate": "Thu, 03 Dec 2026 05:34:09 EST",
+          "title": "This ancient herbal remedy could make it easier to drink less alcohol",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130004228.htm",
+          "publishedDate": "Fri, 04 Dec 2026 02:33:12 EST",
           "source": "sciencedaily.com",
-          "summary": "A beneficial bacterium isolated from kimchi may offer an unexpected way to help the body eliminate nanoplastics. The bacterium demonstrated a remarkable ability to capture tiny plastic particles, even under conditions resembling the human…",
+          "summary": "An herbal remedy used for centuries in traditional East Asian medicine could offer a surprisingly effective way to help people cut back on binge drinking. In a study of 120 adults with alcohol use disorder, UC San Francisco researchers…",
           "authors": ""
         },
         {
-          "title": "Just 20 minutes of exercise triggers a burst of brain waves linked to memory",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261129061037.htm",
-          "publishedDate": "Thu, 03 Dec 2026 05:22:30 EST",
+          "title": "Scientists discover an overlooked protein that may play a key role in Alzheimer’s",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261128193135.htm",
+          "publishedDate": "Fri, 04 Dec 2026 02:07:52 EST",
           "source": "sciencedaily.com",
-          "summary": "A single 20-minute workout can trigger a surge of activity in brain networks involved in learning and memory. Using implanted electrodes, scientists directly observed exercise-induced bursts of brain waves traveling from the hippocampus to…",
+          "summary": "Scientists have uncovered a potentially important new player in Alzheimer’s disease, a protein called meprin-β that may be linked to the buildup of harmful beta-amyloid in the brain. Researchers found elevated levels of the protein’s…",
           "authors": ""
         },
         {
-          "title": "STAT+: Fiji, measles, and vaccines: the investigations Democrats are launching into RFK Jr.",
-          "url": "https://www.statnews.com/2026/12/03/democrats-probe-rfk-jr-ethics-vaccines-measles/?utm_campaign=rss",
-          "publishedDate": "Thu, 03 Dec 2026 09:30:00 +0000",
-          "source": "statnews.com",
-          "summary": "Democrats are gearing up for tough probes of RFK Jr. when they return to power.",
-          "authors": "Chelsea Cirruzzo"
-        },
-        {
-          "title": "STAT+: As Medicaid work requirements loom, states face uncertainty about how to proceed",
-          "url": "https://www.statnews.com/2026/12/03/medicaid-work-requirements-states-uncertain-hold-harmless-option/?utm_campaign=rss",
-          "publishedDate": "Thu, 03 Dec 2026 09:30:00 +0000",
-          "source": "statnews.com",
-          "summary": "Less than a month before new Medicaid work requirements are supposed to take effect, many states are still struggling with how to implement them.",
-          "authors": "John Wilkerson"
+          "title": "Scientists discover a hidden brain circuit that makes exercise more effective",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
+          "publishedDate": "Thu, 03 Dec 2026 22:19:50 EST",
+          "source": "sciencedaily.com",
+          "summary": "New research suggests that the brain may be the hidden engine behind the body&#039;s ability to build endurance through exercise. Scientists discovered that activating a specific brain circuit enhanced the benefits of physical training,…",
+          "authors": ""
         }
       ]
     },
@@ -173,67 +173,75 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "EpicCO: Evolving Frontier Solvers for Combinatorial Optimization with LLM Agents",
-          "url": "https://arxiv.org/abs/2612.02477",
-          "publishedDate": "Thu, 03 Dec 2026 00:00:00 -0500",
+          "title": "Self-Modification Without Self-Improvement? Self-Applying Improvers under Matched Budgets in LLM-Driven Algorithm Design",
+          "url": "https://arxiv.org/abs/2612.04773",
+          "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Large language models (LLMs) have shown promise in designing heuristics for combinatorial optimization, but most existing approaches focus on modifying individual functions within relatively simple solvers, where substantial improvements…",
-          "authors": "Ni Zhang, Kuan Xu, Zhiguang Cao"
+          "summary": "In LLM algorithm design, the \"improver\" can rewrite itself. Can applying it to itself create a better improver than a fixed \"driver\" with the same resources? Four IOHprofiler experiments on six pseudo-Boolean problems compared…",
+          "authors": "Yin Ching Zhao, Harrison Ou"
         },
         {
-          "title": "Search-Based Context Engineering for AI Agents: Optimizing Token Usage and Task Performance",
-          "url": "https://arxiv.org/abs/2612.02484",
-          "publishedDate": "Thu, 03 Dec 2026 00:00:00 -0500",
+          "title": "A Formal Verification Approach for Mitigating Neural Network Approximations of ACAS-Xu",
+          "url": "https://arxiv.org/abs/2612.05530",
+          "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "LLM-based agents rely on tools to retrieve the information needed to solve complex tasks. However, every retrieved token enlarges the context, increasing cost and energy consumption. Context engineering addresses this trade-off, yet its…",
-          "authors": "Alina Geiger, Lukas Twist, Giusy Annunziata, Ruizhen Gu, Franz Rothlauf, Dominik Sobania"
+          "summary": "Ensuring air traffic safety relies on highly sophisticated collision avoidance systems. This work focuses on ACAS-Xu, a system designed for unmanned aircraft collision avoidance. Its decision logic is implemented through Look-Up Tables…",
+          "authors": "Martin Boniol (ISAE-SUPAERO), Julien Brunel (ISAE-SUPAERO), Jean-Baptiste Chaudron (ISAE-SUPAERO), Christophe Garion (ISAE-SUPAERO), Xavier Thirioux (ISAE-SUPAERO)"
         },
         {
-          "title": "FLASCHE: A Feedforward Location Activated Spike-based Computational-CAM Hardening Edge-processor Using Hierarchical Feature Extraction for Rapid On-Chip Learning and Inference",
-          "url": "https://arxiv.org/abs/2612.02491",
-          "publishedDate": "Thu, 03 Dec 2026 00:00:00 -0500",
+          "title": "Rank as a memory dial: structure and limits of low-rank echo state networks",
+          "url": "https://arxiv.org/abs/2612.05144",
+          "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "In this paper, we introduce a memory centric learning algorithm suitable for edge devices. In particular, an advanced spike location dependent plasticity(SLDP) algorithm suitable for hardware implementation, FLASCHE, is developed to…",
-          "authors": "Dongwhi Kim, Hyunki Rhim, Huiseong Choi, Sumin Kim, Joohwan Park, Choong Seon Hong, Sang Hoon Hong"
+          "summary": "We study echo state networks whose recurrent matrix is a fixed random matrix of rank $r$ much smaller than the number of neurons $N$, $W=UV^\\top$, with only the linear readout trained. The $r$-dimensional latent state $z=V^\\top x$ obeys a…",
+          "authors": "Jongha Jeon, Jinhyung Kim"
         },
         {
-          "title": "Self-tuning Evolutionary Search in Quantum Circuits for Classification and Continuous Control",
-          "url": "https://arxiv.org/abs/2612.02645",
-          "publishedDate": "Thu, 03 Dec 2026 00:00:00 -0500",
+          "title": "Contributions to solving optimization and optimal control problems subject to stochastic disturbances using neural networks",
+          "url": "https://arxiv.org/abs/2612.05493",
+          "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Evolutionary quantum architecture search can discover compact variational circuits, but its performance depends on how circuits are trained and how crossover and mutation generate new candidates. We extend simplex hyperparameter…",
-          "authors": "Devroop Kar, Ryan Vogt, Travis Desell"
+          "summary": "This thesis develops methods for solving optimization and optimal control problems under uncertainty. It compares direct and indirect methods for chance-constrained optimal control, using copulas to capture dependence among uncertain…",
+          "authors": "Ange Valli"
         },
         {
-          "title": "Understanding the Evolution of Quantum Circuits via Agentic Systems",
-          "url": "https://arxiv.org/abs/2612.02678",
-          "publishedDate": "Thu, 03 Dec 2026 00:00:00 -0500",
+          "title": "Trading Width for Depth: Exact and Approximate Serialization of Shallow Neural Networks into Deep Narrow Networks, with an Extension to Convolutional Architectures",
+          "url": "https://arxiv.org/abs/2612.05557",
+          "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Evolutionary quantum architecture search can discover parameterized quantum circuits that outperform hand-designed templates, yet the search process itself remains largely opaque. A single run of EXAQC (Evolutionary eXploration of Quantum…",
-          "authors": "Devroop Kar, Travis Desell"
+          "summary": "We study how a trained shallow and wide neural network can be transformed into a deeper and narrower network that computes the same function, either exactly or up to a prescribed uniform error~$\\varepsilon$. The construction partitions the…",
+          "authors": "Julian Stier"
         },
         {
-          "title": "Revisiting Autoregressive GCNs for Vehicle Routing Problems",
-          "url": "https://arxiv.org/abs/2612.02972",
-          "publishedDate": "Thu, 03 Dec 2026 00:00:00 -0500",
+          "title": "Search Pathology Diagnosis for Automated Discovery",
+          "url": "https://arxiv.org/abs/2612.05687",
+          "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Autoregressive (AR) Attention Models have become the dominant paradigm in neural solvers for vehicle routing problems (VRPs), while GCNs are almost exclusively paired with non-autoregressive (NAR) decoding and post-search algorithms. In…",
-          "authors": "Zhipeng Zhong, Junquan Huang, Yu Huang, Boyuan Zheng, Jungang Li, Zihao Dongfang, Song Dai, Xuming Hu, Zong-Gan Chen"
+          "summary": "Automated Discovery Systems (ADSes) search for solution artifacts that optimize a task-specific metric. They are usually compared on the score of their best artifact, which reveals little about pathologies in the search. Reading the search…",
+          "authors": "Alistair Cheong Liang Chuen, Zerui Chen, Soham Raychaudhuri, Seungone Kim, Young-Jun Lee, Dongyeop Kang"
         }
       ]
     },
     "bci": {
       "label": "BCI / ニューラルインターフェース",
       "sublabel": "techcrunch.com + rss.arxiv.org +1",
-      "itemCount": 1,
+      "itemCount": 2,
       "items": [
         {
-          "title": "Diffusion-Enhanced Joint Channel Estimation and Data Detection for Asynchronous Cell-Free Massive MIMO Systems",
-          "url": "https://arxiv.org/abs/2612.02994",
-          "publishedDate": "Thu, 03 Dec 2026 00:00:00 -0500",
+          "title": "Evaluating Resting-State EEG Foundation Models for Psychiatric Classification: Clinical Specificity, Cohort Composition, and Zero-Shot Cross-Site Transfer",
+          "url": "https://arxiv.org/abs/2612.05228",
+          "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Cell-free massive multiple-input multiple-output (CF-mMIMO) is a promising architecture for future wireless networks, offering improved spectral efficiency through distributed access point (AP) cooperation. However, asynchronous…",
-          "authors": "Gangle Sun, Xiayang Chen, Yuqi Chen, Xinrui Li, Ruoguang Li, Wenjin Wang, Guangjie Han, Shi Jin"
+          "summary": "Pretrained electroencephalography (EEG) foundation models achieve high single-center accuracy, yet their psychiatric specificity and cross-site generalization remain insufficiently characterized. We evaluated 21 core EEG classifiers…",
+          "authors": "Jasmeet Singh Bindra, Siddharth Panwar"
+        },
+        {
+          "title": "Spectral Parameterization Reveals a Dissociation Between Chronological Age Prediction and Clinical Discrimination in EEG Brain-Age Modeling",
+          "url": "https://arxiv.org/abs/2612.05334",
+          "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Electroencephalography (EEG) brain-age models fit chronological age regressions on reference cohorts and evaluate the residual brain-age gap (BAG) as a clinical marker. Whether lower chronological age error improves clinical discrimination…",
+          "authors": "Jasmeet Singh Bindra, Siddharth Panwar"
         }
       ]
     }
