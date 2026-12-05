@@ -1,25 +1,26 @@
 {
-  "generatedAt": "2026-12-04T11:14:45.187Z",
-  "date": "2026-12-04",
-  "topic": "記憶",
-  "templateName": "three-insights",
+  "generatedAt": "2026-12-05T03:48:04.876Z",
+  "date": "2026-12-05",
+  "topic": "学習",
+  "templateName": "future-vision",
   "riskScore": 0,
-  "paperTitle": "A Unified Algebraic and Geometric Framework for Neural Fragility, Source-Sink Dynamics, and Propagation in VAR($p$) Epilepsy Networks",
-  "paperLink": "https://arxiv.org/abs/2612.06084",
-  "figureUrl": "https://arxiv.org/html/2612.06084/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg==",
-  "formatted": "脳科学の「常識」が、また一つ書き換えられました。\n\nこの研究から得られる3つの重要な示唆。\n\n記憶の最新成果を整理しました。\n\n🔬 記憶 × EEG\n\n> An important problem in the surgical treatment of focal epilepsy is to distinguish regions involved in seizure generation from those recruited during propagation. Neural fragility and source-sink analysis approach this problem through the sensitivity of network dynamics to...\n\n①【方法論の革新】\nこの研究が採用したアプローチ自体が、\n神経デコーディングの今後の標準になり得る。\n\n②【分野横断の波及効果】\n神経科学に留まらず、\nAI設計やデータサイエンスへの応用可能性が高い。\n\n③【未解決の問い】\nこの成果が新たに投げかける問いにも注目すべき。\n次のブレイクスルーの種はここにある。\n\n📄 A Unified Algebraic and Geometric Framework for Neural Fragility, Source-Sink Dynamics, and Propagation in VAR($p$) Epilepsy Networks\n🔗 https://arxiv.org/abs/2612.06084\n\n---\n\n保存して後で読み返す価値がある研究です。いいね＆シェアで広めてください。\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #BCI #DeepLearning",
-  "summaryJP": "記憶 — 注目すべき3つの示唆（神経デコーディング）",
-  "paperAuthors": "Malik Amir, Andreas Hatziiliou, Georges Matar, Alexander G. Weil",
+  "paperTitle": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
+  "paperLink": "https://arxiv.org/abs/2612.06281",
+  "figureUrl": "https://arxiv.org/html/2612.06281/2612.06281v1/teacher-student-RNN2.png",
+  "formatted": "これを読んで、脳に対する見方が変わりました。\n\n2030年の脳科学は、今とは全く違う風景になる。\n\nその布石の一つが、\n学習の最新研究です。\n\n🔬 学習\n\n> We study how recurrence shapes sparse-reward learning in linear recurrent networks trained with a linearised REINFORCE rule in a high-dimensional teacher-student setting. We show that learning is governed by the temporal responses of the student and teacher, which determine the...\n\nこの研究が切り開く可能性：\n\n→ より精密なAIアーキテクチャの設計\n→ 神経疾患の早期診断・介入戦略\n→ ヒトの認知能力の理解と拡張\n\n基礎研究の一報が、\nこれだけの応用可能性を秘めている。\n\n研究者もエンジニアも、この流れは見逃せません。\n\n📄 A dynamical systems theory of reward-modulated learning in linear recurrent networks\n🔗 https://arxiv.org/abs/2612.06281\n\n---\n\n同じ分野の方、この解釈に異なる視点があればぜひコメントで。\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #NeuroAI #BCI",
+  "summaryJP": "学習 — 次世代へ続く布石（認知・意思決定）",
+  "paperAuthors": "Dimitra Maoutsa",
   "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
-  "paperId": "2612.06084",
+  "paperId": "2612.06281",
   "paperSource": "arxiv",
-  "themeArea": "神経デコーディング",
+  "themeArea": "認知・意思決定",
   "jpKeywords": [
-    "記憶",
-    "EEG"
+    "学習"
   ],
-  "abstractExcerpt": "An important problem in the surgical treatment of focal epilepsy is to distinguish regions involved in seizure generation from those recruited during propagation. Neural fragility and source-sink analysis approach this problem through the…",
+  "abstractExcerpt": "We study how recurrence shapes sparse-reward learning in linear recurrent networks trained with a linearised REINFORCE rule in a high-dimensional teacher-student setting. We show that learning is governed by the temporal responses of the…",
   "figureUrls": [
-    "https://arxiv.org/html/2612.06084/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg=="
+    "https://arxiv.org/html/2612.06281/2612.06281v1/teacher-student-RNN2.png",
+    "https://arxiv.org/html/2612.06281/2612.06281v1/initial_cross_lag_response_alignment.png",
+    "https://arxiv.org/html/2612.06281/2612.06281v1/gain_phase_spectra2.png"
   ]
 }

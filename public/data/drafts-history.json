@@ -1,5 +1,31 @@
 [
   {
+    "generatedAt": "2026-12-05T03:48:04.876Z",
+    "date": "2026-12-05",
+    "topic": "学習",
+    "templateName": "future-vision",
+    "riskScore": 0,
+    "paperTitle": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
+    "paperLink": "https://arxiv.org/abs/2612.06281",
+    "figureUrl": "https://arxiv.org/html/2612.06281/2612.06281v1/teacher-student-RNN2.png",
+    "formatted": "これを読んで、脳に対する見方が変わりました。\n\n2030年の脳科学は、今とは全く違う風景になる。\n\nその布石の一つが、\n学習の最新研究です。\n\n🔬 学習\n\n> We study how recurrence shapes sparse-reward learning in linear recurrent networks trained with a linearised REINFORCE rule in a high-dimensional teacher-student setting. We show that learning is governed by the temporal responses of the student and teacher, which determine the...\n\nこの研究が切り開く可能性：\n\n→ より精密なAIアーキテクチャの設計\n→ 神経疾患の早期診断・介入戦略\n→ ヒトの認知能力の理解と拡張\n\n基礎研究の一報が、\nこれだけの応用可能性を秘めている。\n\n研究者もエンジニアも、この流れは見逃せません。\n\n📄 A dynamical systems theory of reward-modulated learning in linear recurrent networks\n🔗 https://arxiv.org/abs/2612.06281\n\n---\n\n同じ分野の方、この解釈に異なる視点があればぜひコメントで。\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #NeuroAI #BCI",
+    "summaryJP": "学習 — 次世代へ続く布石（認知・意思決定）",
+    "paperAuthors": "Dimitra Maoutsa",
+    "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "paperId": "2612.06281",
+    "paperSource": "arxiv",
+    "themeArea": "認知・意思決定",
+    "jpKeywords": [
+      "学習"
+    ],
+    "abstractExcerpt": "We study how recurrence shapes sparse-reward learning in linear recurrent networks trained with a linearised REINFORCE rule in a high-dimensional teacher-student setting. We show that learning is governed by the temporal responses of the…",
+    "figureUrls": [
+      "https://arxiv.org/html/2612.06281/2612.06281v1/teacher-student-RNN2.png",
+      "https://arxiv.org/html/2612.06281/2612.06281v1/initial_cross_lag_response_alignment.png",
+      "https://arxiv.org/html/2612.06281/2612.06281v1/gain_phase_spectra2.png"
+    ]
+  },
+  {
     "generatedAt": "2026-12-04T11:14:45.187Z",
     "date": "2026-12-04",
     "topic": "記憶",
@@ -1239,26 +1265,5 @@
       "https://arxiv.org/html/2609.31204/2609.31204v2/figs/pipeline.png",
       "https://arxiv.org/html/2609.31204/2609.31204v2/nsdimage.png"
     ]
-  },
-  {
-    "generatedAt": "2026-10-16T00:42:52.150Z",
-    "date": "2026-10-16",
-    "topic": "学習",
-    "templateName": "data-driven",
-    "riskScore": 0,
-    "paperTitle": "State Space Models Naturally Produce Time Cell and Oscillatory Behaviors and Scale to Abstract Cognitive Functions",
-    "paperLink": "https://arxiv.org/abs/2507.13638",
-    "formatted": "この研究データ、知らないままでいいですか？\n\n数字が語る、学習の新事実。\n\n最新の研究がインパクトのあるデータを示しています。\n\n🔬 学習\n\n> A grand challenge in modern neuroscience is bridging the gap between the microscale neural circuits and cognitive functions. While extensive knowledge exists about neuronal connectivity and biophysics, how low-level phenomena give rise to abstract behaviors remains largely...\n\nなぜこの数字が重要か。\n\nコネクトミクス・回路解析において、\n定量的な裏付けのある知見は\n仮説から「科学的事実」への転換点になり得る。\n\n再現性と実用性の両立——\nこの研究はその道筋を明確に示しています。\n\n📄 State Space Models Naturally Produce Time Cell and Oscillatory Behaviors and Scale to Abstract Cognitive Functions\n🔗 https://arxiv.org/abs/2507.13638\n\n---\n\n異論・反論も大歓迎。あなたの見解を聞かせてください。\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #ニューロテック #DeepLearning",
-    "summaryJP": "学習 — 数値で示された新事実（コネクトミクス・回路解析）",
-    "paperAuthors": "Sen Lu, Xiaoyu Zhang, Mingtao Hu, Eric Yeu-Jer Lee, Soohyeon Kim, Wei D. Lu",
-    "publishedDate": "Thu, 15 Oct 2026 00:00:00 -0400",
-    "paperId": "2507.13638",
-    "paperSource": "arxiv",
-    "themeArea": "コネクトミクス・回路解析",
-    "jpKeywords": [
-      "学習"
-    ],
-    "abstractExcerpt": "A grand challenge in modern neuroscience is bridging the gap between the microscale neural circuits and cognitive functions. While extensive knowledge exists about neuronal connectivity and biophysics, how low-level phenomena give rise to…",
-    "figureUrls": []
   }
 ]
