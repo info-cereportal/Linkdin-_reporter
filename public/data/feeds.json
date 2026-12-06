@@ -1,61 +1,12 @@
 {
-  "generatedAt": "2026-12-05T03:48:05.063Z",
+  "generatedAt": "2026-12-06T03:27:39.598Z",
   "schemaVersion": 1,
   "categories": {
     "papers": {
       "label": "最新論文",
       "sublabel": "rss.arxiv.org",
-      "itemCount": 6,
-      "items": [
-        {
-          "title": "Diffusion-based restoration and learning of motor cortical representations for continuous movement decoding",
-          "url": "https://arxiv.org/abs/2612.05765",
-          "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "For chronic intracortical neural recordings, accurate continuous movement trajectory decoding requires careful consideration of neural signal heterogeneity and the dynamical relationships between high-dimensional neural population activity…",
-          "authors": "Jia Li, Bin Min, Zhouyu Ji, Kai Liu, Ke Qin, Junxian Li, Shurui Li, Zhengze Wang, Tianmeng He, Andrzej Cichocki, Chengyu Li, Tzyy-Ping Jung, Jing Jin"
-        },
-        {
-          "title": "Grounding consciousness, valence, and pain in the representational dynamics of neural and artificial systems",
-          "url": "https://arxiv.org/abs/2612.06262",
-          "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "The Dynamical Emergence Theory of consciousness (Moyal, Fekete, & Edelman 2020) identifies a system's basic phenomenal experience with its self-diagnosis --- a process whereby the system's current state-space trajectory emerges as…",
-          "authors": "Shimon Edelman"
-        },
-        {
-          "title": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
-          "url": "https://arxiv.org/abs/2612.06281",
-          "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "We study how recurrence shapes sparse-reward learning in linear recurrent networks trained with a linearised REINFORCE rule in a high-dimensional teacher-student setting. We show that learning is governed by the temporal responses of the…",
-          "authors": "Dimitra Maoutsa"
-        },
-        {
-          "title": "Optimal degrees of pure and mixed selectivity in a multimodal network model with sensory asymmetries",
-          "url": "https://arxiv.org/abs/2612.05311",
-          "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Cerebellar-like circuits combine input streams that differ in how many stimuli they carry and in how reliable they are, and their expanded layers contain purely selective and mixed (multimodal) cells in proportions that vary between…",
-          "authors": "Arvin G. Subramaniam, Valerie Wang, Minhuan Li, Benjamin S. Ruben, Cengiz Pehlevan"
-        },
-        {
-          "title": "Spectral Parameterization Reveals a Dissociation Between Chronological Age Prediction and Clinical Discrimination in EEG Brain-Age Modeling",
-          "url": "https://arxiv.org/abs/2612.05334",
-          "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Electroencephalography (EEG) brain-age models fit chronological age regressions on reference cohorts and evaluate the residual brain-age gap (BAG) as a clinical marker. Whether lower chronological age error improves clinical discrimination…",
-          "authors": "Jasmeet Singh Bindra, Siddharth Panwar"
-        },
-        {
-          "title": "A Unified Algebraic and Geometric Framework for Neural Fragility, Source-Sink Dynamics, and Propagation in VAR($p$) Epilepsy Networks",
-          "url": "https://arxiv.org/abs/2612.06084",
-          "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "An important problem in the surgical treatment of focal epilepsy is to distinguish regions involved in seizure generation from those recruited during propagation. Neural fragility and source-sink analysis approach this problem through the…",
-          "authors": "Malik Amir, Andreas Hatziiliou, Georges Matar, Alexander G. Weil"
-        }
-      ]
+      "itemCount": 0,
+      "items": []
     },
     "market": {
       "label": "MARKET / 産業動向",
@@ -118,6 +69,30 @@
       "itemCount": 6,
       "items": [
         {
+          "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+          "publishedDate": "Sat, 05 Dec 2026 12:50:11 EST",
+          "source": "sciencedaily.com",
+          "summary": "An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis. Surprisingly, these simple therapies outperformed…",
+          "authors": ""
+        },
+        {
+          "title": "Scientists uncover new clues to repairing nerve damage in multiple sclerosis",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129014732.htm",
+          "publishedDate": "Sat, 05 Dec 2026 12:21:00 EST",
+          "source": "sciencedaily.com",
+          "summary": "New research is bringing scientists closer to understanding how multiple sclerosis damages the protective coating surrounding nerve fibers and how that damage might be repaired. The findings could guide the development of future therapies…",
+          "authors": ""
+        },
+        {
+          "title": "Scientists discover a hidden backup power system inside the heart",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201005907.htm",
+          "publishedDate": "Sat, 05 Dec 2026 01:02:48 EST",
+          "source": "sciencedaily.com",
+          "summary": "Researchers have discovered a hidden energy backup system that helps protect the heart from failure during periods of stress. The heart can simultaneously burn glucose and lactate, an unusual ability that keeps its energy supply flowing…",
+          "authors": ""
+        },
+        {
           "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
           "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
           "publishedDate": "Fri, 04 Dec 2026 13:28:02 EST",
@@ -140,108 +115,67 @@
           "source": "statnews.com",
           "summary": "Big new policies on school lunches and ultra-processed foods leave big questions among nutrition experts.",
           "authors": "Sarah Todd"
-        },
-        {
-          "title": "STAT+: Science advocates step up efforts to halt rule giving White House more say over research grants",
-          "url": "https://www.statnews.com/2026/12/04/omb-uniform-guidance-science-advocates-lobby-against-political-control/?utm_campaign=rss",
-          "publishedDate": "Fri, 04 Dec 2026 09:30:00 +0000",
-          "source": "statnews.com",
-          "summary": "Science advocates are pushing lawmakers to permanently block a White House proposal to tighten its grip on research grants and other federal contracts",
-          "authors": "Anil Oza"
-        },
-        {
-          "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
-          "publishedDate": "Fri, 04 Dec 2026 02:36:17 EST",
-          "source": "sciencedaily.com",
-          "summary": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this switch strengthened…",
-          "authors": ""
-        },
-        {
-          "title": "This ancient herbal remedy could make it easier to drink less alcohol",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261130004228.htm",
-          "publishedDate": "Fri, 04 Dec 2026 02:33:12 EST",
-          "source": "sciencedaily.com",
-          "summary": "An herbal remedy used for centuries in traditional East Asian medicine could offer a surprisingly effective way to help people cut back on binge drinking. In a study of 120 adults with alcohol use disorder, UC San Francisco researchers…",
-          "authors": ""
         }
       ]
     },
     "aineuro": {
       "label": "AI for NEURO",
       "sublabel": "rss.arxiv.org + rss.arxiv.org",
-      "itemCount": 6,
-      "items": [
-        {
-          "title": "Self-Modification Without Self-Improvement? Self-Applying Improvers under Matched Budgets in LLM-Driven Algorithm Design",
-          "url": "https://arxiv.org/abs/2612.04773",
-          "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "In LLM algorithm design, the \"improver\" can rewrite itself. Can applying it to itself create a better improver than a fixed \"driver\" with the same resources? Four IOHprofiler experiments on six pseudo-Boolean problems compared…",
-          "authors": "Yin Ching Zhao, Harrison Ou"
-        },
-        {
-          "title": "A Formal Verification Approach for Mitigating Neural Network Approximations of ACAS-Xu",
-          "url": "https://arxiv.org/abs/2612.05530",
-          "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Ensuring air traffic safety relies on highly sophisticated collision avoidance systems. This work focuses on ACAS-Xu, a system designed for unmanned aircraft collision avoidance. Its decision logic is implemented through Look-Up Tables…",
-          "authors": "Martin Boniol (ISAE-SUPAERO), Julien Brunel (ISAE-SUPAERO), Jean-Baptiste Chaudron (ISAE-SUPAERO), Christophe Garion (ISAE-SUPAERO), Xavier Thirioux (ISAE-SUPAERO)"
-        },
-        {
-          "title": "Rank as a memory dial: structure and limits of low-rank echo state networks",
-          "url": "https://arxiv.org/abs/2612.05144",
-          "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "We study echo state networks whose recurrent matrix is a fixed random matrix of rank $r$ much smaller than the number of neurons $N$, $W=UV^\\top$, with only the linear readout trained. The $r$-dimensional latent state $z=V^\\top x$ obeys a…",
-          "authors": "Jongha Jeon, Jinhyung Kim"
-        },
-        {
-          "title": "Contributions to solving optimization and optimal control problems subject to stochastic disturbances using neural networks",
-          "url": "https://arxiv.org/abs/2612.05493",
-          "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "This thesis develops methods for solving optimization and optimal control problems under uncertainty. It compares direct and indirect methods for chance-constrained optimal control, using copulas to capture dependence among uncertain…",
-          "authors": "Ange Valli"
-        },
-        {
-          "title": "Trading Width for Depth: Exact and Approximate Serialization of Shallow Neural Networks into Deep Narrow Networks, with an Extension to Convolutional Architectures",
-          "url": "https://arxiv.org/abs/2612.05557",
-          "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "We study how a trained shallow and wide neural network can be transformed into a deeper and narrower network that computes the same function, either exactly or up to a prescribed uniform error~$\\varepsilon$. The construction partitions the…",
-          "authors": "Julian Stier"
-        },
-        {
-          "title": "Search Pathology Diagnosis for Automated Discovery",
-          "url": "https://arxiv.org/abs/2612.05687",
-          "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Automated Discovery Systems (ADSes) search for solution artifacts that optimize a task-specific metric. They are usually compared on the score of their best artifact, which reveals little about pathologies in the search. Reading the search…",
-          "authors": "Alistair Cheong Liang Chuen, Zerui Chen, Soham Raychaudhuri, Seungone Kim, Young-Jun Lee, Dongyeop Kang"
-        }
-      ]
+      "itemCount": 0,
+      "items": []
     },
     "bci": {
       "label": "BCI / ニューラルインターフェース",
       "sublabel": "techcrunch.com + rss.arxiv.org +1",
-      "itemCount": 2,
+      "itemCount": 6,
       "items": [
         {
-          "title": "Evaluating Resting-State EEG Foundation Models for Psychiatric Classification: Clinical Specificity, Cohort Composition, and Zero-Shot Cross-Site Transfer",
-          "url": "https://arxiv.org/abs/2612.05228",
-          "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Pretrained electroencephalography (EEG) foundation models achieve high single-center accuracy, yet their psychiatric specificity and cross-site generalization remain insufficiently characterized. We evaluated 21 core EEG classifiers…",
-          "authors": "Jasmeet Singh Bindra, Siddharth Panwar"
+          "title": "BrainQ aims to cure stroke and spinal cord injuries through mind-reader tech",
+          "url": "https://techcrunch.com/2018/02/27/brainq-aims-to-cure-stroke-and-spinal-cord-injuries-through-mind-reader-tech/",
+          "publishedDate": "Tue, 27 Feb 2018 18:34:06 +0000",
+          "source": "techcrunch.com",
+          "summary": "Israel-based BrainQ is a new neurotech startup hoping to take on brain-computer interface (BCI) companies Kernel and Neuralink. But it's early days in this industry, including for BrainQ, which plans to use a non-surgically embedded EEG…",
+          "authors": "Sarah Buhr"
         },
         {
-          "title": "Spectral Parameterization Reveals a Dissociation Between Chronological Age Prediction and Clinical Discrimination in EEG Brain-Age Modeling",
-          "url": "https://arxiv.org/abs/2612.05334",
-          "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Electroencephalography (EEG) brain-age models fit chronological age regressions on reference cohorts and evaluate the residual brain-age gap (BAG) as a clinical marker. Whether lower chronological age error improves clinical discrimination…",
-          "authors": "Jasmeet Singh Bindra, Siddharth Panwar"
+          "title": "Elon Musk-backed Neuralink to detail its progress on upgrading the brain to keep pace with AI",
+          "url": "https://techcrunch.com/2019/07/12/elon-musk-backed-neuralink-to-detail-its-progress-on-upgrading-the-brain-to-keep-pace-with-ai/",
+          "publishedDate": "Fri, 12 Jul 2019 14:02:04 +0000",
+          "source": "techcrunch.com",
+          "summary": "Elon Musk&#8217;s brain computer interface (BCI) venture Neuralink will provide some more insight into what they&#8217;ve been working on for the past two years, during which time we&#8217;ve heard very little in the way of updates on…",
+          "authors": "Darrell Etherington"
+        },
+        {
+          "title": "Neuralink human testing has reportedly received one FDA rejection already",
+          "url": "https://techcrunch.com/2023/03/02/neuralink-human-testing-has-reportedly-received-one-fda-rejection-already/",
+          "publishedDate": "Thu, 02 Mar 2023 18:15:34 +0000",
+          "source": "techcrunch.com",
+          "summary": "Neuralink&#8217;s ambition to provide a brain-computer interface orders of magnitude better than what&#8217;s out there now has hit headwinds with the FDA, Reuters reports. The agency reportedly rejected the company&#8217;s application to…",
+          "authors": "Devin Coldewey"
+        },
+        {
+          "title": "Elon Musk sets update on brain-computer interface company Neuralink for August 28",
+          "url": "https://techcrunch.com/2020/07/09/elon-musk-sets-update-on-brain-computer-interface-company-neuralink-for-august-28/",
+          "publishedDate": "Thu, 09 Jul 2020 12:59:03 +0000",
+          "source": "techcrunch.com",
+          "summary": "Elon Musk said on Twitter this week that Neuralink, the company he founded in 2016 to develop computer-brain interfaces for the explicit purpose of helping humans keep pace with advanced artificial intelligence, will provide an update on…",
+          "authors": "Darrell Etherington"
+        },
+        {
+          "title": "Researchers create first mind-controlled robot arm that works well without surgery",
+          "url": "https://techcrunch.com/2019/06/20/researchers-create-first-mind-controlled-robot-arm-that-works-well-without-surgery/",
+          "publishedDate": "Thu, 20 Jun 2019 17:19:21 +0000",
+          "source": "techcrunch.com",
+          "summary": "Carnegie Mellon researchers working with peers from the University of Minnesota have made a big breakthrough in brain-computer interface (BCI) and robotic technology: They&#8217;ve developed a way for a person to control a robot arm with…",
+          "authors": "Darrell Etherington"
+        },
+        {
+          "title": "After Neuralink, Max Hodak is building something even wilder",
+          "url": "https://techcrunch.com/2025/12/05/after-neuralink-max-hodak-is-building-something-stranger/",
+          "publishedDate": "Fri, 05 Dec 2025 12:56:47 +0000",
+          "source": "techcrunch.com",
+          "summary": "\"You could really, in a very fundamental sense, talk about redrawing the border around a brain,\" Hodak says, \"possibly to include four hemispheres, or a device, or a whole group of people.\"",
+          "authors": "Connie Loizos"
         }
       ]
     }

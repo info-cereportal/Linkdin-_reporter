@@ -1,26 +1,22 @@
 {
-  "generatedAt": "2026-12-05T03:48:04.876Z",
-  "date": "2026-12-05",
-  "topic": "学習",
-  "templateName": "future-vision",
+  "generatedAt": "2026-12-06T03:27:39.049Z",
+  "date": "2026-12-06",
+  "topic": "ガンマ波振動と記憶",
+  "templateName": "neuro-ai-bridge",
   "riskScore": 0,
-  "paperTitle": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
-  "paperLink": "https://arxiv.org/abs/2612.06281",
-  "figureUrl": "https://arxiv.org/html/2612.06281/2612.06281v1/teacher-student-RNN2.png",
-  "formatted": "これを読んで、脳に対する見方が変わりました。\n\n2030年の脳科学は、今とは全く違う風景になる。\n\nその布石の一つが、\n学習の最新研究です。\n\n🔬 学習\n\n> We study how recurrence shapes sparse-reward learning in linear recurrent networks trained with a linearised REINFORCE rule in a high-dimensional teacher-student setting. We show that learning is governed by the temporal responses of the student and teacher, which determine the...\n\nこの研究が切り開く可能性：\n\n→ より精密なAIアーキテクチャの設計\n→ 神経疾患の早期診断・介入戦略\n→ ヒトの認知能力の理解と拡張\n\n基礎研究の一報が、\nこれだけの応用可能性を秘めている。\n\n研究者もエンジニアも、この流れは見逃せません。\n\n📄 A dynamical systems theory of reward-modulated learning in linear recurrent networks\n🔗 https://arxiv.org/abs/2612.06281\n\n---\n\n同じ分野の方、この解釈に異なる視点があればぜひコメントで。\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #NeuroAI #BCI",
-  "summaryJP": "学習 — 次世代へ続く布石（認知・意思決定）",
-  "paperAuthors": "Dimitra Maoutsa",
-  "publishedDate": "Fri, 04 Dec 2026 00:00:00 -0500",
-  "paperId": "2612.06281",
-  "paperSource": "arxiv",
-  "themeArea": "認知・意思決定",
+  "paperTitle": "40-Hz Transcranial Magneto-Acoustic Stimulation Restores Gamma Oscillations and Cognition in AD Mice with Lateral Entorhinal Cortex Involvement.",
+  "paperLink": "https://pubmed.ncbi.nlm.nih.gov/43139093/",
+  "formatted": "脳科学の最前線から、衝撃の一報です。\n\n脳科学とAI——その境界線が消えつつある。\n\nガンマ波振動と記憶に関する本研究が、\n両分野を橋渡しする決定的な知見を示しています。\n\n🔬 ガンマ波振動 × 記憶\n\n> Alzheimer's disease (AD) is associated with early disruption of gamma-band oscillations (30-80 Hz), which are critical for memory processing and cognitive function. Although 40 Hz gamma entrainment has shown therapeutic potential, the underlying circuit mechanisms, particularly...\n\n注目すべきは、\n脳の情報処理原理と\n最新のAIアルゴリズムの間に\n驚くほどの類似性が見られること。\n\nコネクトミクス・回路解析の知見が\n次世代の計算モデルを設計するヒントになる。\nこの研究はその仮説を強力に支持しています。\n\n神経科学者とAIエンジニア、\n今こそ対話が必要な時です。\n\n📄 40-Hz Transcranial Magneto-Acoustic Stimulation Restores Gamma Oscillations and Cognition in AD Mice with Lateral Entorhinal Cortex Involvement.\n🔗 https://pubmed.ncbi.nlm.nih.gov/43139093/\n\n---\n\nこの研究に衝撃を受けたのは私だけでしょうか？コメントで教えてください。\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #DeepLearning #認知科学",
+  "summaryJP": "ガンマ波振動と記憶 — 脳科学とAIをつなぐ研究（コネクトミクス・回路解析）",
+  "paperAuthors": "Kai Zhu, Yuyan Guo, Yuqin Zhang, Ruru Wang, Shunqi Zhang, Ren Ma",
+  "publishedDate": "2026-12-04",
+  "paperId": "43139093",
+  "paperSource": "pubmed",
+  "themeArea": "コネクトミクス・回路解析",
   "jpKeywords": [
-    "学習"
+    "ガンマ波振動",
+    "記憶"
   ],
-  "abstractExcerpt": "We study how recurrence shapes sparse-reward learning in linear recurrent networks trained with a linearised REINFORCE rule in a high-dimensional teacher-student setting. We show that learning is governed by the temporal responses of the…",
-  "figureUrls": [
-    "https://arxiv.org/html/2612.06281/2612.06281v1/teacher-student-RNN2.png",
-    "https://arxiv.org/html/2612.06281/2612.06281v1/initial_cross_lag_response_alignment.png",
-    "https://arxiv.org/html/2612.06281/2612.06281v1/gain_phase_spectra2.png"
-  ]
+  "abstractExcerpt": "Alzheimer's disease (AD) is associated with early disruption of gamma-band oscillations (30-80 Hz), which are critical for memory processing and cognitive function. Although 40 Hz gamma entrainment has shown therapeutic potential, the…",
+  "figureUrls": []
 }
