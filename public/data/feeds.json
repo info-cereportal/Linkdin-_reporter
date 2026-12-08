@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T03:46:45.077Z",
+  "generatedAt": "2026-12-08T07:51:36.456Z",
   "schemaVersion": 1,
   "categories": {
     "papers": {
@@ -13,6 +13,22 @@
       "sublabel": "statnews.com",
       "itemCount": 6,
       "items": [
+        {
+          "title": "DEA limits kratom derivatives nationally",
+          "url": "https://www.statnews.com/2026/12/07/health-news-dea-limits-kratom-derivatives-nationally/?utm_campaign=rss",
+          "publishedDate": "Mon, 07 Dec 2026 13:07:22 +0000",
+          "source": "statnews.com",
+          "summary": "Federal officials have temporarily designated kratom derivatives 7-OH and MGPI as Schedule I substances when over a certain threshold in a product.",
+          "authors": "Amanda Erickson and Theresa Gaffney"
+        },
+        {
+          "title": "STAT+: Inside Ro and Weight Watchers, race for profits is putting patients at risk, clinicians say",
+          "url": "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/?utm_campaign=rss",
+          "publishedDate": "Mon, 07 Dec 2026 09:30:00 +0000",
+          "source": "statnews.com",
+          "summary": "Two of the most well-known GLP-1 telehealth companies have been cutting costs and loosening clinical standards, current and former clinicians say.",
+          "authors": "Elaine Chen"
+        },
         {
           "title": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
           "url": "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/?utm_campaign=rss",
@@ -44,22 +60,6 @@
           "source": "statnews.com",
           "summary": "The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith.",
           "authors": "Associated Press"
-        },
-        {
-          "title": "STAT+: Roche wins FDA approval for Gazyva to treat the most common form of lupus",
-          "url": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/?utm_campaign=rss",
-          "publishedDate": "Fri, 04 Dec 2026 17:11:38 +0000",
-          "source": "statnews.com",
-          "summary": "The FDA approved a Roche treatment for the most common form of lupus that is being targeted by a number of pharma giants.",
-          "authors": "Jonathan Wosen"
-        },
-        {
-          "title": "STAT+: Jazz reports promising data from $820 million rare epilepsy drug",
-          "url": "https://www.statnews.com/2026/12/04/jazz-pharmaceuticals-kcnt1-epilepsy-drug-phase-1-trial-results/?utm_campaign=rss",
-          "publishedDate": "Fri, 04 Dec 2026 16:01:00 +0000",
-          "source": "statnews.com",
-          "summary": "In a severe form of childhood epilepsy, every patient in a small trial saw at least a 50% reduction in seizure frequency.",
-          "authors": "Jason Mast"
         }
       ]
     },
@@ -69,51 +69,51 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "One in five cancers may share the same hidden weakness",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
-          "publishedDate": "Sun, 06 Dec 2026 07:31:54 EST",
+          "title": "STAT+: Public health leaders approve new definition for measles-associated deaths",
+          "url": "https://www.statnews.com/2026/12/07/new-definition-measles-associated-death-council-state-territorial-epidemiologists/?utm_campaign=rss",
+          "publishedDate": "Tue, 08 Dec 2026 01:10:34 +0000",
+          "source": "statnews.com",
+          "summary": "A public health group adopted a new standard for what constitutes a death associated with measles, hoping to improve understanding about the disease’s impact.",
+          "authors": "Daniel Payne"
+        },
+        {
+          "title": "Scientists discover a surprising source of protein we’ve been throwing away",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201200740.htm",
+          "publishedDate": "Mon, 07 Dec 2026 04:47:47 EST",
           "source": "sciencedaily.com",
-          "summary": "Researchers have uncovered a previously hidden mechanism behind genetic mutations found in roughly one in five human cancers. These mutations allow a protein to reorganize the physical structure of DNA, altering gene activity in ways that…",
+          "summary": "Common marigold flowers could hold the key to a surprising new source of sustainable plant-based protein. Their remarkable heat resistance, flavor-enhancing potential, and ability to improve food texture could turn discarded flowers into…",
           "authors": ""
         },
         {
-          "title": "Just 20 minutes of exercise may match a key brain benefit of sleep",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261129061059.htm",
-          "publishedDate": "Sat, 05 Dec 2026 23:19:35 EST",
+          "title": "A natural antibiotic disarms a deadly fungus without killing it",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm",
+          "publishedDate": "Mon, 07 Dec 2026 04:35:53 EST",
           "source": "sciencedaily.com",
-          "summary": "A short workout may be just as effective as a 90-minute nap at protecting memory after a sleepless night. Researchers found that both strategies improved memory performance by about 22%, despite working in remarkably different ways in the…",
+          "summary": "Researchers have discovered that a naturally occurring bacterial antibiotic called gladiolin can effectively switch off the aggressive behavior of a potentially deadly fungus. It tricks Candida albicans into rapidly exhausting its glucose…",
           "authors": ""
         },
         {
-          "title": "A hidden and potentially curable cause of high blood pressure may affect millions",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm",
-          "publishedDate": "Sat, 05 Dec 2026 18:50:41 EST",
+          "title": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70%",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
+          "publishedDate": "Mon, 07 Dec 2026 04:20:21 EST",
           "source": "sciencedaily.com",
-          "summary": "Scientists have uncovered hidden nighttime hormone surges that could explain why a common and potentially curable cause of high blood pressure often goes undiagnosed. An innovative wearable device could help doctors detect these…",
+          "summary": "A pioneering mRNA vaccine reduced the size of neuroblastoma tumors by 70% and delayed their development in preclinical experiments. The innovative technology could open the door to more effective and personalized treatments for some of the…",
           "authors": ""
         },
         {
-          "title": "Scientists discover a hidden world of microbial activity on your skin",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261201005914.htm",
-          "publishedDate": "Sat, 05 Dec 2026 18:42:20 EST",
+          "title": "Diabetes study reveals the hidden cost of keeping blood sugar too steady",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261203012936.htm",
+          "publishedDate": "Mon, 07 Dec 2026 03:48:28 EST",
           "source": "sciencedaily.com",
-          "summary": "Scientists have developed a powerful new technique that reveals the hidden activities of skin microbes, uncovering surprising patterns of microbial behavior and previously uncharacterized antimicrobial compounds. The breakthrough could…",
+          "summary": "People with diabetes may enjoy a better quality of life when they allow for some natural blood sugar fluctuations while maintaining healthy glucose levels. Researchers suggest that the pressure to achieve perfectly stable blood sugar could…",
           "authors": ""
         },
         {
-          "title": "Popular dairy alternatives could leave you short on four essential nutrients",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261201200723.htm",
-          "publishedDate": "Sat, 05 Dec 2026 17:58:13 EST",
+          "title": "Keto diets may trigger weight loss for all the wrong reasons",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201200718.htm",
+          "publishedDate": "Sun, 06 Dec 2026 23:49:30 EST",
           "source": "sciencedaily.com",
-          "summary": "Swapping dairy products for plant-based alternatives may come with an overlooked nutritional cost. Researchers from the University of Surrey and Queen’s University Belfast found that even partially replacing milk, yogurt, and cheese with…",
-          "authors": ""
-        },
-        {
-          "title": "MIT scientists reveal the hidden death toll of America’s data centers",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261130075012.htm",
-          "publishedDate": "Sat, 05 Dec 2026 17:38:35 EST",
-          "source": "sciencedaily.com",
-          "summary": "MIT researchers estimate that air pollution driven by data center electricity demand contributed to 650 premature deaths across the United States in 2023 alone. Surprisingly, communities hundreds of miles from major data center hubs may…",
+          "summary": "The weight-loss effects of ketogenic diets may depend on two overlooked factors: protein intake and genetics. Researchers discovered that an extremely low-protein keto diet triggered liver stress and inflammation in genetically susceptible…",
           "authors": ""
         }
       ]

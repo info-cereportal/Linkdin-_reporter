@@ -1,5 +1,27 @@
 [
   {
+    "generatedAt": "2026-12-08T07:51:35.796Z",
+    "date": "2026-12-08",
+    "topic": "神経ダイナミクス",
+    "templateName": "paradigm-shift",
+    "riskScore": 0,
+    "paperTitle": "Context-sensitive EEG microstate dynamics reveal rapid neural reorganization during naturalistic MOBA gameplay.",
+    "paperLink": "https://pubmed.ncbi.nlm.nih.gov/43148365/",
+    "formatted": "神経ダイナミクスに関する「常識」が、\nこの研究で大きく揺らいでいます。\n\n🔬 EEG × 神経ダイナミクス\n\n> Multiplayer online battle arena (MOBA) games involve sustained visuomotor control, rapid strategic updating, and frequent reward and punishment events, making them a useful naturalistic model for studying neural dynamics during highly engaging gameplay. However, most...\n\nこれまでの定説では説明しきれない現象が、\nデータで裏付けられ始めている。\n\n認知・意思決定の研究が示す方向性は明確です。\n従来のモデルの限界を認め、\n新しいフレームワークを構築すべきフェーズに入っている。\n\nこの知見はAIアーキテクチャの設計にも\n直接的な示唆を与えると考えています。\n\n📄 Context-sensitive EEG microstate dynamics reveal rapid neural reorganization during naturalistic MOBA gameplay.\n🔗 https://pubmed.ncbi.nlm.nih.gov/43148365/\n\n---\n\nあなたの分野から見て、この知見はどう映りますか？\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #BCI #NeuralDecoding",
+    "summaryJP": "神経ダイナミクス — 通説を揺さぶる新たな知見（認知・意思決定）",
+    "paperAuthors": "Zhao Lin, Sun Fengxia, Li Yingcun, Li Xin, Zhou Dongdong",
+    "publishedDate": "2026-12-07",
+    "paperId": "43148365",
+    "paperSource": "pubmed",
+    "themeArea": "認知・意思決定",
+    "jpKeywords": [
+      "EEG",
+      "神経ダイナミクス"
+    ],
+    "abstractExcerpt": "Multiplayer online battle arena (MOBA) games involve sustained visuomotor control, rapid strategic updating, and frequent reward and punishment events, making them a useful naturalistic model for studying neural dynamics during highly…",
+    "figureUrls": []
+  },
+  {
     "generatedAt": "2026-12-07T03:46:44.041Z",
     "date": "2026-12-07",
     "topic": "深層学習と学習",
@@ -1237,28 +1259,5 @@
     "figureUrls": [
       "https://arxiv.org/html/2610.23231/2610.23231v1/Figure5.png"
     ]
-  },
-  {
-    "generatedAt": "2026-10-19T00:27:05.411Z",
-    "date": "2026-10-19",
-    "topic": "表現学習と深層学習",
-    "templateName": "neuro-ai-bridge",
-    "riskScore": 0,
-    "paperTitle": "AI-bioinformatics synergy for precision medicine in brain diseases: integrating radiomics and multi-omics data.",
-    "paperLink": "https://pubmed.ncbi.nlm.nih.gov/42893563/",
-    "formatted": "この研究データ、知らないままでいいですか？\n\n脳科学とAI——その境界線が消えつつある。\n\n表現学習と深層学習に関する本研究が、\n両分野を橋渡しする決定的な知見を示しています。\n\n🔬 表現学習 × 深層学習 × 学習\n\n> The convergence of artificial intelligence (AI) and bioinformatics is reshaping the landscape of precision medicine in brain diseases, particularly in neurological diseases and brain tumors. Despite advances in both fields, the combined application of radiomics and multi-omics...\n\n注目すべきは、\n脳の情報処理原理と\n最新のAIアルゴリズムの間に\n驚くほどの類似性が見られること。\n\nニューロAI・計算論の知見が\n次世代の計算モデルを設計するヒントになる。\nこの研究はその仮説を強力に支持しています。\n\n神経科学者とAIエンジニア、\n今こそ対話が必要な時です。\n\n📄 AI-bioinformatics synergy for precision medicine in brain diseases: integrating radiomics and multi-omics data.\n🔗 https://pubmed.ncbi.nlm.nih.gov/42893563/\n\n---\n\n保存して後で読み返す価値がある研究です。いいね＆シェアで広めてください。\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #BCI #NeuralDecoding",
-    "summaryJP": "表現学習と深層学習 — 脳科学とAIをつなぐ研究（ニューロAI・計算論）",
-    "paperAuthors": "Bekir Altas, Polymnia Georgiou, Anna Onisiforou",
-    "publishedDate": "2026-10-18",
-    "paperId": "42893563",
-    "paperSource": "pubmed",
-    "themeArea": "ニューロAI・計算論",
-    "jpKeywords": [
-      "表現学習",
-      "深層学習",
-      "学習"
-    ],
-    "abstractExcerpt": "The convergence of artificial intelligence (AI) and bioinformatics is reshaping the landscape of precision medicine in brain diseases, particularly in neurological diseases and brain tumors. Despite advances in both fields, the combined…",
-    "figureUrls": []
   }
 ]
