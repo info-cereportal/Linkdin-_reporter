@@ -1,22 +1,21 @@
 {
-  "generatedAt": "2026-12-08T07:51:35.796Z",
-  "date": "2026-12-08",
-  "topic": "神経ダイナミクス",
-  "templateName": "paradigm-shift",
+  "generatedAt": "2026-12-09T07:05:31.054Z",
+  "date": "2026-12-09",
+  "topic": "脳情報科学の最新研究",
+  "templateName": "data-driven",
   "riskScore": 0,
-  "paperTitle": "Context-sensitive EEG microstate dynamics reveal rapid neural reorganization during naturalistic MOBA gameplay.",
-  "paperLink": "https://pubmed.ncbi.nlm.nih.gov/43148365/",
-  "formatted": "神経ダイナミクスに関する「常識」が、\nこの研究で大きく揺らいでいます。\n\n🔬 EEG × 神経ダイナミクス\n\n> Multiplayer online battle arena (MOBA) games involve sustained visuomotor control, rapid strategic updating, and frequent reward and punishment events, making them a useful naturalistic model for studying neural dynamics during highly engaging gameplay. However, most...\n\nこれまでの定説では説明しきれない現象が、\nデータで裏付けられ始めている。\n\n認知・意思決定の研究が示す方向性は明確です。\n従来のモデルの限界を認め、\n新しいフレームワークを構築すべきフェーズに入っている。\n\nこの知見はAIアーキテクチャの設計にも\n直接的な示唆を与えると考えています。\n\n📄 Context-sensitive EEG microstate dynamics reveal rapid neural reorganization during naturalistic MOBA gameplay.\n🔗 https://pubmed.ncbi.nlm.nih.gov/43148365/\n\n---\n\nあなたの分野から見て、この知見はどう映りますか？\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #BCI #NeuralDecoding",
-  "summaryJP": "神経ダイナミクス — 通説を揺さぶる新たな知見（認知・意思決定）",
-  "paperAuthors": "Zhao Lin, Sun Fengxia, Li Yingcun, Li Xin, Zhou Dongdong",
-  "publishedDate": "2026-12-07",
-  "paperId": "43148365",
-  "paperSource": "pubmed",
-  "themeArea": "認知・意思決定",
+  "paperTitle": "Modularity-preserving growth in neural networks",
+  "paperLink": "https://arxiv.org/abs/2612.13240",
+  "formatted": "脳科学の「常識」が、また一つ書き換えられました。\n\n数字が語る、脳情報科学の最新研究の新事実。\n\n最新の研究がインパクトのあるデータを示しています。\n\n🔬 脳情報科学\n\n> We numerically study two elementary biologically inspired models for growing neural networks, focusing on the interplay of spatial embedding, recurrent activity, external inputs and structural plasticity. The first model is shown to maintain the modules set by its external input...\n\nなぜこの数字が重要か。\n\n脳情報科学において、\n定量的な裏付けのある知見は\n仮説から「科学的事実」への転換点になり得る。\n\n再現性と実用性の両立——\nこの研究はその道筋を明確に示しています。\n\n📄 Modularity-preserving growth in neural networks\n🔗 https://arxiv.org/abs/2612.13240\n\n---\n\n異論・反論も大歓迎。あなたの見解を聞かせてください。\n\n#Neuroscience #脳科学 #脳情報 #ComputationalNeuroscience #NeuralDecoding",
+  "summaryJP": "脳情報科学の最新研究 — 数値で示された新事実",
+  "paperAuthors": "Sarah Götz, Hermann Kohlstedt, Wilhelm Braun",
+  "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+  "paperId": "2612.13240",
+  "paperSource": "arxiv",
+  "themeArea": "脳情報科学",
   "jpKeywords": [
-    "EEG",
-    "神経ダイナミクス"
+    "脳情報科学"
   ],
-  "abstractExcerpt": "Multiplayer online battle arena (MOBA) games involve sustained visuomotor control, rapid strategic updating, and frequent reward and punishment events, making them a useful naturalistic model for studying neural dynamics during highly…",
+  "abstractExcerpt": "We numerically study two elementary biologically inspired models for growing neural networks, focusing on the interplay of spatial embedding, recurrent activity, external inputs and structural plasticity. The first model is shown to…",
   "figureUrls": []
 }

@@ -1,12 +1,61 @@
 {
-  "generatedAt": "2026-12-08T07:51:36.456Z",
+  "generatedAt": "2026-12-09T07:05:31.695Z",
   "schemaVersion": 1,
   "categories": {
     "papers": {
       "label": "最新論文",
       "sublabel": "rss.arxiv.org",
-      "itemCount": 0,
-      "items": []
+      "itemCount": 6,
+      "items": [
+        {
+          "title": "Regulating the inhibition parameter: a two-timescale control model of numerosity range switching",
+          "url": "https://arxiv.org/abs/2612.12806",
+          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "How can one neural network both subitize small sets and estimate large ones? In a recurrent on-centre off-surround network, the answer lies in lateral inhibition: strong inhibition gives a precise code for small numbers, weak inhibition a…",
+          "authors": "Mrinmayi Banginwar, Rakesh Sengupta"
+        },
+        {
+          "title": "Modularity-preserving growth in neural networks",
+          "url": "https://arxiv.org/abs/2612.13240",
+          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "We numerically study two elementary biologically inspired models for growing neural networks, focusing on the interplay of spatial embedding, recurrent activity, external inputs and structural plasticity. The first model is shown to…",
+          "authors": "Sarah Götz, Hermann Kohlstedt, Wilhelm Braun"
+        },
+        {
+          "title": "Automatic Training and Optimization of Biorealistic Spiking Neural Networks via Exact, Event-Based Gradients",
+          "url": "https://arxiv.org/abs/2612.13289",
+          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Biorealistic neuron models, aiming to reproduce the broad dynamical repertoire of biological neurons, have the potential to replace the currently broadly used leaky integrate-and-fire (LIF) neurons in artificial spiking neural networks…",
+          "authors": "Lennart P. L. Landsmeer, Said Hamdioui, Christos Strydis"
+        },
+        {
+          "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+          "url": "https://arxiv.org/abs/2612.13658",
+          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and disease. Advances in diffusion MRI…",
+          "authors": "Stephen Kiilu, Kimberly L. Ray, Austin J. Leigh, Franco Pestilli"
+        },
+        {
+          "title": "Closed-form quantification of nonequilibrium in linear Langevin systems",
+          "url": "https://arxiv.org/abs/2612.12076",
+          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Systems held away from thermodynamic equilibrium violate the fluctuation-dissipation theorem (FDT), but measuring that violation from data has required perturbing the system or simulating its response. Here we show that for any…",
+          "authors": "Juan Manuel Monti, Tomás Berjaga-Buisan, Sebastián Manuel Geli, Yonatan Sanz-Perl, Morten L. Kringelbach, Gustavo Deco"
+        },
+        {
+          "title": "Backpropagation-Free Local Unsupervised Learning on Recurrent Neural Circuits",
+          "url": "https://arxiv.org/abs/2612.12218",
+          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Modern deep learning relies on multi-layer backpropagation, sequence-length activation buffers, global normalization (Softmax or partition functions), and often modality-specific network architectures. We propose a modality-agnostic,…",
+          "authors": "Taisuke Katayose"
+        }
+      ]
     },
     "market": {
       "label": "MARKET / 産業動向",
@@ -14,52 +63,52 @@
       "itemCount": 6,
       "items": [
         {
+          "title": "STAT+: Wyden memo lays out health care goals and cautions against compromising with GOP",
+          "url": "https://www.statnews.com/2026/12/08/democrats-health-care-ron-wyden-memo-drug-prices-aca-subsidies-medicare/?utm_campaign=rss",
+          "publishedDate": "Tue, 08 Dec 2026 18:29:19 +0000",
+          "source": "statnews.com",
+          "summary": "Oregon Sen. Ron Wyden wants Democrats to lower drug costs, restore ACA subsidies and expand Medicare benefits.",
+          "authors": "John Wilkerson"
+        },
+        {
+          "title": "EDS Society opposes reclassification of hypermobile Ehlers-Danlos, CEO says",
+          "url": "https://www.statnews.com/2026/12/08/eds-society-opposes-name-change-hypermobile-ehlers-danlos-syndrome/?utm_campaign=rss",
+          "publishedDate": "Tue, 08 Dec 2026 17:15:37 +0000",
+          "source": "statnews.com",
+          "summary": "A proposal to remove hEDS from the family of over a dozen Ehlers-Danlos syndromes has caused an uproar.",
+          "authors": "Isabella Cueto"
+        },
+        {
+          "title": "How age can shape your reaction to the measles",
+          "url": "https://www.statnews.com/2026/12/08/health-news-how-age-can-shape-your-reaction-to-measles/?utm_campaign=rss",
+          "publishedDate": "Tue, 08 Dec 2026 12:51:41 +0000",
+          "source": "statnews.com",
+          "summary": "Since the start of the year, there have been nearly 7,000 cases of measles — triple the number in 2025 — and at least 12 deaths. Learn more:",
+          "authors": "Amanda Erickson, Chelsea Cirruzzo,and Theresa Gaffney"
+        },
+        {
+          "title": "STAT+: As telehealth takes off on the mainland, doctors in Hawaiʻi heed the call",
+          "url": "https://www.statnews.com/2026/12/08/hawaii-er-doctors-trade-hospital-shifts-for-telehealth-jobs/?utm_campaign=rss",
+          "publishedDate": "Tue, 08 Dec 2026 09:30:00 +0000",
+          "source": "statnews.com",
+          "summary": "With a small but growing population of doctors licensed to practice across multiple U.S. states, Hawaii has become a telehealth hotspot.",
+          "authors": "Katie Palmer"
+        },
+        {
+          "title": "STAT+: MAHA nonprofit gets $1 million from rural health fund — with help from Dr. Oz",
+          "url": "https://www.statnews.com/2026/12/08/maha-center-grant-west-virginia-hospital-food-rfk-jr-nonprofit/?utm_campaign=rss",
+          "publishedDate": "Tue, 08 Dec 2026 09:30:00 +0000",
+          "source": "statnews.com",
+          "summary": "MAHA Center, which has not previously done direct public health work, received federal funds to overhaul hospital food in West Virginia.",
+          "authors": "Isabella Cueto"
+        },
+        {
           "title": "DEA limits kratom derivatives nationally",
           "url": "https://www.statnews.com/2026/12/07/health-news-dea-limits-kratom-derivatives-nationally/?utm_campaign=rss",
           "publishedDate": "Mon, 07 Dec 2026 13:07:22 +0000",
           "source": "statnews.com",
           "summary": "Federal officials have temporarily designated kratom derivatives 7-OH and MGPI as Schedule I substances when over a certain threshold in a product.",
           "authors": "Amanda Erickson and Theresa Gaffney"
-        },
-        {
-          "title": "STAT+: Inside Ro and Weight Watchers, race for profits is putting patients at risk, clinicians say",
-          "url": "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/?utm_campaign=rss",
-          "publishedDate": "Mon, 07 Dec 2026 09:30:00 +0000",
-          "source": "statnews.com",
-          "summary": "Two of the most well-known GLP-1 telehealth companies have been cutting costs and loosening clinical standards, current and former clinicians say.",
-          "authors": "Elaine Chen"
-        },
-        {
-          "title": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
-          "url": "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/?utm_campaign=rss",
-          "publishedDate": "Sun, 06 Dec 2026 18:46:57 +0000",
-          "source": "statnews.com",
-          "summary": "Two men transporting Ebola response supplies were killed in an armed attack in Congo, the WHO director-general said Sunday.",
-          "authors": "Associated Press"
-        },
-        {
-          "title": "Luigi Mangione says he&#8217;s &#8216;not a hero,&#8217; apologizes for killing UnitedHealthcare CEO",
-          "url": "https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo/?utm_campaign=rss",
-          "publishedDate": "Sun, 06 Dec 2026 18:39:07 +0000",
-          "source": "statnews.com",
-          "summary": "Luigi Mangione has apologized for killing UnitedHealthcare CEO Brian Thompson, saying in a court filing that he's \"not a hero.\"",
-          "authors": "Associated Press"
-        },
-        {
-          "title": "Hypermobile Ehlers-Danlos is getting a new name, and patients are furious",
-          "url": "https://www.statnews.com/2026/12/04/hypermobile-ehlers-danlos-syndrome-patients-upset-name-change-heds-hsd/?utm_campaign=rss",
-          "publishedDate": "Fri, 04 Dec 2026 19:34:27 +0000",
-          "source": "statnews.com",
-          "summary": "Patients fear that a new classification for a type of Ehlers-Danlos syndrome will lead to more people being disbelieved or overlooked.",
-          "authors": "Isabella Cueto"
-        },
-        {
-          "title": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
-          "url": "https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge/?utm_campaign=rss",
-          "publishedDate": "Fri, 04 Dec 2026 18:59:07 +0000",
-          "source": "statnews.com",
-          "summary": "The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith.",
-          "authors": "Associated Press"
         }
       ]
     },
@@ -69,51 +118,51 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "STAT+: Public health leaders approve new definition for measles-associated deaths",
-          "url": "https://www.statnews.com/2026/12/07/new-definition-measles-associated-death-council-state-territorial-epidemiologists/?utm_campaign=rss",
-          "publishedDate": "Tue, 08 Dec 2026 01:10:34 +0000",
+          "title": "Taking fish oil? A simple switch could help you absorb 25% more omega-3s",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261208005149.htm",
+          "publishedDate": "Tue, 08 Dec 2026 23:48:25 EST",
+          "source": "sciencedaily.com",
+          "summary": "A clinical trial found that chewable fish oil supplements delivered 25% greater overall omega-3 absorption and 50% higher peak blood levels than conventional soft-gel capsules. The findings suggest that a simple change in supplement format…",
+          "authors": ""
+        },
+        {
+          "title": "STAT+: House’s government funding bill would curb White House effort to control research grants",
+          "url": "https://www.statnews.com/2026/12/08/house-funding-bill-extends-block-on-omb-science-grant-control/?utm_campaign=rss",
+          "publishedDate": "Tue, 08 Dec 2026 22:43:44 +0000",
           "source": "statnews.com",
-          "summary": "A public health group adopted a new standard for what constitutes a death associated with measles, hoping to improve understanding about the disease’s impact.",
-          "authors": "Daniel Payne"
+          "summary": "Science advocates have become concerned that an extension of the ban would fall by the wayside.",
+          "authors": "Anil Oza and John Wilkerson"
         },
         {
-          "title": "Scientists discover a surprising source of protein we’ve been throwing away",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261201200740.htm",
-          "publishedDate": "Mon, 07 Dec 2026 04:47:47 EST",
-          "source": "sciencedaily.com",
-          "summary": "Common marigold flowers could hold the key to a surprising new source of sustainable plant-based protein. Their remarkable heat resistance, flavor-enhancing potential, and ability to improve food texture could turn discarded flowers into…",
-          "authors": ""
+          "title": "STAT+: Wyden memo lays out health care goals and cautions against compromising with GOP",
+          "url": "https://www.statnews.com/2026/12/08/democrats-health-care-ron-wyden-memo-drug-prices-aca-subsidies-medicare/?utm_campaign=rss",
+          "publishedDate": "Tue, 08 Dec 2026 18:29:19 +0000",
+          "source": "statnews.com",
+          "summary": "Oregon Sen. Ron Wyden wants Democrats to lower drug costs, restore ACA subsidies and expand Medicare benefits.",
+          "authors": "John Wilkerson"
         },
         {
-          "title": "A natural antibiotic disarms a deadly fungus without killing it",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm",
-          "publishedDate": "Mon, 07 Dec 2026 04:35:53 EST",
-          "source": "sciencedaily.com",
-          "summary": "Researchers have discovered that a naturally occurring bacterial antibiotic called gladiolin can effectively switch off the aggressive behavior of a potentially deadly fungus. It tricks Candida albicans into rapidly exhausting its glucose…",
-          "authors": ""
+          "title": "STAT+: New members, including some vaccine skeptics, quietly added to childhood vaccine injury panel",
+          "url": "https://www.statnews.com/2026/12/08/advisory-commission-childhood-vaccine-injury-panel-hhs-new-members/?utm_campaign=rss",
+          "publishedDate": "Tue, 08 Dec 2026 17:56:13 +0000",
+          "source": "statnews.com",
+          "summary": "Federal officials have quietly remade the Advisory Commission on Childhood Vaccines, restacking it with new members with vaccine-skeptical viewpoints.",
+          "authors": "Chelsea Cirruzzo"
         },
         {
-          "title": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70%",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
-          "publishedDate": "Mon, 07 Dec 2026 04:20:21 EST",
-          "source": "sciencedaily.com",
-          "summary": "A pioneering mRNA vaccine reduced the size of neuroblastoma tumors by 70% and delayed their development in preclinical experiments. The innovative technology could open the door to more effective and personalized treatments for some of the…",
-          "authors": ""
+          "title": "STAT+: How a MAHA nonprofit got $1 million from the rural hospital fund",
+          "url": "https://www.statnews.com/2026/12/08/congress-deal-to-avoid-shutdown-maha-nonprofit-dc-diagnosis/?utm_campaign=rss",
+          "publishedDate": "Tue, 08 Dec 2026 17:08:59 +0000",
+          "source": "statnews.com",
+          "summary": "Congress is racing to avoid a shutdown, and how a little-known MAHA nonprofit got a piece of the rural health fund.",
+          "authors": "John Wilkerson"
         },
         {
-          "title": "Diabetes study reveals the hidden cost of keeping blood sugar too steady",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261203012936.htm",
-          "publishedDate": "Mon, 07 Dec 2026 03:48:28 EST",
+          "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
+          "publishedDate": "Tue, 08 Dec 2026 07:30:59 EST",
           "source": "sciencedaily.com",
-          "summary": "People with diabetes may enjoy a better quality of life when they allow for some natural blood sugar fluctuations while maintaining healthy glucose levels. Researchers suggest that the pressure to achieve perfectly stable blood sugar could…",
-          "authors": ""
-        },
-        {
-          "title": "Keto diets may trigger weight loss for all the wrong reasons",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261201200718.htm",
-          "publishedDate": "Sun, 06 Dec 2026 23:49:30 EST",
-          "source": "sciencedaily.com",
-          "summary": "The weight-loss effects of ketogenic diets may depend on two overlooked factors: protein intake and genetics. Researchers discovered that an extremely low-protein keto diet triggered liver stress and inflammation in genetically susceptible…",
+          "summary": "Scientists have cracked some of the hidden rules that allow glioblastoma cells to change their identities and evade treatment. By manipulating key molecular switches, researchers were able to make these aggressive cancer cells less…",
           "authors": ""
         }
       ]
@@ -121,61 +170,86 @@
     "aineuro": {
       "label": "AI for NEURO",
       "sublabel": "rss.arxiv.org + rss.arxiv.org",
-      "itemCount": 0,
-      "items": []
+      "itemCount": 6,
+      "items": [
+        {
+          "title": "Hard Resets Compose: Exact Time-Parallel Spiking Neurons via Piecewise-Affine Map Scans",
+          "url": "https://arxiv.org/abs/2612.11799",
+          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "How does the reset rule determine whether a spiking neuron can be parallelized efficiently across time? The hard reset of a leaky integrate-and-fire (LIF) neuron is widely viewed as preventing time-parallelism, prompting methods that drop,…",
+          "authors": "Dekun Yang"
+        },
+        {
+          "title": "Beyond Scalar Fitness: Counterfactual Feedback for LLM-Driven Automated Heuristic Design",
+          "url": "https://arxiv.org/abs/2612.11831",
+          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Large language model-driven automated heuristic design (LLM-AHD) discovers executable heuristics for combinatorial optimization directly in program space. However, prevailing LLM-AHD frameworks provide only instance-level scalar fitness to…",
+          "authors": "Tianao Kang, Yang Tang"
+        },
+        {
+          "title": "Shared recall errors under cue rewiring in a modular associative memory",
+          "url": "https://arxiv.org/abs/2612.12835",
+          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Two copies of an associative memory can recall the same pattern with equal accuracy and still fail at different sites. How many cue inputs must change for a finite fraction of those errors to move? We study a binary recurrent array that…",
+          "authors": "Hao Tan, Wenwen Jiang, Zekai Zuo"
+        },
+        {
+          "title": "Proven Approximation Guarantees for the MOEA/D Multi-Objective Optimizer",
+          "url": "https://arxiv.org/abs/2612.13169",
+          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Recent theoretical advances have established approximation guarantees for the multiobjective evolutionary algorithms (MOEAs) of popular non-dominated sorting series. However, no such systematic analysis for the standard MOEA/D, another…",
+          "authors": "Jialin Tu, Weijie Zheng, Benjamin Doerr"
+        },
+        {
+          "title": "From Offline Pretraining to In-Situ Adaptation: Feedback Control Optimizer for Spiking Neural Networks",
+          "url": "https://arxiv.org/abs/2612.13175",
+          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Biologically inspired spiking neural networks (SNNs), combined with neuromorphic hardware, offer a promising route toward low-power, event-based computation. Trained with local learning rules, SNNs are well suited for online and on-chip…",
+          "authors": "Xingshuo Wen, Mingjay Yang, Michael Schiek, John-Paul Strachan"
+        },
+        {
+          "title": "Partial backpropagation for efficient neural network training and adaptation",
+          "url": "https://arxiv.org/abs/2612.11777",
+          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Omitting gradients from early network layers can reduce computation, but the resulting time savings depend on how omitted updates affect learning. We examined how update scheduling, optimizer-state treatment, and execution conditions…",
+          "authors": "Osmar Pinto Neto"
+        }
+      ]
     },
     "bci": {
       "label": "BCI / ニューラルインターフェース",
       "sublabel": "techcrunch.com + rss.arxiv.org +1",
-      "itemCount": 6,
+      "itemCount": 3,
       "items": [
         {
-          "title": "BrainQ aims to cure stroke and spinal cord injuries through mind-reader tech",
-          "url": "https://techcrunch.com/2018/02/27/brainq-aims-to-cure-stroke-and-spinal-cord-injuries-through-mind-reader-tech/",
-          "publishedDate": "Tue, 27 Feb 2018 18:34:06 +0000",
-          "source": "techcrunch.com",
-          "summary": "Israel-based BrainQ is a new neurotech startup hoping to take on brain-computer interface (BCI) companies Kernel and Neuralink. But it's early days in this industry, including for BrainQ, which plans to use a non-surgically embedded EEG…",
-          "authors": "Sarah Buhr"
+          "title": "Beyond Reconstruction Error: Evaluating Missing-Channel EEG Recovery by Prediction Preservation in Brain-Computer Interfaces",
+          "url": "https://arxiv.org/abs/2612.12584",
+          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "When electrodes fail after a brain-computer interface (BCI) has been calibrated, the missing electroencephalography (EEG) channels are usually reconstructed so that the decoder can continue to operate, and the reconstruction method is…",
+          "authors": "Jiwoon Lee, Youngshin Kang, Junghwan Lee, Syed Bahauddin Alam, Cheolsoo Park"
         },
         {
-          "title": "Elon Musk-backed Neuralink to detail its progress on upgrading the brain to keep pace with AI",
-          "url": "https://techcrunch.com/2019/07/12/elon-musk-backed-neuralink-to-detail-its-progress-on-upgrading-the-brain-to-keep-pace-with-ai/",
-          "publishedDate": "Fri, 12 Jul 2019 14:02:04 +0000",
-          "source": "techcrunch.com",
-          "summary": "Elon Musk&#8217;s brain computer interface (BCI) venture Neuralink will provide some more insight into what they&#8217;ve been working on for the past two years, during which time we&#8217;ve heard very little in the way of updates on…",
-          "authors": "Darrell Etherington"
+          "title": "Flash timing shapes decoder transfer across stimulus codes in c-VEP brain-computer interfaces",
+          "url": "https://arxiv.org/abs/2612.12405",
+          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Objective. Brain-computer interfaces based on code-modulated visual evoked potentials (c-VEPs) require calibration for new users and stimulus codes, limiting their flexibility. This study investigated which parts of a reconvolution decoder…",
+          "authors": "Soroush Zare, Ye Sun"
         },
         {
-          "title": "Neuralink human testing has reportedly received one FDA rejection already",
-          "url": "https://techcrunch.com/2023/03/02/neuralink-human-testing-has-reportedly-received-one-fda-rejection-already/",
-          "publishedDate": "Thu, 02 Mar 2023 18:15:34 +0000",
-          "source": "techcrunch.com",
-          "summary": "Neuralink&#8217;s ambition to provide a brain-computer interface orders of magnitude better than what&#8217;s out there now has hit headwinds with the FDA, Reuters reports. The agency reportedly rejected the company&#8217;s application to…",
-          "authors": "Devin Coldewey"
-        },
-        {
-          "title": "Elon Musk sets update on brain-computer interface company Neuralink for August 28",
-          "url": "https://techcrunch.com/2020/07/09/elon-musk-sets-update-on-brain-computer-interface-company-neuralink-for-august-28/",
-          "publishedDate": "Thu, 09 Jul 2020 12:59:03 +0000",
-          "source": "techcrunch.com",
-          "summary": "Elon Musk said on Twitter this week that Neuralink, the company he founded in 2016 to develop computer-brain interfaces for the explicit purpose of helping humans keep pace with advanced artificial intelligence, will provide an update on…",
-          "authors": "Darrell Etherington"
-        },
-        {
-          "title": "Researchers create first mind-controlled robot arm that works well without surgery",
-          "url": "https://techcrunch.com/2019/06/20/researchers-create-first-mind-controlled-robot-arm-that-works-well-without-surgery/",
-          "publishedDate": "Thu, 20 Jun 2019 17:19:21 +0000",
-          "source": "techcrunch.com",
-          "summary": "Carnegie Mellon researchers working with peers from the University of Minnesota have made a big breakthrough in brain-computer interface (BCI) and robotic technology: They&#8217;ve developed a way for a person to control a robot arm with…",
-          "authors": "Darrell Etherington"
-        },
-        {
-          "title": "After Neuralink, Max Hodak is building something even wilder",
-          "url": "https://techcrunch.com/2025/12/05/after-neuralink-max-hodak-is-building-something-stranger/",
-          "publishedDate": "Fri, 05 Dec 2025 12:56:47 +0000",
-          "source": "techcrunch.com",
-          "summary": "\"You could really, in a very fundamental sense, talk about redrawing the border around a brain,\" Hodak says, \"possibly to include four hemispheres, or a device, or a whole group of people.\"",
-          "authors": "Connie Loizos"
+          "title": "Quality-Aware HRRP Target Recognition Network for Multistatic Radar Systems",
+          "url": "https://arxiv.org/abs/2612.11859",
+          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Radar automatic target recognition (RATR) based on high-resolution range profile (HRRP) has attracted increasing attention for its ability to capture fine-grained structural features. However, in multistatic radar systems, heterogeneous…",
+          "authors": "Guozheng Sun, Lei Wang, Yanhao Wang, Yimin Liu"
         }
       ]
     }
