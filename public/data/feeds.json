@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T07:05:31.695Z",
+  "generatedAt": "2026-12-10T10:46:33.798Z",
   "schemaVersion": 1,
   "categories": {
     "papers": {
@@ -8,52 +8,52 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "Regulating the inhibition parameter: a two-timescale control model of numerosity range switching",
-          "url": "https://arxiv.org/abs/2612.12806",
-          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "title": "Reliability and stability of EEG features commonly used to predict neurodevelopmental outcomes",
+          "url": "https://arxiv.org/abs/2612.15354",
+          "publishedDate": "Thu, 10 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "How can one neural network both subitize small sets and estimate large ones? In a recurrent on-centre off-surround network, the answer lies in lateral inhibition: strong inhibition gives a precise code for small numbers, weak inhibition a…",
-          "authors": "Mrinmayi Banginwar, Rakesh Sengupta"
+          "summary": "Features obtained from electroencephalography (EEG) need to be reliable within participants and to discriminate between participants to qualify as clinically relevant predictors of neurodevelopmental outcomes. Little is currently known…",
+          "authors": "Roman Kessler, Michael A Skeide"
         },
         {
-          "title": "Modularity-preserving growth in neural networks",
-          "url": "https://arxiv.org/abs/2612.13240",
-          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "title": "Between-system dependencies: the block level of higher-order interactions in network physiology",
+          "url": "https://arxiv.org/abs/2612.15122",
+          "publishedDate": "Thu, 10 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "We numerically study two elementary biologically inspired models for growing neural networks, focusing on the interplay of spatial embedding, recurrent activity, external inputs and structural plasticity. The first model is shown to…",
-          "authors": "Sarah Götz, Hermann Kohlstedt, Wilhelm Braun"
+          "summary": "Network physiology investigates coordination among interacting physiological systems. Higher-order analysis has extended this program beyond pairwise couplings, but most applications consider either several units within one system or a…",
+          "authors": "Elkaïoum M. Moutuou, Habib Benali"
         },
         {
-          "title": "Automatic Training and Optimization of Biorealistic Spiking Neural Networks via Exact, Event-Based Gradients",
-          "url": "https://arxiv.org/abs/2612.13289",
-          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "title": "Global Contraction and Relaxation in Inhibitory Noisy Integrate-and-Fire Networks",
+          "url": "https://arxiv.org/abs/2612.15302",
+          "publishedDate": "Thu, 10 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Biorealistic neuron models, aiming to reproduce the broad dynamical repertoire of biological neurons, have the potential to replace the currently broadly used leaky integrate-and-fire (LIF) neurons in artificial spiking neural networks…",
-          "authors": "Lennart P. L. Landsmeer, Said Hamdioui, Christos Strydis"
+          "summary": "For the instantaneous nonlinear noisy leaky integrate-and-fire equation with constant diffusion, we prove global exponential relaxation at every inhibitory strength and every pair of reset and firing voltages. The initial density is a…",
+          "authors": "Dyuman Bhattacharya"
         },
         {
-          "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
-          "url": "https://arxiv.org/abs/2612.13658",
-          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "title": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
+          "url": "https://arxiv.org/abs/2612.06281",
+          "publishedDate": "Thu, 10 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and disease. Advances in diffusion MRI…",
-          "authors": "Stephen Kiilu, Kimberly L. Ray, Austin J. Leigh, Franco Pestilli"
+          "summary": "We study how recurrence shapes sparse-reward learning in linear recurrent networks trained with a linearised REINFORCE rule in a high-dimensional teacher-student setting. We show that learning is governed by the temporal responses of the…",
+          "authors": "Dimitra Maoutsa"
         },
         {
-          "title": "Closed-form quantification of nonequilibrium in linear Langevin systems",
-          "url": "https://arxiv.org/abs/2612.12076",
-          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "title": "Where does the rule live? Width allocation and trial stage shape the division of labor in recurrent networks for working memory",
+          "url": "https://arxiv.org/abs/2612.08577",
+          "publishedDate": "Thu, 10 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Systems held away from thermodynamic equilibrium violate the fluctuation-dissipation theorem (FDT), but measuring that violation from data has required perturbing the system or simulating its response. Here we show that for any…",
-          "authors": "Juan Manuel Monti, Tomás Berjaga-Buisan, Sebastián Manuel Geli, Yonatan Sanz-Perl, Morten L. Kringelbach, Gustavo Deco"
+          "summary": "When an animal makes an error in a working-memory task, it may have lost the item or applied the wrong rule, and behavior alone cannot tell these apart. Neural recordings could, but a variable that is decodable from an area need not be…",
+          "authors": "Xuanyu Yang"
         },
         {
-          "title": "Backpropagation-Free Local Unsupervised Learning on Recurrent Neural Circuits",
-          "url": "https://arxiv.org/abs/2612.12218",
-          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "title": "Sampling on Discrete Spaces with Temporal Point Processes",
+          "url": "https://arxiv.org/abs/2603.09089",
+          "publishedDate": "Thu, 10 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Modern deep learning relies on multi-layer backpropagation, sequence-length activation buffers, global normalization (Softmax or partition functions), and often modality-specific network architectures. We propose a modality-agnostic,…",
-          "authors": "Taisuke Katayose"
+          "summary": "Temporal point processes offer a powerful framework for sampling from discrete distributions, yet they remain underutilized in existing literature. We show how to construct, for any target multivariate count distribution with…",
+          "authors": "Cameron A. Stewart (Gatsby Computational Neuroscience Unit, University College London, London, U.K), Maneesh Sahani (Gatsby Computational Neuroscience Unit, University College London, London, U.K)"
         }
       ]
     },
@@ -62,6 +62,30 @@
       "sublabel": "statnews.com",
       "itemCount": 6,
       "items": [
+        {
+          "title": "STAT+: Democrats plan to highlight health insurers’ flaws as they press for &#8216;Medicare for All&#8217;",
+          "url": "https://www.statnews.com/2026/12/09/sanders-wyden-medicare-for-all-hearings-insurance-ceo/?utm_campaign=rss",
+          "publishedDate": "Wed, 09 Dec 2026 19:06:21 +0000",
+          "source": "statnews.com",
+          "summary": "Two top Democrats are building the case for Medicare for All as they prepare to take power.",
+          "authors": "John Wilkerson"
+        },
+        {
+          "title": "Earlier measles vaccination recommended for infants traveling near outbreaks",
+          "url": "https://www.statnews.com/2026/12/09/early-measles-vaccine-infants-new-recommendation-aap/?utm_campaign=rss",
+          "publishedDate": "Wed, 09 Dec 2026 16:00:00 +0000",
+          "source": "statnews.com",
+          "summary": "Citing increased risks of measles exposure during travel, the American Academy of Pediatrics advises earlier MMR vaccination for infants.",
+          "authors": "Elizabeth Cooney"
+        },
+        {
+          "title": "Journal editors: Diabetes Association CEO must go",
+          "url": "https://www.statnews.com/2026/12/09/health-news-journal-editors-say-diabetes-association-ceo-must-go/?utm_campaign=rss",
+          "publishedDate": "Wed, 09 Dec 2026 12:48:49 +0000",
+          "source": "statnews.com",
+          "summary": "It’s not over. Six months after the American Diabetes Association split apart over a political protest, the after-tremors continue.",
+          "authors": "Theresa Gaffney and Elizabeth Cooney"
+        },
         {
           "title": "STAT+: Wyden memo lays out health care goals and cautions against compromising with GOP",
           "url": "https://www.statnews.com/2026/12/08/democrats-health-care-ron-wyden-memo-drug-prices-aca-subsidies-medicare/?utm_campaign=rss",
@@ -85,30 +109,6 @@
           "source": "statnews.com",
           "summary": "Since the start of the year, there have been nearly 7,000 cases of measles — triple the number in 2025 — and at least 12 deaths. Learn more:",
           "authors": "Amanda Erickson, Chelsea Cirruzzo,and Theresa Gaffney"
-        },
-        {
-          "title": "STAT+: As telehealth takes off on the mainland, doctors in Hawaiʻi heed the call",
-          "url": "https://www.statnews.com/2026/12/08/hawaii-er-doctors-trade-hospital-shifts-for-telehealth-jobs/?utm_campaign=rss",
-          "publishedDate": "Tue, 08 Dec 2026 09:30:00 +0000",
-          "source": "statnews.com",
-          "summary": "With a small but growing population of doctors licensed to practice across multiple U.S. states, Hawaii has become a telehealth hotspot.",
-          "authors": "Katie Palmer"
-        },
-        {
-          "title": "STAT+: MAHA nonprofit gets $1 million from rural health fund — with help from Dr. Oz",
-          "url": "https://www.statnews.com/2026/12/08/maha-center-grant-west-virginia-hospital-food-rfk-jr-nonprofit/?utm_campaign=rss",
-          "publishedDate": "Tue, 08 Dec 2026 09:30:00 +0000",
-          "source": "statnews.com",
-          "summary": "MAHA Center, which has not previously done direct public health work, received federal funds to overhaul hospital food in West Virginia.",
-          "authors": "Isabella Cueto"
-        },
-        {
-          "title": "DEA limits kratom derivatives nationally",
-          "url": "https://www.statnews.com/2026/12/07/health-news-dea-limits-kratom-derivatives-nationally/?utm_campaign=rss",
-          "publishedDate": "Mon, 07 Dec 2026 13:07:22 +0000",
-          "source": "statnews.com",
-          "summary": "Federal officials have temporarily designated kratom derivatives 7-OH and MGPI as Schedule I substances when over a certain threshold in a product.",
-          "authors": "Amanda Erickson and Theresa Gaffney"
         }
       ]
     },
@@ -117,6 +117,38 @@
       "sublabel": "statnews.com + sciencedaily.com",
       "itemCount": 6,
       "items": [
+        {
+          "title": "STAT+: Democrats plan to highlight health insurers’ flaws as they press for &#8216;Medicare for All&#8217;",
+          "url": "https://www.statnews.com/2026/12/09/sanders-wyden-medicare-for-all-hearings-insurance-ceo/?utm_campaign=rss",
+          "publishedDate": "Wed, 09 Dec 2026 19:06:21 +0000",
+          "source": "statnews.com",
+          "summary": "Two top Democrats are building the case for Medicare for All as they prepare to take power.",
+          "authors": "John Wilkerson"
+        },
+        {
+          "title": "STAT+: NIH director says he would step down if political pressure derailed agency’s mission",
+          "url": "https://www.statnews.com/2026/12/09/nih-director-jay-bhattacharya-would-resign-over-political-interference/?utm_campaign=rss",
+          "publishedDate": "Wed, 09 Dec 2026 18:29:01 +0000",
+          "source": "statnews.com",
+          "summary": "NIH Director Jay Bhattacharya said he would step down if political pressure derailed his mission to “carve out a space for scientists to do their work.”",
+          "authors": "Daniel Payne and Anil Oza"
+        },
+        {
+          "title": "Popular salty snacks linked to 32% higher risk of chronic bowel disease",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261208005144.htm",
+          "publishedDate": "Wed, 09 Dec 2026 07:10:03 EST",
+          "source": "sciencedaily.com",
+          "summary": "Teenagers who frequently eat salty snacks may face a substantially higher risk of developing inflammatory bowel disease in young adulthood. Meanwhile, diets rich in fruit and fish during certain stages of childhood and adolescence were…",
+          "authors": ""
+        },
+        {
+          "title": "Breakthrough drug reverses signs of skin aging and dramatically speeds healing",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209014531.htm",
+          "publishedDate": "Wed, 09 Dec 2026 04:46:59 EST",
+          "source": "sciencedaily.com",
+          "summary": "Researchers have discovered a promising way to restore the healing power of aging skin by clearing away old, damaged cells that accumulate over time. When applied directly to the skin of older mice, a drug called ABT-263 significantly…",
+          "authors": ""
+        },
         {
           "title": "Taking fish oil? A simple switch could help you absorb 25% more omega-3s",
           "url": "https://www.sciencedaily.com/releases/2026/12/261208005149.htm",
@@ -132,38 +164,6 @@
           "source": "statnews.com",
           "summary": "Science advocates have become concerned that an extension of the ban would fall by the wayside.",
           "authors": "Anil Oza and John Wilkerson"
-        },
-        {
-          "title": "STAT+: Wyden memo lays out health care goals and cautions against compromising with GOP",
-          "url": "https://www.statnews.com/2026/12/08/democrats-health-care-ron-wyden-memo-drug-prices-aca-subsidies-medicare/?utm_campaign=rss",
-          "publishedDate": "Tue, 08 Dec 2026 18:29:19 +0000",
-          "source": "statnews.com",
-          "summary": "Oregon Sen. Ron Wyden wants Democrats to lower drug costs, restore ACA subsidies and expand Medicare benefits.",
-          "authors": "John Wilkerson"
-        },
-        {
-          "title": "STAT+: New members, including some vaccine skeptics, quietly added to childhood vaccine injury panel",
-          "url": "https://www.statnews.com/2026/12/08/advisory-commission-childhood-vaccine-injury-panel-hhs-new-members/?utm_campaign=rss",
-          "publishedDate": "Tue, 08 Dec 2026 17:56:13 +0000",
-          "source": "statnews.com",
-          "summary": "Federal officials have quietly remade the Advisory Commission on Childhood Vaccines, restacking it with new members with vaccine-skeptical viewpoints.",
-          "authors": "Chelsea Cirruzzo"
-        },
-        {
-          "title": "STAT+: How a MAHA nonprofit got $1 million from the rural hospital fund",
-          "url": "https://www.statnews.com/2026/12/08/congress-deal-to-avoid-shutdown-maha-nonprofit-dc-diagnosis/?utm_campaign=rss",
-          "publishedDate": "Tue, 08 Dec 2026 17:08:59 +0000",
-          "source": "statnews.com",
-          "summary": "Congress is racing to avoid a shutdown, and how a little-known MAHA nonprofit got a piece of the rural health fund.",
-          "authors": "John Wilkerson"
-        },
-        {
-          "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
-          "publishedDate": "Tue, 08 Dec 2026 07:30:59 EST",
-          "source": "sciencedaily.com",
-          "summary": "Scientists have cracked some of the hidden rules that allow glioblastoma cells to change their identities and evade treatment. By manipulating key molecular switches, researchers were able to make these aggressive cancer cells less…",
-          "authors": ""
         }
       ]
     },
@@ -173,85 +173,61 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "Hard Resets Compose: Exact Time-Parallel Spiking Neurons via Piecewise-Affine Map Scans",
-          "url": "https://arxiv.org/abs/2612.11799",
-          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "title": "CMA-MAPPO: Integrating Covariance Matrix Adaptation Evolution Strategy with Multi-Agent Proximal Policy Optimization for enhanced exploration in sparse-reward environments",
+          "url": "https://arxiv.org/abs/2612.14101",
+          "publishedDate": "Thu, 10 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "How does the reset rule determine whether a spiking neuron can be parallelized efficiently across time? The hard reset of a leaky integrate-and-fire (LIF) neuron is widely viewed as preventing time-parallelism, prompting methods that drop,…",
-          "authors": "Dekun Yang"
+          "summary": "CMA-MAPPO combines multi-agent Proximal Policy Optimization (MAPPO) with the Covariance Matrix Adaptation Evolution Strategy (CMA-ES) to improve exploration in dynamic environments with sparse rewards. An inner PPO loop trains a shared…",
+          "authors": "Amir Hossein Khatami"
         },
         {
-          "title": "Beyond Scalar Fitness: Counterfactual Feedback for LLM-Driven Automated Heuristic Design",
-          "url": "https://arxiv.org/abs/2612.11831",
-          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "title": "Dynamic-aperture optimization of a steady-state microbunching ring model using neural priors and local Gaussian processes",
+          "url": "https://arxiv.org/abs/2612.14435",
+          "publishedDate": "Thu, 10 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Large language model-driven automated heuristic design (LLM-AHD) discovers executable heuristics for combinatorial optimization directly in program space. However, prevailing LLM-AHD frameworks provide only instance-level scalar fitness to…",
-          "authors": "Tianao Kang, Yang Tang"
+          "summary": "Expensive multiobjective optimization aims to obtain a high-quality, well-distributed Pareto front under a limited budget of function evaluations (FE). In accelerator design, optimizing dynamic aperture (DA) and momentum acceptance (MA)…",
+          "authors": "Lei Hu, Zhilong Pan, Jingyuan Zhao, Chuanxiang Tang, Xiujie Deng"
         },
         {
-          "title": "Shared recall errors under cue rewiring in a modular associative memory",
-          "url": "https://arxiv.org/abs/2612.12835",
-          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "title": "A Composable Framework Enabling Substrate-Aware Training for Mixed-Signal Neuromorphic Hardware",
+          "url": "https://arxiv.org/abs/2612.14934",
+          "publishedDate": "Thu, 10 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Two copies of an associative memory can recall the same pattern with equal accuracy and still fail at different sites. How many cue inputs must change for a finite fraction of those errors to move? We study a binary recurrent array that…",
-          "authors": "Hao Tan, Wenwen Jiang, Zekai Zuo"
+          "summary": "Training spiking neural networks with machine-learning- inspired gradient methods on mixed-signal neuromorphic hardware is challenging: physical substrates are \"non-differentiable\", only partially observable, and exhibit stochasticity,…",
+          "authors": "Tim Auberer, Elias Arnold, Eric Müller, Johannes Schemmel"
         },
         {
-          "title": "Proven Approximation Guarantees for the MOEA/D Multi-Objective Optimizer",
-          "url": "https://arxiv.org/abs/2612.13169",
-          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "title": "SHARP: Sparse Hardware for Accurate Recurrent Processing",
+          "url": "https://arxiv.org/abs/2612.15178",
+          "publishedDate": "Thu, 10 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Recent theoretical advances have established approximation guarantees for the multiobjective evolutionary algorithms (MOEAs) of popular non-dominated sorting series. However, no such systematic analysis for the standard MOEA/D, another…",
-          "authors": "Jialin Tu, Weijie Zheng, Benjamin Doerr"
+          "summary": "Spiking neural networks (SNNs) promise energy-efficient inference, since silent neurons trigger no synaptic computation. On Graph- ics Processing Units (GPUs), however, every neuron in an SNN is updated at every step. Most SNNs use point…",
+          "authors": "Riccardo Revalor, Adam H. Ross, Jalees Rehman, Debjit Pal"
         },
         {
-          "title": "From Offline Pretraining to In-Situ Adaptation: Feedback Control Optimizer for Spiking Neural Networks",
-          "url": "https://arxiv.org/abs/2612.13175",
-          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "title": "Unlocking Pretrained Optimizers for Constrained Black-Box Optimization",
+          "url": "https://arxiv.org/abs/2612.15387",
+          "publishedDate": "Thu, 10 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Biologically inspired spiking neural networks (SNNs), combined with neuromorphic hardware, offer a promising route toward low-power, event-based computation. Trained with local learning rules, SNNs are well suited for online and on-chip…",
-          "authors": "Xingshuo Wen, Mingjay Yang, Michael Schiek, John-Paul Strachan"
+          "summary": "Pretrained optimizers generalize across diverse objective landscapes, yet functional constraints can change the requirements of effective search even for a fixed objective. Learning to coordinate objective improvement with feasibility…",
+          "authors": "Yan Zhuang, Xingyu Wu, Kay Chen Tan"
         },
         {
-          "title": "Partial backpropagation for efficient neural network training and adaptation",
-          "url": "https://arxiv.org/abs/2612.11777",
-          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "title": "Learning Nudges for Conditional Cooperation: A Multi-Agent Reinforcement Learning Model",
+          "url": "https://arxiv.org/abs/2409.09509",
+          "publishedDate": "Thu, 10 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Omitting gradients from early network layers can reduce computation, but the resulting time savings depend on how omitted updates affect learning. We examined how update scheduling, optimizer-state treatment, and execution conditions…",
-          "authors": "Osmar Pinto Neto"
+          "summary": "The public goods game describes a social dilemma in which a large proportion of agents act as conditional cooperators (CC): they only act cooperatively if they see others acting cooperatively because they satisfice with the social norm to…",
+          "authors": "Shatayu Kulkarni, Sabine Brunswicker"
         }
       ]
     },
     "bci": {
       "label": "BCI / ニューラルインターフェース",
       "sublabel": "techcrunch.com + rss.arxiv.org +1",
-      "itemCount": 3,
-      "items": [
-        {
-          "title": "Beyond Reconstruction Error: Evaluating Missing-Channel EEG Recovery by Prediction Preservation in Brain-Computer Interfaces",
-          "url": "https://arxiv.org/abs/2612.12584",
-          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "When electrodes fail after a brain-computer interface (BCI) has been calibrated, the missing electroencephalography (EEG) channels are usually reconstructed so that the decoder can continue to operate, and the reconstruction method is…",
-          "authors": "Jiwoon Lee, Youngshin Kang, Junghwan Lee, Syed Bahauddin Alam, Cheolsoo Park"
-        },
-        {
-          "title": "Flash timing shapes decoder transfer across stimulus codes in c-VEP brain-computer interfaces",
-          "url": "https://arxiv.org/abs/2612.12405",
-          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Objective. Brain-computer interfaces based on code-modulated visual evoked potentials (c-VEPs) require calibration for new users and stimulus codes, limiting their flexibility. This study investigated which parts of a reconvolution decoder…",
-          "authors": "Soroush Zare, Ye Sun"
-        },
-        {
-          "title": "Quality-Aware HRRP Target Recognition Network for Multistatic Radar Systems",
-          "url": "https://arxiv.org/abs/2612.11859",
-          "publishedDate": "Wed, 09 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Radar automatic target recognition (RATR) based on high-resolution range profile (HRRP) has attracted increasing attention for its ability to capture fine-grained structural features. However, in multistatic radar systems, heterogeneous…",
-          "authors": "Guozheng Sun, Lei Wang, Yanhao Wang, Yimin Liu"
-        }
-      ]
+      "itemCount": 0,
+      "error": "no BCI-keyword match in fetched feed",
+      "items": []
     }
   }
 }
