@@ -1,5 +1,26 @@
 [
   {
+    "generatedAt": "2026-12-12T11:57:37.499Z",
+    "date": "2026-12-12",
+    "topic": "脳情報科学の最新研究",
+    "templateName": "neuro-ai-bridge",
+    "riskScore": 0,
+    "paperTitle": "BEOS-NAS: Bayesian Evidential Neural Architecture Search for Open-Set Bearing Fault Diagnosis from Vibration Sensor Data.",
+    "paperLink": "https://pubmed.ncbi.nlm.nih.gov/43177318/",
+    "formatted": "この研究データ、知らないままでいいですか？\n\n脳科学とAI——その境界線が消えつつある。\n\n脳情報科学の最新研究に関する本研究が、\n両分野を橋渡しする決定的な知見を示しています。\n\n🔬 脳情報科学\n\n📊 注目すべきデータ：\n→ Experiments on the three sensor datasets yield mean AUROC values of 96.4%&#xb1;0.5% and 92.8%&#xb1;0.8% under within-condition and cross-condition open-set protocols, respectively.\n\n注目すべきは、\n脳の情報処理原理と\n最新のAIアルゴリズムの間に\n驚くほどの類似性が見られること。\n\n計算論的神経科学の知見が\n次世代の計算モデルを設計するヒントになる。\nこの研究はその仮説を強力に支持しています。\n\n神経科学者とAIエンジニア、\n今こそ対話が必要な時です。\n\n📄 BEOS-NAS: Bayesian Evidential Neural Architecture Search for Open-Set Bearing Fault Diagnosis from Vibration Sensor Data.\n🔗 https://pubmed.ncbi.nlm.nih.gov/43177318/\n\n---\n\nこの研究をきっかけに、何か新しいアイデアが浮かんだ方はいますか？\n\n#Neuroscience #脳科学 #脳情報 #ComputationalNeuroscience #ニューロテック",
+    "summaryJP": "脳情報科学の最新研究 — 脳科学とAIをつなぐ研究（計算論的神経科学）",
+    "paperAuthors": "Chenhui Zhao, Zuyu Li, Yueheng Tang, Wai Yie Leong, Feifan Zhang",
+    "publishedDate": "2026-12-12",
+    "paperId": "43177318",
+    "paperSource": "pubmed",
+    "themeArea": "計算論的神経科学",
+    "jpKeywords": [
+      "脳情報科学"
+    ],
+    "abstractExcerpt": "Open-set bearing fault diagnosis must extract reliable health information from vibration sensor measurements while rejecting fault types absent from training. This study uses sensor-acquired vibration recordings from three public…",
+    "figureUrls": []
+  },
+  {
     "generatedAt": "2026-12-11T11:45:38.630Z",
     "date": "2026-12-11",
     "topic": "認知的柔軟性と大規模言語モデル(LLM)",
@@ -1230,26 +1251,5 @@
     "figureUrls": [
       "https://arxiv.org/html/2610.30364/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg=="
     ]
-  },
-  {
-    "generatedAt": "2026-10-23T00:54:16.887Z",
-    "date": "2026-10-23",
-    "topic": "脳情報科学の最新研究",
-    "templateName": "three-insights",
-    "riskScore": 0,
-    "paperTitle": "Bootstrapping Life-Inspired Machine Intelligence: The Biological Route from Chemistry to Cognition and Creativity",
-    "paperLink": "https://arxiv.org/abs/2602.08079",
-    "formatted": "この研究データ、知らないままでいいですか？\n\nこの研究から得られる3つの重要な示唆。\n\n脳情報科学の最新研究の最新成果を整理しました。\n\n🔬 脳情報科学\n\n> Achieving advanced machine intelligence remains a central challenge in AI research, often approached through scaling neural architectures and generative models. However, biological systems offer a broader repertoire of strategies for adaptive, goal-directed behavior - strategies...\n\n①【方法論の革新】\nこの研究が採用したアプローチ自体が、\n脳情報科学の今後の標準になり得る。\n\n②【分野横断の波及効果】\n神経科学に留まらず、\nAI設計やデータサイエンスへの応用可能性が高い。\n\n③【未解決の問い】\nこの成果が新たに投げかける問いにも注目すべき。\n次のブレイクスルーの種はここにある。\n\n📄 Bootstrapping Life-Inspired Machine Intelligence: The Biological Route from Chemistry to Cognition and Creativity\n🔗 https://arxiv.org/abs/2602.08079\n\n---\n\n保存して後で読み返す価値がある研究です。いいね＆シェアで広めてください。\n\n#Neuroscience #脳科学 #脳情報 #ComputationalNeuroscience #BrainComputerInterface",
-    "summaryJP": "脳情報科学の最新研究 — 注目すべき3つの示唆",
-    "paperAuthors": "Giovanni Pezzulo, Michael Levin",
-    "publishedDate": "Thu, 22 Oct 2026 00:00:00 -0400",
-    "paperId": "2602.08079",
-    "paperSource": "arxiv",
-    "themeArea": "脳情報科学",
-    "jpKeywords": [
-      "脳情報科学"
-    ],
-    "abstractExcerpt": "Achieving advanced machine intelligence remains a central challenge in AI research, often approached through scaling neural architectures and generative models. However, biological systems offer a broader repertoire of strategies for…",
-    "figureUrls": []
   }
 ]

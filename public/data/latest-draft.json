@@ -1,31 +1,21 @@
 {
-  "generatedAt": "2026-12-11T11:45:38.630Z",
-  "date": "2026-12-11",
-  "topic": "認知的柔軟性と大規模言語モデル(LLM)",
-  "templateName": "future-vision",
+  "generatedAt": "2026-12-12T11:57:37.499Z",
+  "date": "2026-12-12",
+  "topic": "脳情報科学の最新研究",
+  "templateName": "neuro-ai-bridge",
   "riskScore": 0,
-  "paperTitle": "Geometric and algebraic inference in humans and neural networks",
-  "paperLink": "https://arxiv.org/abs/2611.00387",
-  "figureUrl": "https://arxiv.org/html/2611.00387/2611.00387v2/fig_sde_compact.png",
-  "formatted": "これを読んで、脳に対する見方が変わりました。\n\n2030年の脳科学は、今とは全く違う風景になる。\n\nその布石の一つが、\n認知的柔軟性と大規模言語モデル(LLM)の最新研究です。\n\n🔬 認知的柔軟性 × 大規模言語モデル(LLM) × 選択的注意 × 注意機構\n\n📊 注目すべきデータ：\n→ While some inferences are made intuitively from past experience, others require online reasoning based on novel information given in context.\n→ The algebraic strategy flexibly attends to and reasons over novel relations given in context, but costs additional computation at inference time.\n\nこの研究が切り開く可能性：\n\n→ より精密なAIアーキテクチャの設計\n→ 神経疾患の早期診断・介入戦略\n→ ヒトの認知能力の理解と拡張\n\n基礎研究の一報が、\nこれだけの応用可能性を秘めている。\n\n研究者もエンジニアも、この流れは見逃せません。\n\n📄 Geometric and algebraic inference in humans and neural networks\n🔗 https://arxiv.org/abs/2611.00387\n\n---\n\nこの研究に衝撃を受けたのは私だけでしょうか？コメントで教えてください。\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #認知科学 #ニューロテック",
-  "summaryJP": "認知的柔軟性と大規模言語モデル(LLM) — 次世代へ続く布石（神経デコーディング）",
-  "paperAuthors": "Jacob Russin, Joonhwa Kim, Ellie Pavlick, Michael J. Frank",
-  "publishedDate": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "paperId": "2611.00387",
-  "paperSource": "arxiv",
-  "themeArea": "神経デコーディング",
+  "paperTitle": "BEOS-NAS: Bayesian Evidential Neural Architecture Search for Open-Set Bearing Fault Diagnosis from Vibration Sensor Data.",
+  "paperLink": "https://pubmed.ncbi.nlm.nih.gov/43177318/",
+  "formatted": "この研究データ、知らないままでいいですか？\n\n脳科学とAI——その境界線が消えつつある。\n\n脳情報科学の最新研究に関する本研究が、\n両分野を橋渡しする決定的な知見を示しています。\n\n🔬 脳情報科学\n\n📊 注目すべきデータ：\n→ Experiments on the three sensor datasets yield mean AUROC values of 96.4%&#xb1;0.5% and 92.8%&#xb1;0.8% under within-condition and cross-condition open-set protocols, respectively.\n\n注目すべきは、\n脳の情報処理原理と\n最新のAIアルゴリズムの間に\n驚くほどの類似性が見られること。\n\n計算論的神経科学の知見が\n次世代の計算モデルを設計するヒントになる。\nこの研究はその仮説を強力に支持しています。\n\n神経科学者とAIエンジニア、\n今こそ対話が必要な時です。\n\n📄 BEOS-NAS: Bayesian Evidential Neural Architecture Search for Open-Set Bearing Fault Diagnosis from Vibration Sensor Data.\n🔗 https://pubmed.ncbi.nlm.nih.gov/43177318/\n\n---\n\nこの研究をきっかけに、何か新しいアイデアが浮かんだ方はいますか？\n\n#Neuroscience #脳科学 #脳情報 #ComputationalNeuroscience #ニューロテック",
+  "summaryJP": "脳情報科学の最新研究 — 脳科学とAIをつなぐ研究（計算論的神経科学）",
+  "paperAuthors": "Chenhui Zhao, Zuyu Li, Yueheng Tang, Wai Yie Leong, Feifan Zhang",
+  "publishedDate": "2026-12-12",
+  "paperId": "43177318",
+  "paperSource": "pubmed",
+  "themeArea": "計算論的神経科学",
   "jpKeywords": [
-    "認知的柔軟性",
-    "大規模言語モデル(LLM)",
-    "選択的注意",
-    "注意機構",
-    "学習",
-    "言語処理"
+    "脳情報科学"
   ],
-  "abstractExcerpt": "Humans possess a remarkable ability to draw inferences from limited data. While some inferences are made intuitively from past experience, others require online reasoning based on novel information given in context. Here, we formalize…",
-  "figureUrls": [
-    "https://arxiv.org/html/2611.00387/2611.00387v2/fig_sde_compact.png",
-    "https://arxiv.org/html/2611.00387/2611.00387v2/fig_content_effects.png",
-    "https://arxiv.org/html/2611.00387/2611.00387v2/fig_diversity_v3.png"
-  ]
+  "abstractExcerpt": "Open-set bearing fault diagnosis must extract reliable health information from vibration sensor measurements while rejecting fault types absent from training. This study uses sensor-acquired vibration recordings from three public…",
+  "figureUrls": []
 }

@@ -1,67 +1,42 @@
 {
-  "generatedAt": "2026-12-11T11:45:39.190Z",
+  "generatedAt": "2026-12-12T11:57:38.183Z",
   "schemaVersion": 1,
   "categories": {
     "papers": {
       "label": "最新論文",
       "sublabel": "rss.arxiv.org",
-      "itemCount": 6,
-      "items": [
-        {
-          "title": "Auditing Biological Plausibility Claims in Neural Architectures with Structural--Functional Connectomic Assays",
-          "url": "https://arxiv.org/abs/2612.16348",
-          "publishedDate": "Fri, 11 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Biological analogies can guide neural architecture design. Evaluating claims of biological plausibility requires distinguishing hypotheses about fixed wiring, stimulus-conditioned activity, and the link between structure and dynamics. We…",
-          "authors": "Yosuke Miyanishi, Toshihiro Ota, Keita Mitani"
-        },
-        {
-          "title": "Memory Formation and Organization in Adaptive Mechanical Networks",
-          "url": "https://arxiv.org/abs/2612.16764",
-          "publishedDate": "Fri, 11 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "We investigate adaptive mechanical networks composed of nonlinear mechanical neurons coupled through memristive synapses with internal memory variables. Learning emerges from the competition between activity-dependent reinforcement and…",
-          "authors": "Fabrizio Scarpa, Abdulla Alhembar, Chrystel D L Remillat, Giuliano Allegri, Charles de Kergariou, Ludovico Cademartiri, Adam W Perriman"
-        },
-        {
-          "title": "An amodal code for occluded objects emerges in primate visual cortex",
-          "url": "https://arxiv.org/abs/2612.17160",
-          "publishedDate": "Fri, 11 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Objects in natural scenes are often partially occluded by other objects, yet primates recognize them readily and perceive them as complete. How the neural population codes for occluded objects evolve across processing stages and over time…",
-          "authors": "Wenxuan Guo, Matthew Ainsworth, Tim C. Kietzmann, Marieke Mur, Heiko H. Schütt, Fan L. Cheng, Mark J. Buckley, John Duncan, Andrew H. Bell, Nikolaus Kriegeskorte"
-        },
-        {
-          "title": "In Silico Analysis of Visual Property Representations Across Cortical Regions and Representational Metrics",
-          "url": "https://arxiv.org/abs/2612.17289",
-          "publishedDate": "Fri, 11 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Visual neuroscience often faces a tradeoff between experimental control and stimulus richness: tightly controlled studies typically probe a small number of properties, whereas natural-image datasets provide scale and realism, but contain…",
-          "authors": "Navve Wasserman, Colin Conwell"
-        },
-        {
-          "title": "Quantitative neuropathologic lesion measures enable identification of subgroups with frontal- or occipital-biased neurofibrillary tangle distributions and candidate genetic modifiers in Alzheimer's disease",
-          "url": "https://arxiv.org/abs/2612.15587",
-          "publishedDate": "Fri, 11 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "The anatomical pattern of Alzheimer's disease neuropathologic change (ADNC) varies from person to person, yet the genetic factors influencing the distribution of neocortical ADNC remain poorly understood. We analyzed A$\\beta$ amyloid…",
-          "authors": "Lakmali Nadeesha Kumari Rathukohe Mudiyanselage, Jiangyue Zhu, Yuriko Katsumata, David W. Fardo, Ryan K. Shahidehpour, Sen-Ching S. Cheung, Peter T. Nelson"
-        },
-        {
-          "title": "Training Mask Design Influences Generalization More Than Training Accuracy in Neuron Segmentation",
-          "url": "https://arxiv.org/abs/2612.16931",
-          "publishedDate": "Fri, 11 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Expert annotations are commonly treated as the optimal ground truth for training deep learning (DL) models. How they influence model robustness and cross-domain generalization is not well understood. In this work, we investigate how the…",
-          "authors": "Gerard Villarroya-Piqué, Víctor M. González, Esther Serrano-Pertierra, Antonello Novelli, M. Teresa Fernández-Sánchez, Angel Rio-Alvarez"
-        }
-      ]
+      "itemCount": 0,
+      "items": []
     },
     "market": {
       "label": "MARKET / 産業動向",
       "sublabel": "statnews.com",
       "itemCount": 6,
       "items": [
+        {
+          "title": "STAT+: Myeloma researchers are grappling with a word that once felt unreachable: cure",
+          "url": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/?utm_campaign=rss",
+          "publishedDate": "Sat, 12 Dec 2026 09:30:00 +0000",
+          "source": "statnews.com",
+          "summary": "Experts in multiple myeloma say a new definition of \"cure\" is \"something we had all been wishing, dreaming, hoping about.\"",
+          "authors": "Angus Chen"
+        },
+        {
+          "title": "CDC measles death tally now matches what&#8217;s been reported by states",
+          "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
+          "publishedDate": "Fri, 11 Dec 2026 19:36:43 +0000",
+          "source": "statnews.com",
+          "summary": "The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll.",
+          "authors": "Associated Press"
+        },
+        {
+          "title": "CMS delays consequential rule on trans youth care",
+          "url": "https://www.statnews.com/2026/12/11/health-news-cms-delays-consequential-medicaid-rule-on-trans-youth-care/?utm_campaign=rss",
+          "publishedDate": "Fri, 11 Dec 2026 12:47:37 +0000",
+          "source": "statnews.com",
+          "summary": "CMS will delay a final rule requiring most hospitals to end certain gender-affirming care procedures for minors. The new deadline is Dec. 31, 2027.",
+          "authors": "Anil Oza and O. Rose Broderick"
+        },
         {
           "title": "Opinion: The EPA is abdicating its responsibility to protect children from toxic exposures",
           "url": "https://www.statnews.com/2026/12/11/epa-childrens-health-parents-pollution-policy/?utm_campaign=rss",
@@ -85,30 +60,6 @@
           "source": "statnews.com",
           "summary": "Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines.",
           "authors": "Elizabeth Cooney"
-        },
-        {
-          "title": "STAT+: Warren Buffett called health care an economic ‘tapeworm.’ He couldn’t stop it",
-          "url": "https://www.statnews.com/2026/12/10/warren-buffett-healthcare-costs-joint-project-dimon-bezos-haven/?utm_campaign=rss",
-          "publishedDate": "Thu, 10 Dec 2026 18:06:54 +0000",
-          "source": "statnews.com",
-          "summary": "A look at what happened when Buffett teamed up with Jamie Dimon and Jeff Bezos to try and tame runaway health care costs.",
-          "authors": "Bob Herman"
-        },
-        {
-          "title": "STAT+: Democrats to target insurance execs",
-          "url": "https://www.statnews.com/2026/12/10/democrats-health-insurer-hearings-medicare-for-all-government-shutdown/?utm_campaign=rss",
-          "publishedDate": "Thu, 10 Dec 2026 15:54:05 +0000",
-          "source": "statnews.com",
-          "summary": "Key lawmakers plan to call health insurance execs in for hearings, and a government shutdown looms.",
-          "authors": "John Wilkerson"
-        },
-        {
-          "title": "How AI could reshape IVF treatments",
-          "url": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/?utm_campaign=rss",
-          "publishedDate": "Thu, 10 Dec 2026 12:46:39 +0000",
-          "source": "statnews.com",
-          "summary": "For the first time, an automated system (called BAIBYS) that combines AI and robotics was able to independently select the right sperm to inject into eggs for IVF.",
-          "authors": "O. Rose Broderick and Annalisa Merelli"
         }
       ]
     },
@@ -118,6 +69,38 @@
       "itemCount": 6,
       "items": [
         {
+          "title": "STAT+: Congress passes stopgap funding bill with ‘skinny’ health package. Here’s what’s in it",
+          "url": "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/?utm_campaign=rss",
+          "publishedDate": "Sat, 12 Dec 2026 02:04:17 +0000",
+          "source": "statnews.com",
+          "summary": "The Senate passed a short-term government funding bill that leaves out a significant bipartisan health care package, opting instead to extend for three months expiring Medicare programs and doctor pay&#8230;",
+          "authors": "John Wilkerson"
+        },
+        {
+          "title": "Cannabis may be ruining your sleep without you even realizing it",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
+          "publishedDate": "Fri, 11 Dec 2026 08:44:59 EST",
+          "source": "sciencedaily.com",
+          "summary": "Cannabis may be doing more harm than good for sleep, according to a decades-long study that linked marijuana use to more fragmented and less efficient sleep. Surprisingly, users generally did not notice the decline in sleep quality…",
+          "authors": ""
+        },
+        {
+          "title": "Intermittent fasting completely reverses diabetes in mice, even on a high-fat diet",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209060235.htm",
+          "publishedDate": "Fri, 11 Dec 2026 07:32:24 EST",
+          "source": "sciencedaily.com",
+          "summary": "Intermittent fasting completely reversed diabetes in mice, even when they continued eating a high-fat diet. University of Michigan researchers found that extended breaks between meals allowed stressed pancreatic cells to recover and…",
+          "authors": ""
+        },
+        {
+          "title": "A simple pill could dramatically improve recovery after a stroke",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm",
+          "publishedDate": "Fri, 11 Dec 2026 07:20:30 EST",
+          "source": "sciencedaily.com",
+          "summary": "A major clinical trial found that the oral drug edaravone significantly improved stroke recovery by helping protect the brain from oxidative damage. Nearly two-thirds of treated patients experienced little or no disability after 90 days,…",
+          "authors": ""
+        },
+        {
           "title": "Scientists are plotting a post-Trump comeback. Can they agree on their own ‘Project 2029’?",
           "url": "https://www.statnews.com/2026/12/11/project-2029-science-policy-reform-plan-under-development/?utm_campaign=rss",
           "publishedDate": "Fri, 11 Dec 2026 09:30:00 +0000",
@@ -126,43 +109,11 @@
           "authors": "Anil Oza"
         },
         {
-          "title": "STAT+: Massachusetts watchdog demands UnitedHealth, other firms rein in health spending",
-          "url": "https://www.statnews.com/2026/12/10/massachusetts-health-care-cost-regulator-targets-bcbs-unitedhealthcare/?utm_campaign=rss",
-          "publishedDate": "Thu, 10 Dec 2026 22:51:21 +0000",
-          "source": "statnews.com",
-          "summary": "State regulators are pushing major insurers and a hospital system to limit costs.",
-          "authors": "Jessica Bartlett — Boston Globe"
-        },
-        {
-          "title": "STAT+: Democrats to target insurance execs",
-          "url": "https://www.statnews.com/2026/12/10/democrats-health-insurer-hearings-medicare-for-all-government-shutdown/?utm_campaign=rss",
-          "publishedDate": "Thu, 10 Dec 2026 15:54:05 +0000",
-          "source": "statnews.com",
-          "summary": "Key lawmakers plan to call health insurance execs in for hearings, and a government shutdown looms.",
-          "authors": "John Wilkerson"
-        },
-        {
-          "title": "Scientists discover a way to kill cancer cells by making them consume more sugar",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm",
-          "publishedDate": "Thu, 10 Dec 2026 08:07:21 EST",
+          "title": "A seemingly obvious way to reverse cognitive decline just failed a major test",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209060246.htm",
+          "publishedDate": "Thu, 10 Dec 2026 21:08:24 EST",
           "source": "sciencedaily.com",
-          "summary": "Scientists have discovered a surprising way to kill cancer cells by forcing them to break down more sugar while blocking their ability to use fat for energy. The experimental drug showed remarkable potential against multiple types of…",
-          "authors": ""
-        },
-        {
-          "title": "Scientists link popular childhood foods to anxiety, aggression, and hyperactivity",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261208005155.htm",
-          "publishedDate": "Thu, 10 Dec 2026 07:43:24 EST",
-          "source": "sciencedaily.com",
-          "summary": "Children who consume more ultra-processed foods at age three are more likely to experience anxiety, aggression, hyperactivity, and other behavioral difficulties by age five. Researchers found that even modest dietary shifts toward whole…",
-          "authors": ""
-        },
-        {
-          "title": "The secret to better brain stimulation may be all in the timing",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261208005153.htm",
-          "publishedDate": "Thu, 10 Dec 2026 07:34:34 EST",
-          "source": "sciencedaily.com",
-          "summary": "Researchers have discovered that the brain’s ongoing activity holds important clues to how it will respond to electrical stimulation. Timing stimulation to specific brain activity patterns could make treatments significantly more…",
+          "summary": "Restoring blood flow to the brain by reopening severely blocked carotid arteries does not improve cognition beyond what medication alone achieves, according to a surprising clinical trial. The findings overturn a longstanding hypothesis…",
           "authors": ""
         }
       ]
@@ -170,86 +121,61 @@
     "aineuro": {
       "label": "AI for NEURO",
       "sublabel": "rss.arxiv.org + rss.arxiv.org",
-      "itemCount": 6,
-      "items": [
-        {
-          "title": "A Hybrid Discrete Differential Evolution Algorithm with Tardiness-Guided Destroy-and-Repair Local Search for the Customer Order Scheduling Problem with Missing Operations",
-          "url": "https://arxiv.org/abs/2612.16315",
-          "publishedDate": "Fri, 11 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "This paper addresses the customer order scheduling problem with missing operations, in which a customer order need not be processed on every machine and the objective is to minimize the total tardiness of the orders. The problem is…",
-          "authors": "Gaurav Srivastava, Tanmesh Singh, Krishna Pratap Singh, Sachchida Nand Chaurasia, Rammohan Mallipeddi"
-        },
-        {
-          "title": "No One-Size-Fits-All: Context-Shaped Neuronal Differentiation for Fully Spike-Driven LLM Conversion",
-          "url": "https://arxiv.org/abs/2612.16361",
-          "publishedDate": "Fri, 11 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Converting pretrained large language models (LLMs) into spiking neural networks (SNNs) offers a path toward event-driven inference. Existing fully spike-driven conversion methods, however, typically share an interval partition and temporal…",
-          "authors": "Sihang Guo, Chenlin Zhou, Jiaqi Wang, Qingyan Meng, Zhengyu Ma"
-        },
-        {
-          "title": "Full-Dimensional Many-Objective Benchmarks for Discrete Multi-Objective Optimization",
-          "url": "https://arxiv.org/abs/2612.16605",
-          "publishedDate": "Fri, 11 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "The mathematical runtime analysis of multi-objective evolutionary algorithms has made huge progress in the last years. Yet, most results regard bi-objective problems only. The few existing many-objective benchmarks are mostly obtained by…",
-          "authors": "Benjamin Doerr, Martin S. Krejca, Dieks Scholten"
-        },
-        {
-          "title": "ELOCK: Elite Locking in Maximum-Likelihood Gaussian Estimation-of-Distribution Algorithms",
-          "url": "https://arxiv.org/abs/2612.16647",
-          "publishedDate": "Fri, 11 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Gaussian estimation-of-distribution algorithms (EDAs) that combine elitism, maximum-likelihood (ML) estimation and adaptive variance scaling can stall on long slopes. Classical variance-collapse analyses contain no elite and do not explain…",
-          "authors": "Jun Zhang, Tong Qian, Weijie Yu"
-        },
-        {
-          "title": "Ask Before You Guess: Using Belief Rule Bases of Expert Knowledge to Warm Start EMO",
-          "url": "https://arxiv.org/abs/2612.16759",
-          "publishedDate": "Fri, 11 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Evolutionary multiobjective optimization (EMO) methods often start from a random population, assuming minimal prior knowledge on the problem being solved. However, in some cases, an expert with rich knowledge on the problem is available.…",
-          "authors": "Giovanni Misitano"
-        },
-        {
-          "title": "M-EAX: Matrix-Based Edge Assembly Crossover for Hierarchical Replenishment Routing",
-          "url": "https://arxiv.org/abs/2612.16852",
-          "publishedDate": "Fri, 11 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "In national logistics, cities both demand and supply goods, and vehicles detour to served cities to reload. We study hierarchical multi-visit replenishment routing, where per-capita storage and allowed visits decrease geometrically with…",
-          "authors": "Jun Zhang, Tong Qian, Wei-Jie Yu, Eui Jeong Kwak"
-        }
-      ]
+      "itemCount": 0,
+      "items": []
     },
     "bci": {
       "label": "BCI / ニューラルインターフェース",
       "sublabel": "techcrunch.com + rss.arxiv.org +1",
-      "itemCount": 3,
+      "itemCount": 6,
       "items": [
         {
-          "title": "Joint Localization, Synchronization, and Mapping with Distributed Noncoherent Reception",
-          "url": "https://arxiv.org/abs/2612.16363",
-          "publishedDate": "Fri, 11 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "In this paper, a novel estimation framework for joint localization, synchronization, and mapping with distributed wideband multi-antenna Receivers (RXs) is presented. Focusing on unknown reception-dependent carrier-phase offsets…",
-          "authors": "Ioannis Gavras, George C. Alexandropoulos"
+          "title": "BrainQ aims to cure stroke and spinal cord injuries through mind-reader tech",
+          "url": "https://techcrunch.com/2018/02/27/brainq-aims-to-cure-stroke-and-spinal-cord-injuries-through-mind-reader-tech/",
+          "publishedDate": "Tue, 27 Feb 2018 18:34:06 +0000",
+          "source": "techcrunch.com",
+          "summary": "Israel-based BrainQ is a new neurotech startup hoping to take on brain-computer interface (BCI) companies Kernel and Neuralink. But it's early days in this industry, including for BrainQ, which plans to use a non-surgically embedded EEG…",
+          "authors": "Sarah Buhr"
         },
         {
-          "title": "Multi-Antenna Chirp Spread Spectrum NOMA: Joint Detection and Synchronization at Ultra-Low SNR",
-          "url": "https://arxiv.org/abs/2612.16450",
-          "publishedDate": "Fri, 11 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Detecting and synchronizing weak transmissions amid collisions and interference is a foundational problem in wireless communications, spanning a wide range of applications such as low-power wide-area networks (LPWANs) for massive IoT.…",
-          "authors": "António Barros, Christoph Studer"
+          "title": "Elon Musk-backed Neuralink to detail its progress on upgrading the brain to keep pace with AI",
+          "url": "https://techcrunch.com/2019/07/12/elon-musk-backed-neuralink-to-detail-its-progress-on-upgrading-the-brain-to-keep-pace-with-ai/",
+          "publishedDate": "Fri, 12 Jul 2019 14:02:04 +0000",
+          "source": "techcrunch.com",
+          "summary": "Elon Musk&#8217;s brain computer interface (BCI) venture Neuralink will provide some more insight into what they&#8217;ve been working on for the past two years, during which time we&#8217;ve heard very little in the way of updates on…",
+          "authors": "Darrell Etherington"
         },
         {
-          "title": "DSTFT: A Dual-Stream Time-Frequency Transformer for EEG-Based Alzheimer's and Frontotemporal Dementia Detection",
-          "url": "https://arxiv.org/abs/2612.15572",
-          "publishedDate": "Fri, 11 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Differentiating Alzheimer's disease (AD) from frontotemporal dementia (FTD) is a clinical priority because their long-term prognoses and pharmacological interventions differ, yet their early cognitive and electrophysiological signatures…",
-          "authors": "Narendra Natha Mishra, Yashwant Gutulla, Gourav Siddhad"
+          "title": "Neuralink human testing has reportedly received one FDA rejection already",
+          "url": "https://techcrunch.com/2023/03/02/neuralink-human-testing-has-reportedly-received-one-fda-rejection-already/",
+          "publishedDate": "Thu, 02 Mar 2023 18:15:34 +0000",
+          "source": "techcrunch.com",
+          "summary": "Neuralink&#8217;s ambition to provide a brain-computer interface orders of magnitude better than what&#8217;s out there now has hit headwinds with the FDA, Reuters reports. The agency reportedly rejected the company&#8217;s application to…",
+          "authors": "Devin Coldewey"
+        },
+        {
+          "title": "Elon Musk sets update on brain-computer interface company Neuralink for August 28",
+          "url": "https://techcrunch.com/2020/07/09/elon-musk-sets-update-on-brain-computer-interface-company-neuralink-for-august-28/",
+          "publishedDate": "Thu, 09 Jul 2020 12:59:03 +0000",
+          "source": "techcrunch.com",
+          "summary": "Elon Musk said on Twitter this week that Neuralink, the company he founded in 2016 to develop computer-brain interfaces for the explicit purpose of helping humans keep pace with advanced artificial intelligence, will provide an update on…",
+          "authors": "Darrell Etherington"
+        },
+        {
+          "title": "Researchers create first mind-controlled robot arm that works well without surgery",
+          "url": "https://techcrunch.com/2019/06/20/researchers-create-first-mind-controlled-robot-arm-that-works-well-without-surgery/",
+          "publishedDate": "Thu, 20 Jun 2019 17:19:21 +0000",
+          "source": "techcrunch.com",
+          "summary": "Carnegie Mellon researchers working with peers from the University of Minnesota have made a big breakthrough in brain-computer interface (BCI) and robotic technology: They&#8217;ve developed a way for a person to control a robot arm with…",
+          "authors": "Darrell Etherington"
+        },
+        {
+          "title": "After Neuralink, Max Hodak is building something even wilder",
+          "url": "https://techcrunch.com/2025/12/05/after-neuralink-max-hodak-is-building-something-stranger/",
+          "publishedDate": "Fri, 05 Dec 2025 12:56:47 +0000",
+          "source": "techcrunch.com",
+          "summary": "\"You could really, in a very fundamental sense, talk about redrawing the border around a brain,\" Hodak says, \"possibly to include four hemispheres, or a device, or a whole group of people.\"",
+          "authors": "Connie Loizos"
         }
       ]
     }
