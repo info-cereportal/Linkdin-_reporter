@@ -1,5 +1,31 @@
 [
   {
+    "generatedAt": "2026-12-13T09:45:14.950Z",
+    "date": "2026-12-13",
+    "topic": "ブレイン・コンピュータ・インターフェース(BCI)とニューラルインターフェース",
+    "templateName": "provocative-question",
+    "riskScore": 0,
+    "paperTitle": "Hydrogel-Based Flexible Neural Interfaces for Brain-Computer Interfaces and Neurorehabilitation: A Review.",
+    "paperLink": "https://pubmed.ncbi.nlm.nih.gov/43178926/",
+    "formatted": "ブレイン・コンピュータ・インターフェース(BCI)とニューラルインターフェースについて、\n私たちの理解は10年後「完全に間違っていた」\nと言われるかもしれない。\n\n🔬 ブレイン・コンピュータ・インターフェース(BCI) × ニューラルインターフェース × ニューロモデュレーション × クローズドループ制御\n\n> Hydrogel-based flexible neural interfaces have attracted increasing attention in brain-computer interface (BCI) and neurorehabilitation owing to their softness, conductivity, biocompatibility, adhesion, and tissue adaptability. Compared with conventional metal electrodes, rigid...\n\nこの研究が示唆する方向性は、\n現在の主流パラダイムとは異なる道を指している。\n\nもちろん、一つの研究で全てが変わるわけではない。\nしかしBCI・ニューラルインターフェースの文脈で俯瞰すると、\nパラダイムシフトの予兆が確実に見えてくる。\n\nこの研究が転換点だったと\n後から振り返る日が来るかもしれない。\n\n📄 Hydrogel-Based Flexible Neural Interfaces for Brain-Computer Interfaces and Neurorehabilitation: A Review.\n🔗 https://pubmed.ncbi.nlm.nih.gov/43178926/\n\n---\n\nあなたの分野から見て、この知見はどう映りますか？\n\n#Neuroscience #BCI #脳科学 #ComputationalNeuroscience #ニューロテック",
+    "summaryJP": "ブレイン・コンピュータ・インターフェース(BCI)とニューラルインターフェース — 常識への問題提起（BCI・ニューラルインターフェース）",
+    "paperAuthors": "Luxing Zhou, Nan Zhang, Zhe Wang, Wenhong Liu, Meng Li",
+    "publishedDate": "2026-12-12",
+    "paperId": "43178926",
+    "paperSource": "pubmed",
+    "themeArea": "BCI・ニューラルインターフェース",
+    "jpKeywords": [
+      "ブレイン・コンピュータ・インターフェース(BCI)",
+      "ニューラルインターフェース",
+      "ニューロモデュレーション",
+      "クローズドループ制御",
+      "注意機構",
+      "ECoG(皮質脳波)"
+    ],
+    "abstractExcerpt": "Hydrogel-based flexible neural interfaces have attracted increasing attention in brain-computer interface (BCI) and neurorehabilitation owing to their softness, conductivity, biocompatibility, adhesion, and tissue adaptability. Compared…",
+    "figureUrls": []
+  },
+  {
     "generatedAt": "2026-12-12T11:57:37.499Z",
     "date": "2026-12-12",
     "topic": "脳情報科学の最新研究",
@@ -1222,34 +1248,5 @@
     ],
     "abstractExcerpt": "Electroencephalography (EEG) provides an objective means of capturing neural patterns associated with emotion, but substantial inter-subject variability limits the ability of existing models to generalize to unseen subjects.",
     "figureUrls": []
-  },
-  {
-    "generatedAt": "2026-10-24T01:01:11.070Z",
-    "date": "2026-10-24",
-    "topic": "計算論的神経科学と深層学習",
-    "templateName": "future-vision",
-    "riskScore": 0,
-    "paperTitle": "Gate-Based Feature Importance in Simulation-Based Inference for EEG: A Cautionary Tale",
-    "paperLink": "https://arxiv.org/abs/2610.30364",
-    "figureUrl": "https://arxiv.org/html/2610.30364/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg==",
-    "formatted": "これを読んで、脳に対する見方が変わりました。\n\n2030年の脳科学は、今とは全く違う風景になる。\n\nその布石の一つが、\n計算論的神経科学と深層学習の最新研究です。\n\n🔬 EEG × 計算論的神経科学 × 深層学習 × 注意機構\n\n📊 注目すべきデータ：\n→ It could therefore benefit from robust and inexpensive interpretability methods.\n\nこの研究が切り開く可能性：\n\n→ より精密なAIアーキテクチャの設計\n→ 神経疾患の早期診断・介入戦略\n→ ヒトの認知能力の理解と拡張\n\n基礎研究の一報が、\nこれだけの応用可能性を秘めている。\n\n研究者もエンジニアも、この流れは見逃せません。\n\n📄 Gate-Based Feature Importance in Simulation-Based Inference for EEG: A Cautionary Tale\n🔗 https://arxiv.org/abs/2610.30364\n\n---\n\nこの研究の次の展開、あなたはどう予測しますか？\n\n#Neuroscience #脳科学 #神経科学 #計算論的神経科学 #ComputationalNeuroscience",
-    "summaryJP": "計算論的神経科学と深層学習 — 次世代へ続く布石（ニューロAI・計算論）",
-    "paperAuthors": "Shrivatsa Deshmukh, Sasha Brenner, Thomas R. Knösche, Nico Scherf",
-    "publishedDate": "Fri, 23 Oct 2026 00:00:00 -0400",
-    "paperId": "2610.30364",
-    "paperSource": "arxiv",
-    "themeArea": "ニューロAI・計算論",
-    "jpKeywords": [
-      "EEG",
-      "計算論的神経科学",
-      "深層学習",
-      "注意機構",
-      "学習",
-      "言語処理"
-    ],
-    "abstractExcerpt": "Simulation-based inference (SBI) provides a powerful way to fit mechanistic models to data, but offers little insight into which information in the data shapes the inferred parameter values. It could therefore benefit from robust and…",
-    "figureUrls": [
-      "https://arxiv.org/html/2610.30364/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg=="
-    ]
   }
 ]
