@@ -1,5 +1,31 @@
 [
   {
+    "generatedAt": "2026-12-14T10:11:31.982Z",
+    "date": "2026-12-14",
+    "topic": "EEG",
+    "templateName": "paradigm-shift",
+    "riskScore": 0,
+    "paperTitle": "Scaling subjects in cross-modal alignment: video decoding with EEG foundation model",
+    "paperLink": "https://arxiv.org/abs/2610.09287",
+    "figureUrl": "https://arxiv.org/html/2610.09287/2610.09287v2/paper_method.png",
+    "formatted": "EEGに関する「常識」が、\nこの研究で大きく揺らいでいます。\n\n🔬 EEG\n\n> Naturalistic visual decoding from EEG has long been constrained by cohort size: existing scaling literature caps out at a few dozen subjects, leading prior work to conclude that scaling subject cohorts yields minimal performance gains. Training a cross-modal EEG--video...\n\nこれまでの定説では説明しきれない現象が、\nデータで裏付けられ始めている。\n\n神経デコーディングの研究が示す方向性は明確です。\n従来のモデルの限界を認め、\n新しいフレームワークを構築すべきフェーズに入っている。\n\nこの知見はAIアーキテクチャの設計にも\n直接的な示唆を与えると考えています。\n\n📄 Scaling subjects in cross-modal alignment: video decoding with EEG foundation model\n🔗 https://arxiv.org/abs/2610.09287\n\n---\n\nあなたの分野から見て、この知見はどう映りますか？\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #認知科学 #神経科学",
+    "summaryJP": "EEG — 通説を揺さぶる新たな知見（神経デコーディング）",
+    "paperAuthors": "Dung Truong, Kuntal Kokate, Arnaud Delorme",
+    "publishedDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "paperId": "2610.09287",
+    "paperSource": "arxiv",
+    "themeArea": "神経デコーディング",
+    "jpKeywords": [
+      "EEG"
+    ],
+    "abstractExcerpt": "Naturalistic visual decoding from EEG has long been constrained by cohort size: existing scaling literature caps out at a few dozen subjects, leading prior work to conclude that scaling subject cohorts yields minimal performance gains.…",
+    "figureUrls": [
+      "https://arxiv.org/html/2610.09287/2610.09287v2/paper_method.png",
+      "https://arxiv.org/html/2610.09287/2610.09287v2/paper_fig1_scaling_law.png",
+      "https://arxiv.org/html/2610.09287/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg=="
+    ]
+  },
+  {
     "generatedAt": "2026-12-13T09:45:14.950Z",
     "date": "2026-12-13",
     "topic": "ブレイン・コンピュータ・インターフェース(BCI)とニューラルインターフェース",
@@ -1223,30 +1249,6 @@
       "コネクトーム"
     ],
     "abstractExcerpt": "Elucidating neural circuit organization at single-neuron resolution is a core goal of modern neuroscience. Brain-wide input connectivity maps underpin the mammalian connectome, but systematic and comprehensive whole-brain input mapping…",
-    "figureUrls": []
-  },
-  {
-    "generatedAt": "2026-10-25T00:29:59.393Z",
-    "date": "2026-10-25",
-    "topic": "学習と情動",
-    "templateName": "neuro-ai-bridge",
-    "riskScore": 0,
-    "paperTitle": "A robust adversarial learning framework for EEG emotion recognition.",
-    "paperLink": "https://pubmed.ncbi.nlm.nih.gov/42920480/",
-    "formatted": "この発見の意味に、まだ多くの人が気づいていない。\n\n脳科学とAI——その境界線が消えつつある。\n\n学習と情動に関する本研究が、\n両分野を橋渡しする決定的な知見を示しています。\n\n🔬 学習 × 情動 × ECoG(皮質脳波) × EEG\n\n> Electroencephalography (EEG) provides an objective means of capturing neural patterns associated with emotion, but substantial inter-subject variability limits the ability of existing models to generalize to unseen subjects.\n\n注目すべきは、\n脳の情報処理原理と\n最新のAIアルゴリズムの間に\n驚くほどの類似性が見られること。\n\n脳情報科学の知見が\n次世代の計算モデルを設計するヒントになる。\nこの研究はその仮説を強力に支持しています。\n\n神経科学者とAIエンジニア、\n今こそ対話が必要な時です。\n\n📄 A robust adversarial learning framework for EEG emotion recognition.\n🔗 https://pubmed.ncbi.nlm.nih.gov/42920480/\n\n---\n\nこの研究をきっかけに、何か新しいアイデアが浮かんだ方はいますか？\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #ニューロテック #BrainComputerInterface",
-    "summaryJP": "学習と情動 — 脳科学とAIをつなぐ研究",
-    "paperAuthors": "Hao Yang, Li Chen, Jianyong Gao, Junqiang Zhang, Jianfeng Zhang",
-    "publishedDate": "2026-10-24",
-    "paperId": "42920480",
-    "paperSource": "pubmed",
-    "themeArea": "脳情報科学",
-    "jpKeywords": [
-      "学習",
-      "情動",
-      "ECoG(皮質脳波)",
-      "EEG"
-    ],
-    "abstractExcerpt": "Electroencephalography (EEG) provides an objective means of capturing neural patterns associated with emotion, but substantial inter-subject variability limits the ability of existing models to generalize to unseen subjects.",
     "figureUrls": []
   }
 ]
