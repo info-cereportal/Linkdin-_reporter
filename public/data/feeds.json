@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T10:11:32.489Z",
+  "generatedAt": "2026-12-15T16:12:30.893Z",
   "schemaVersion": 1,
   "categories": {
     "papers": {
@@ -8,52 +8,52 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "The Structure of Natural Action Predicts Physical Perception",
-          "url": "https://arxiv.org/abs/2612.17641",
-          "publishedDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "title": "Unity requires physically enforced agreement",
+          "url": "https://arxiv.org/abs/2612.19061",
+          "publishedDate": "Tue, 15 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Human perception extends far beyond the particular experiences from which it develops. How the statistical structure of experience supports generalization across distinct physical events remains a fundamental problem in cognitive science.…",
-          "authors": "Abdul-Rahim Deeb, Jason Fischer, Leyla Isik"
+          "summary": "A conscious scene is experienced as one scene, although many brain regions contribute to it. We propose that this unity requires physically enforced agreement: the regions must be coupled so that any change in one, as long as it exceeds…",
+          "authors": "Sebastian Bobadilla-Suarez"
         },
         {
-          "title": "Distal relocation of the axon initial segment enhances neuronal excitability while suppressing network synchrony",
-          "url": "https://arxiv.org/abs/2612.18002",
-          "publishedDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "title": "Information-theoretic auxiliaries enhance healing following damage in self-organizing neural cellular automata",
+          "url": "https://arxiv.org/abs/2612.19062",
+          "publishedDate": "Tue, 15 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "The axon initial segment (AIS) is a specialized axonal compartment where action potentials are initiated. Experimental studies have revealed that activity-dependent plasticity of the AIS contributes to the homeostatic regulation of…",
-          "authors": "Kousuke Nishimoto, Hiroaki Ito, Hiroyuki Kitahata, Jun-nosuke Teramae"
+          "summary": "A core problem in modern artificial intelligence research is building systems that are robust to the unexpected injuries and assaults that inevitably come from being embedded in a complex and unpredictable environment. Prior research has…",
+          "authors": "Thomas F. Varley, Josh Bongard"
         },
         {
-          "title": "Corticospinal excitability is associated with plasma Alzheimer's disease biomarkers in cognitively unimpaired elderly",
-          "url": "https://arxiv.org/abs/2612.18114",
-          "publishedDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "title": "Evaluation of Classifier Performance and Reduced-Electrode Montages for a Pediatric Pictorial P300 BCI",
+          "url": "https://arxiv.org/abs/2612.19118",
+          "publishedDate": "Tue, 15 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Symptomatic Alzheimer's disease (AD) is associated with cortical hyperexcitability, likely reflecting neuronal dysfunction. It is not known how early these alterations emerge. We tested whether transcranial magnetic stimulation (TMS)…",
-          "authors": "Giacomo Bertazzoli, Brice Passera, Julia H. Cho, Emma Ferry, Recep Ozdemir, Mouhsin M. Shafi, Stephanie S. Buss, Peter J. Fried"
+          "summary": "Objective. P300-based brain-computer interfaces (BCIs) may provide access to augmentative and alternative communication (AAC), but classification methods have been evaluated primarily in adults. Pediatric use may be affected by differences…",
+          "authors": "Austin Jay Bubak, Kevin Pitt, Ahad Behboodi"
         },
         {
-          "title": "About a third of the disagreement in odor descriptions is stable and personal",
-          "url": "https://arxiv.org/abs/2612.18190",
-          "publishedDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "title": "jamica: A JAX-Based Implementation of Adaptive Mixture ICA with an MNE-Python Interface",
+          "url": "https://arxiv.org/abs/2612.19610",
+          "publishedDate": "Tue, 15 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Odor perception is often studied through the use of descriptors, yet people describe the same odor differently. Whether this disagreement is noise around a shared percept or a stable property of each person bears on how perception maps…",
-          "authors": "Annelise Saive"
+          "summary": "Independent component analysis (ICA) is widely used in electroencephalography (EEG). Adaptive Mixture ICA (AMICA) learns the probability distribution of each source and can fit multiple ICA models, but is computationally demanding. We…",
+          "authors": "Sina Esmaeili, Hamza Abdelhedi, Yorguin-Jose Mantilla-Ramos, Karim Jerbi"
         },
         {
-          "title": "Representation learning in cerebellum-like structures",
-          "url": "https://arxiv.org/abs/2511.10261",
-          "publishedDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "title": "Turning AI success on human benchmarks into cognitive discovery",
+          "url": "https://arxiv.org/abs/2612.19611",
+          "publishedDate": "Tue, 15 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "To adapt behavior based on past experiences, vertebrates and invertebrates have evolved analogous neural structures such as the cerebellum and insect mushroom body. A hallmark of these circuits is a large expansion layer that recodes…",
-          "authors": "Lucas Rudelt, Fabian Mikulasch, Gaia Tavosanis, Viola Priesemann, André Ferreira Castro"
+          "summary": "AI systems are increasingly succeeding on tests of mathematics, reasoning and creativity, while the urgent need to understand their behaviour is driving advances in mechanistic interpretability. This convergence creates an opportunity for…",
+          "authors": "Vanessa Hadid, Antoine Bellemare-Pépin, Thomas L. Griffiths, Karim Jerbi"
         },
         {
-          "title": "The Connectome and the Quest for the Functional Logic of the Drosophila Early Olfactory System",
-          "url": "https://arxiv.org/abs/2608.19290",
-          "publishedDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "title": "Decoding of visual image categories with time-domain fNIRS",
+          "url": "https://arxiv.org/abs/2612.20661",
+          "publishedDate": "Tue, 15 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "In recent decades, the early olfactory system (EOS) of the fruit fly brain has become a leading model for studying olfactory processing and associative memory, owing in part to a well-characterized feedforward pathway underlying…",
-          "authors": "Aurel A. Lazar, Yiyin Zhou"
+          "summary": "Decoding what a person sees from their brain activity is well established with functional magnetic resonance imaging, but is confined to dedicated imaging facilities. Practical brain-computer interfaces need the same brain-reading…",
+          "authors": "Gao Wang, Yingying Huang, Oliver D. Neill, Kristoffer Scott, Musa Talati, Lucy S. Petro, Lars F. Muckli, Daniele Faccio"
         }
       ]
     },
@@ -63,51 +63,51 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "A teen’s heart stopped after years of drinking Monster. The company fought the family&#8217;s lawsuit with studies it sponsored",
-          "url": "https://www.statnews.com/2026/12/14/monster-energy-drink-injury-lawsuit-funded-studies/?utm_campaign=rss",
-          "publishedDate": "Mon, 14 Dec 2026 09:30:00 +0000",
+          "title": "Congress bans disability discrimination in organ transplants",
+          "url": "https://www.statnews.com/2026/12/15/health-news-congress-bans-disability-discrimination-in-organ-transplants/?utm_campaign=rss",
+          "publishedDate": "Tue, 15 Dec 2026 15:24:11 +0000",
           "source": "statnews.com",
-          "summary": "In an injury trial, the maker of Monster energy drinks used studies, funded through a shell company, that found its drinks do not endanger the heart.",
-          "authors": "Ashley Okwuosa and Sasha Chavkin"
+          "summary": "Congress passed the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which bans entities that offer organ transplant services and receive federal dollars from denying access to a transplant.",
+          "authors": "O. Rose Broderick"
         },
         {
-          "title": "STAT+: ASH highlights: Incyte&#8217;s &#8216;989 shows promise, fecal transplants surprise, and Francis Collins speaks",
-          "url": "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/?utm_campaign=rss",
-          "publishedDate": "Sun, 13 Dec 2026 22:03:48 +0000",
+          "title": "STAT+: Major health package is in Senate’s hands",
+          "url": "https://www.statnews.com/2026/12/15/major-healthcare-policy-package-passes-house-dc-diagnosis/?utm_campaign=rss",
+          "publishedDate": "Tue, 15 Dec 2026 15:04:02 +0000",
           "source": "statnews.com",
-          "summary": "Highlights from a hematology meeting include data on Incyte's '989 for myelofibrosis, benefit of fecal transplants, and concerns about research funding.",
+          "summary": "The House passed a major health package, and the Senate prepares to vote on a delay to SNAP cuts.",
+          "authors": "John Wilkerson"
+        },
+        {
+          "title": "STAT+: The nation’s biggest anti-weed advocate is playing the long game",
+          "url": "https://www.statnews.com/2026/12/15/kevin-sabet-profile-founder-smart-approaches-to-marijuana/?utm_campaign=rss",
+          "publishedDate": "Tue, 15 Dec 2026 09:30:00 +0000",
+          "source": "statnews.com",
+          "summary": "The nation’s most prominent critic of legalized marijuana is playing the long game: \"Not going to have a drug-free America tomorrow.\"",
+          "authors": "Theresa Gaffney"
+        },
+        {
+          "title": "Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap",
+          "url": "https://www.statnews.com/2026/12/14/flu-virus-reassortment-warning-bird-flu-seasonal-flu-human-transmission/?utm_campaign=rss",
+          "publishedDate": "Mon, 14 Dec 2026 22:32:01 +0000",
+          "source": "statnews.com",
+          "summary": "Simultaneous outbreaks of seasonal and H5N1 bird flus in the Pacific Northwest heighten the risk of a reassortment event, experts warned.",
+          "authors": "Megan Molteni"
+        },
+        {
+          "title": "STAT+: ASH highlights: Data on a drug for a rare blood vessel disorder and a look at &#8216;financial toxicity&#8217;",
+          "url": "https://www.statnews.com/2026/12/14/ash-highlights-relay-therapeutics-financial-toxicity/?utm_campaign=rss",
+          "publishedDate": "Mon, 14 Dec 2026 21:20:00 +0000",
+          "source": "statnews.com",
+          "summary": "Highlights from a hematology meeting include fresh data on a drug for a rare blood vessel disorder and Merck’s acquired treatment for chronic myeloid leukemia.",
           "authors": "Adam Feuerstein, Angus Chen, Matthew Herper,and Damian Garde"
         },
         {
-          "title": "STAT+: Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
-          "url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss",
-          "publishedDate": "Sun, 13 Dec 2026 12:00:00 +0000",
+          "title": "Ohio reports first measles death in decades, in Wayne County",
+          "url": "https://www.statnews.com/2026/12/14/ohio-measles-death-first-in-decades/?utm_campaign=rss",
+          "publishedDate": "Mon, 14 Dec 2026 17:35:19 +0000",
           "source": "statnews.com",
-          "summary": "Data reported at ASH show fewer cases of severe graft vs. host disease in blood cell transplant patients who swallowed fecal microbiota capsules for a week.",
-          "authors": "Angus Chen"
-        },
-        {
-          "title": "STAT+: At ASH, excitement over Beam&#8217;s sickle cell candidate and advances in multiple myeloma",
-          "url": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/?utm_campaign=rss",
-          "publishedDate": "Sat, 12 Dec 2026 22:49:42 +0000",
-          "source": "statnews.com",
-          "summary": "The ASH meeting kicked off with promising data on Beam's sickle cell therapy and a debate over whether multiple myeloma might be considered curable.",
-          "authors": "STAT Staff"
-        },
-        {
-          "title": "STAT+: Myeloma researchers are grappling with a word that once felt unreachable: cure",
-          "url": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/?utm_campaign=rss",
-          "publishedDate": "Sat, 12 Dec 2026 09:30:00 +0000",
-          "source": "statnews.com",
-          "summary": "Experts in multiple myeloma say a new definition of \"cure\" is \"something we had all been wishing, dreaming, hoping about.\"",
-          "authors": "Angus Chen"
-        },
-        {
-          "title": "CDC measles death tally now matches what&#8217;s been reported by states",
-          "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
-          "publishedDate": "Fri, 11 Dec 2026 19:36:43 +0000",
-          "source": "statnews.com",
-          "summary": "The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll.",
+          "summary": "Ohio has reported its first measles-associated death in decades, involving an unvaccinated 17-year-old from a county south of Cleveland.",
           "authors": "Associated Press"
         }
       ]
@@ -118,51 +118,51 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "STAT+: ASH highlights: Incyte&#8217;s &#8216;989 shows promise, fecal transplants surprise, and Francis Collins speaks",
-          "url": "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/?utm_campaign=rss",
-          "publishedDate": "Sun, 13 Dec 2026 22:03:48 +0000",
+          "title": "STAT+: Major health package is in Senate’s hands",
+          "url": "https://www.statnews.com/2026/12/15/major-healthcare-policy-package-passes-house-dc-diagnosis/?utm_campaign=rss",
+          "publishedDate": "Tue, 15 Dec 2026 15:04:02 +0000",
           "source": "statnews.com",
-          "summary": "Highlights from a hematology meeting include data on Incyte's '989 for myelofibrosis, benefit of fecal transplants, and concerns about research funding.",
-          "authors": "Adam Feuerstein, Angus Chen, Matthew Herper,and Damian Garde"
+          "summary": "The House passed a major health package, and the Senate prepares to vote on a delay to SNAP cuts.",
+          "authors": "John Wilkerson"
         },
         {
-          "title": "Popular weight-loss drugs may have a hidden health risk that users don’t even notice",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261213004700.htm",
-          "publishedDate": "Sun, 13 Dec 2026 08:25:51 EST",
+          "title": "AI could help prevent rheumatoid arthritis before the pain begins",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
+          "publishedDate": "Tue, 15 Dec 2026 08:24:02 EST",
           "source": "sciencedaily.com",
-          "summary": "Weight-loss drugs such as Wegovy and Mounjaro may have an overlooked downside, with some users unknowingly consuming extremely low levels of calories and essential nutrients. A small study highlights potentially serious gaps in nutritional…",
+          "summary": "Rheumatoid arthritis begins developing years before painful joint symptoms emerge, leaving behind hidden biological clues that scientists are learning to recognize. Researchers hope artificial intelligence can connect these signals to…",
           "authors": ""
         },
         {
-          "title": "Creatine may help build muscle and strength even without exercise",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
-          "publishedDate": "Sun, 13 Dec 2026 00:47:39 EST",
+          "title": "A simple five-minute ultrasound could reveal hidden heart disease",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213004656.htm",
+          "publishedDate": "Tue, 15 Dec 2026 07:07:40 EST",
           "source": "sciencedaily.com",
-          "summary": "A 12-week study found that creatine supplementation helped middle-aged adults gain lean tissue and strength even without a structured exercise program. Those who combined creatine with exercise and dieting also experienced greater…",
+          "summary": "Hidden heart disease may leave detectable clues in the arteries of the neck and legs long before symptoms develop or coronary calcium appears. Researchers found that more than 90% of people with early, non-calcified coronary plaques had…",
           "authors": ""
         },
         {
-          "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
-          "publishedDate": "Sat, 12 Dec 2026 21:00:44 EST",
+          "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
+          "publishedDate": "Tue, 15 Dec 2026 05:38:55 EST",
           "source": "sciencedaily.com",
-          "summary": "Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it. The breakthrough could transform how taxol is produced, potentially reducing costs…",
+          "summary": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the…",
           "authors": ""
         },
         {
-          "title": "A forgotten part of the female body may hold clues to infertility and cancer",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
-          "publishedDate": "Sat, 12 Dec 2026 19:55:40 EST",
-          "source": "sciencedaily.com",
-          "summary": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that…",
-          "authors": ""
+          "title": "STAT+: The nation’s biggest anti-weed advocate is playing the long game",
+          "url": "https://www.statnews.com/2026/12/15/kevin-sabet-profile-founder-smart-approaches-to-marijuana/?utm_campaign=rss",
+          "publishedDate": "Tue, 15 Dec 2026 09:30:00 +0000",
+          "source": "statnews.com",
+          "summary": "The nation’s most prominent critic of legalized marijuana is playing the long game: \"Not going to have a drug-free America tomorrow.\"",
+          "authors": "Theresa Gaffney"
         },
         {
-          "title": "Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
-          "publishedDate": "Sat, 12 Dec 2026 08:52:12 EST",
+          "title": "Experimental cancer drug could strengthen bones and fight weight gain after menopause",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261211205658.htm",
+          "publishedDate": "Mon, 14 Dec 2026 19:23:49 EST",
           "source": "sciencedaily.com",
-          "summary": "Tirzepatide (Mounjaro) may deliver remarkable health benefits beyond weight loss, with a large study linking the drug to substantially lower risks of cardiovascular complications and serious infections. Patients taking the medication had a…",
+          "summary": "Scientists have discovered that an experimental cancer drug can strengthen bones and reduce body fat in mice experiencing menopause-like hormonal changes, even without a reduction in food intake. The findings raise hopes for a future…",
           "authors": ""
         }
       ]
@@ -173,83 +173,67 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "Evolutionary algorithms for the optimization of irrigation systems",
-          "url": "https://arxiv.org/abs/2612.17728",
-          "publishedDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "title": "Exact Quotients of Evolutionary Search under Selection and Mutation",
+          "url": "https://arxiv.org/abs/2612.20140",
+          "publishedDate": "Tue, 15 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "This article presents a method based on evolutionary algorithms to optimize an automated irrigation system that accounts for multiple factors relevant to efficient water management. The proposed solution models various types of sprinklers…",
-          "authors": "Nicolás Buero, Joaquin Tomás, Diego Rossit, Sergio Nesmachnow"
+          "summary": "An evolutionary algorithm on bit strings is a Markov process on a huge state space, but sometimes the genotypes can be grouped into blocks whose totals evolve on their own, exactly. For binary tournament selection followed by any…",
+          "authors": "Dominic A. Wilson"
         },
         {
-          "title": "Adaptive Student's t-Distribution Explosions for the Fireworks Algorithm",
-          "url": "https://arxiv.org/abs/2506.08484",
-          "publishedDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "title": "A Balanced Cross-Family Benchmark for Algorithm Selection in Continuous Optimization",
+          "url": "https://arxiv.org/abs/2612.21132",
+          "publishedDate": "Tue, 15 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Many real-world problems can be formulated as convex or non-convex optimization tasks. While convex optimization is well-established theoretically, solving non-convex problems remains challenging. As a swarm intelligence algorithm, the…",
-          "authors": "Shipeng Cen, Ying Tan"
+          "summary": "Algorithm selection maps each optimization problem to the optimizer expected to perform best on it. For this mapping to generalize, a selector must be trained on a diverse set of landscape characteristics, but standard benchmark suites are…",
+          "authors": "Martin van der Schelling, Deepesh Toshniwal, Miguel A. Bessa"
         },
         {
-          "title": "A Negative-Control Protocol for Clinical EEG Foundation-Model Benchmarks: Dataset Identity and External-Cohort Stress Testing",
-          "url": "https://arxiv.org/abs/2607.24519",
-          "publishedDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "title": "Learning While Searching: Optimizer-Agnostic Online Surrogates for Expensive Multi-Objective Optimization",
+          "url": "https://arxiv.org/abs/2612.21237",
+          "publishedDate": "Tue, 15 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "EEG foundation-model gains may depend on cohort, montage, or probe design. We evaluated five models on five tasks across four benchmark datasets plus Korean CAUEEG, using subject-disjoint validation where identifiers exist. CAUEEG is…",
-          "authors": "Marzieh Zare"
+          "summary": "Population-based optimizers can trace Pareto fronts of engineering designs without gradients, but they typically require thousands of fitness evaluations, prohibitive when each is a high-fidelity simulation. We propose the Optimization…",
+          "authors": "Omer F. Erdem, Majdi I. Radaideh"
         },
         {
-          "title": "Online Task Adaptation through Learned Local Plasticity",
-          "url": "https://arxiv.org/abs/2609.29281",
-          "publishedDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "title": "Reservoir Computing with Circulant Matrices",
+          "url": "https://arxiv.org/abs/2612.21242",
+          "publishedDate": "Tue, 15 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "We investigate whether neural networks can learn to adapt to new tasks through local plasticity. We propose a Neural Cellular Automaton in which locally interacting recurrent cells maintain fast associative memories alongside their hidden…",
-          "authors": "Krsto Proroković"
+          "summary": "Randomized recurrent neural networks can provide intelligent systems with a reservoir through which short-term memories can be stored and retrieved. Typically, these networks rely on unstructured random recurrent connectivity, and…",
+          "authors": "Kenny Schlegel, Jari Beysen, E. Paxon Frady, A. Loutfi, Evgeny Osipov, Dmitri A. Rachkovskij, Friedrich T. Sommer, Stefan Streif, Christopher J. Kymn, Denis Kleyko"
         },
         {
-          "title": "REPRO: Reflective Evolutionary Prompt Optimizer for Automated LLM Red-Teaming",
-          "url": "https://arxiv.org/abs/2610.15513",
-          "publishedDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "title": "Reservoir computing plays Super Mario World: a frozen echo state network trained by imitating a save-state planner",
+          "url": "https://arxiv.org/abs/2612.21265",
+          "publishedDate": "Tue, 15 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Many automated red-teaming methods for large language models (LLMs) need gradient or log-probability access or per-model templates, or refine one prompt at a time. We present REPRO (Reflective Evolutionary Prompt Optimizer), a black-box…",
-          "authors": "Abrar Alotaibi, Moataz Ahmed"
+          "summary": "Reservoir computing trains only a linear readout on a fixed random recurrent network and has mostly been studied on time-series prediction. Here we ask whether this minimal scheme can control an agent in a real video game. A frozen echo…",
+          "authors": "Felix Köster"
         },
         {
-          "title": "Agentic Algorithm Design: LLMs that Propose, Formalise, and Prove Runtime Bounds for Evolutionary Algorithms in Lean",
-          "url": "https://arxiv.org/abs/2610.35595",
-          "publishedDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "title": "Spikemaxxing: more expression per spike at less hardware cost using learned reordering matrices",
+          "url": "https://arxiv.org/abs/2612.21544",
+          "publishedDate": "Tue, 15 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "LLMs now prove hard theorems in Lean. Can they also design algorithms and prove their correctness and efficiency? LLM-guided design of optimisation heuristics (such as AlphaEvolve) is purely empirical. Automated theorem provers with LLMs…",
-          "authors": "Per Kristian Lehre"
+          "summary": "Motivated by the issue of power consumption of AI algorithms in digital hardware, we propose a novel low power neural network layer, which we call LacyNet, an anagram of ``latency\", that processes one-hot input and output vectors using…",
+          "authors": "Sebastian Fieldhouse, Yi-Chiao Wang, Chi-Wei Kao, Erfan Bayat, Jericho Fajardo, Nathaniel Rensly, Kea-Tiong Tang"
         }
       ]
     },
     "bci": {
       "label": "BCI / ニューラルインターフェース",
       "sublabel": "techcrunch.com + rss.arxiv.org +1",
-      "itemCount": 3,
+      "itemCount": 1,
       "items": [
         {
-          "title": "Diagnosis of ITSC Faults in Stator Windings of Controlled PMSM: Entropy-Based Feature Extraction and MLP Classifier",
-          "url": "https://arxiv.org/abs/2612.17387",
-          "publishedDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "title": "BioLT: Streaming Biosignal Modeling",
+          "url": "https://arxiv.org/abs/2612.19056",
+          "publishedDate": "Tue, 15 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "This paper investigates the diagnosis of Inter-Turn Short-Circuit (ITSC) faults in Permanent Magnet Synchronous Machines (PMSM) under controlled experimental conditions. The study is based on stator current signals acquired for different…",
-          "authors": "Younes Azzoug (LSEE), M. Boukhnifer (ESTACA), R. Pusca (LSEE, UA)"
-        },
-        {
-          "title": "CardioClock: Phase-equivalent native-time modeling of asynchronous cardiac signals",
-          "url": "https://arxiv.org/abs/2612.17429",
-          "publishedDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Electrocardiography (ECG) and photoplethysmography (PPG) observe a shared cardiac process through different sampling clocks and a physiologically meaningful delay. Conventional pipelines resample both signals to a common grid, thereby…",
-          "authors": "Yaowen Zhang, Bo Cui"
-        },
-        {
-          "title": "VGTT: Feed-Forward Visual Geometry Token Transmission for 6G Immersive Communication",
-          "url": "https://arxiv.org/abs/2612.18012",
-          "publishedDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Synchronizing the 3D physical world with its digital counterparts is a fundamental real-to-sim task of digital twin networks (DTNs), which support real-time and application-aware services for 6G immersive communication. To build such a…",
-          "authors": "Hai-Long Qin, Jincheng Dai, Sixian Wang, Guo Lu, Lei Luo, Ce Zhu, Wenjun Zhang, Ping Zhang"
+          "summary": "Clinical biosignals such as ECG, PPG, and EEG are increasingly acquired as hours-long streams from bedside monitors and wearables, yet existing analysis pipelines almost universally operate on isolated short windows of around 10 seconds…",
+          "authors": "Jinpei Han, Yuxuan Liu, Wei Tang, Louise Thwaites, David A. Clifton, Xiao Gu"
         }
       ]
     }

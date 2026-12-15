@@ -1,26 +1,21 @@
 {
-  "generatedAt": "2026-12-14T10:11:31.982Z",
-  "date": "2026-12-14",
-  "topic": "EEG",
-  "templateName": "paradigm-shift",
+  "generatedAt": "2026-12-15T16:12:30.203Z",
+  "date": "2026-12-15",
+  "topic": "脳情報科学の最新研究",
+  "templateName": "data-driven",
   "riskScore": 0,
-  "paperTitle": "Scaling subjects in cross-modal alignment: video decoding with EEG foundation model",
-  "paperLink": "https://arxiv.org/abs/2610.09287",
-  "figureUrl": "https://arxiv.org/html/2610.09287/2610.09287v2/paper_method.png",
-  "formatted": "EEGに関する「常識」が、\nこの研究で大きく揺らいでいます。\n\n🔬 EEG\n\n> Naturalistic visual decoding from EEG has long been constrained by cohort size: existing scaling literature caps out at a few dozen subjects, leading prior work to conclude that scaling subject cohorts yields minimal performance gains. Training a cross-modal EEG--video...\n\nこれまでの定説では説明しきれない現象が、\nデータで裏付けられ始めている。\n\n神経デコーディングの研究が示す方向性は明確です。\n従来のモデルの限界を認め、\n新しいフレームワークを構築すべきフェーズに入っている。\n\nこの知見はAIアーキテクチャの設計にも\n直接的な示唆を与えると考えています。\n\n📄 Scaling subjects in cross-modal alignment: video decoding with EEG foundation model\n🔗 https://arxiv.org/abs/2610.09287\n\n---\n\nあなたの分野から見て、この知見はどう映りますか？\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #認知科学 #神経科学",
-  "summaryJP": "EEG — 通説を揺さぶる新たな知見（神経デコーディング）",
-  "paperAuthors": "Dung Truong, Kuntal Kokate, Arnaud Delorme",
-  "publishedDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-  "paperId": "2610.09287",
+  "paperTitle": "Turning AI success on human benchmarks into cognitive discovery",
+  "paperLink": "https://arxiv.org/abs/2612.19611",
+  "formatted": "10年後「あの論文が転換点だった」と言われるかもしれない。\n\n数字が語る、脳情報科学の最新研究の新事実。\n\n最新の研究がインパクトのあるデータを示しています。\n\n🔬 脳情報科学\n\n> AI systems are increasingly succeeding on tests of mathematics, reasoning and creativity, while the urgent need to understand their behaviour is driving advances in mechanistic interpretability. This convergence creates an opportunity for behavioural science and cognitive...\n\nなぜこの数字が重要か。\n\n脳情報科学において、\n定量的な裏付けのある知見は\n仮説から「科学的事実」への転換点になり得る。\n\n再現性と実用性の両立——\nこの研究はその道筋を明確に示しています。\n\n📄 Turning AI success on human benchmarks into cognitive discovery\n🔗 https://arxiv.org/abs/2612.19611\n\n---\n\nこの研究に衝撃を受けたのは私だけでしょうか？コメントで教えてください。\n\n#Neuroscience #脳科学 #脳情報 #ComputationalNeuroscience #神経科学",
+  "summaryJP": "脳情報科学の最新研究 — 数値で示された新事実",
+  "paperAuthors": "Vanessa Hadid, Antoine Bellemare-Pépin, Thomas L. Griffiths, Karim Jerbi",
+  "publishedDate": "Tue, 15 Dec 2026 00:00:00 -0500",
+  "paperId": "2612.19611",
   "paperSource": "arxiv",
-  "themeArea": "神経デコーディング",
+  "themeArea": "脳情報科学",
   "jpKeywords": [
-    "EEG"
+    "脳情報科学"
   ],
-  "abstractExcerpt": "Naturalistic visual decoding from EEG has long been constrained by cohort size: existing scaling literature caps out at a few dozen subjects, leading prior work to conclude that scaling subject cohorts yields minimal performance gains.…",
-  "figureUrls": [
-    "https://arxiv.org/html/2610.09287/2610.09287v2/paper_method.png",
-    "https://arxiv.org/html/2610.09287/2610.09287v2/paper_fig1_scaling_law.png",
-    "https://arxiv.org/html/2610.09287/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg=="
-  ]
+  "abstractExcerpt": "AI systems are increasingly succeeding on tests of mathematics, reasoning and creativity, while the urgent need to understand their behaviour is driving advances in mechanistic interpretability. This convergence creates an opportunity for…",
+  "figureUrls": []
 }
