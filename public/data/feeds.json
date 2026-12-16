@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:12:30.893Z",
+  "generatedAt": "2026-12-16T09:57:04.309Z",
   "schemaVersion": 1,
   "categories": {
     "papers": {
@@ -8,52 +8,52 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "Unity requires physically enforced agreement",
-          "url": "https://arxiv.org/abs/2612.19061",
-          "publishedDate": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "title": "The brain learns building topology before it knows the building",
+          "url": "https://arxiv.org/abs/2612.23308",
+          "publishedDate": "Wed, 16 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "A conscious scene is experienced as one scene, although many brain regions contribute to it. We propose that this unity requires physically enforced agreement: the regions must be coupled so that any change in one, as long as it exceeds…",
-          "authors": "Sebastian Bobadilla-Suarez"
+          "summary": "People who live and work in a building come to know its layout implicitly, often before they can describe it. We tested whether this implicit knowledge depends jointly on the building's topology and on whether room contents follow a…",
+          "authors": "Mohammad R. Dastmalchi, Amir Goli, Christopher W. Lynn, Arian Ashourvan"
         },
         {
-          "title": "Information-theoretic auxiliaries enhance healing following damage in self-organizing neural cellular automata",
-          "url": "https://arxiv.org/abs/2612.19062",
-          "publishedDate": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "title": "A simple origin for diverse scaling laws in neural activity",
+          "url": "https://arxiv.org/abs/2612.23510",
+          "publishedDate": "Wed, 16 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "A core problem in modern artificial intelligence research is building systems that are robust to the unexpected injuries and assaults that inevitably come from being embedded in a complex and unpredictable environment. Prior research has…",
-          "authors": "Thomas F. Varley, Josh Bongard"
+          "summary": "Scale-free patterns across neural populations are observed throughout the brain, with a zoology of scaling exponents reported across brain regions, species, and experimental conditions. Why these differences arise is not known. Scaling has…",
+          "authors": "Benyuan Liu, Eslam Abdelaleem, Audrey Sederberg"
         },
         {
-          "title": "Evaluation of Classifier Performance and Reduced-Electrode Montages for a Pediatric Pictorial P300 BCI",
-          "url": "https://arxiv.org/abs/2612.19118",
-          "publishedDate": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "title": "Stimulus-Evoked Network Dynamics in Human Cortical Organoids: An Invariant Synchronous Response, Frequency-Dependent Bidirectional Plasticity, and the Reproducibility of Organoid Intelligence",
+          "url": "https://arxiv.org/abs/2612.24080",
+          "publishedDate": "Wed, 16 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Objective. P300-based brain-computer interfaces (BCIs) may provide access to augmentative and alternative communication (AAC), but classification methods have been evaluated primarily in adults. Pediatric use may be affected by differences…",
-          "authors": "Austin Jay Bubak, Kevin Pitt, Ahad Behboodi"
+          "summary": "Human cortical organoids are increasingly used as computational substrates in organoid intelligence, where patterned electrical stimulation is used to train networks, and their evoked responses are read out to classify inputs or drive…",
+          "authors": "Esmaeil S. Nadimi, Anne W. Mikkelsen, Vinay C. Gogineni, Jan-Matthias Braun, Sissel I. Schmidt, Victoria Blanes-Vidal, Martin Røssel Larsen, Helle Bogetofte"
         },
         {
-          "title": "jamica: A JAX-Based Implementation of Adaptive Mixture ICA with an MNE-Python Interface",
-          "url": "https://arxiv.org/abs/2612.19610",
-          "publishedDate": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "title": "Developmental Reorganization of Neuronal Activity from One-Mode to Many-Mode Criticality",
+          "url": "https://arxiv.org/abs/2612.24200",
+          "publishedDate": "Wed, 16 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Independent component analysis (ICA) is widely used in electroencephalography (EEG). Adaptive Mixture ICA (AMICA) learns the probability distribution of each source and can fit multiple ICA models, but is computationally demanding. We…",
-          "authors": "Sina Esmaeili, Hamza Abdelhedi, Yorguin-Jose Mantilla-Ramos, Karim Jerbi"
+          "summary": "In the developing brain, spontaneous activity guides circuit formation, with highly synchronized bursts progressively giving way to weakly correlated, sparse activity as inhibition matures. How this transition reshapes the collective and…",
+          "authors": "Gustavo Menesse, Joaquín J. Torres, Enrique G. Toribio, Ana P. Millán, Serena Di Santo"
         },
         {
-          "title": "Turning AI success on human benchmarks into cognitive discovery",
-          "url": "https://arxiv.org/abs/2612.19611",
-          "publishedDate": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "title": "How learning shapes connectivity in low-rank recurrent neural networks",
+          "url": "https://arxiv.org/abs/2612.21961",
+          "publishedDate": "Wed, 16 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "AI systems are increasingly succeeding on tests of mathematics, reasoning and creativity, while the urgent need to understand their behaviour is driving advances in mechanistic interpretability. This convergence creates an opportunity for…",
-          "authors": "Vanessa Hadid, Antoine Bellemare-Pépin, Thomas L. Griffiths, Karim Jerbi"
+          "summary": "As biological and artificial networks learn tasks, their connectivity and activity acquire structure. What does this structure look like? We develop a Bayesian theory of learning in low-rank recurrent networks, whose dynamics are described…",
+          "authors": "Lars Schutzeichel, David Dahmen, David G. Clark, Moritz Helias, Francesca Mastrogiuseppe"
         },
         {
-          "title": "Decoding of visual image categories with time-domain fNIRS",
-          "url": "https://arxiv.org/abs/2612.20661",
-          "publishedDate": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "title": "The AKT1-MMP9 self-reinforcing pathological loop in neurological Long COVID",
+          "url": "https://arxiv.org/abs/2612.23153",
+          "publishedDate": "Wed, 16 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Decoding what a person sees from their brain activity is well established with functional magnetic resonance imaging, but is confined to dedicated imaging facilities. Practical brain-computer interfaces need the same brain-reading…",
-          "authors": "Gao Wang, Yingying Huang, Oliver D. Neill, Kristoffer Scott, Musa Talati, Lucy S. Petro, Lars F. Muckli, Daniele Faccio"
+          "summary": "Long COVID (LC) is a multisystem syndrome characterized by persistent fatigue, neurocognitive dysfunction and neurovascular changes following SARS-CoV-2 infection, yet its precise molecular mechanisms remain unclear. This review proposes a…",
+          "authors": "Suvojit Hazra (CPEPA-UGC Centre for \"Electrophysiological and Neuro-imaging Studies including Mathematical Modeling\", University of Calcutta, Kolkata, India, Department of Physiology, University of Calcutta, Kolkata, India), Nilkanta Chakrabarti (CPEPA-UGC Centre for \"Electrophysiological and Neuro-imaging Studies including Mathematical Modeling\", University of Calcutta, Kolkata, India, Department of Physiology, University of Calcutta, Kolkata, India)"
         }
       ]
     },
@@ -62,6 +62,30 @@
       "sublabel": "statnews.com",
       "itemCount": 6,
       "items": [
+        {
+          "title": "STAT+: ASH highlights: AstraZeneca aims to help CAR-T reach its potential, and Novo sickle cell drug shows promise",
+          "url": "https://www.statnews.com/2026/12/15/ash-highlights-astrazeneca-cart-cancer-novo-sickle-cell-therapy/?utm_campaign=rss",
+          "publishedDate": "Tue, 15 Dec 2026 20:29:15 +0000",
+          "source": "statnews.com",
+          "summary": "Highlights from the biggest hematology meeting of the year.",
+          "authors": "Adam Feuerstein, Angus Chen, Damian Garde,and Matthew Herper"
+        },
+        {
+          "title": "STAT+: FDA grants broad approval to Grail’s cancer detection blood test",
+          "url": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss",
+          "publishedDate": "Tue, 15 Dec 2026 16:45:31 +0000",
+          "source": "statnews.com",
+          "summary": "The FDA for the first time has approved a test meant to screen for multiple types of cancer, green-lighting the Galleri test developed by Grail.",
+          "authors": "Lei Lei Wu and Matthew Herper"
+        },
+        {
+          "title": "STAT+: Medicare’s obesity drug pilot cost almost $900 million in five months, attracts 1.1 million seniors",
+          "url": "https://www.statnews.com/2026/12/15/medicare-50-dollar-weight-loss-drug-program-tops-1-million-enrollees/?utm_campaign=rss",
+          "publishedDate": "Tue, 15 Dec 2026 16:27:47 +0000",
+          "source": "statnews.com",
+          "summary": "The government is on track to spend billions to offer weight loss drugs in a Medicare pilot program.",
+          "authors": "John Wilkerson, Bob Herman,and J. Emory Parker"
+        },
         {
           "title": "Congress bans disability discrimination in organ transplants",
           "url": "https://www.statnews.com/2026/12/15/health-news-congress-bans-disability-discrimination-in-organ-transplants/?utm_campaign=rss",
@@ -85,30 +109,6 @@
           "source": "statnews.com",
           "summary": "The nation’s most prominent critic of legalized marijuana is playing the long game: \"Not going to have a drug-free America tomorrow.\"",
           "authors": "Theresa Gaffney"
-        },
-        {
-          "title": "Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap",
-          "url": "https://www.statnews.com/2026/12/14/flu-virus-reassortment-warning-bird-flu-seasonal-flu-human-transmission/?utm_campaign=rss",
-          "publishedDate": "Mon, 14 Dec 2026 22:32:01 +0000",
-          "source": "statnews.com",
-          "summary": "Simultaneous outbreaks of seasonal and H5N1 bird flus in the Pacific Northwest heighten the risk of a reassortment event, experts warned.",
-          "authors": "Megan Molteni"
-        },
-        {
-          "title": "STAT+: ASH highlights: Data on a drug for a rare blood vessel disorder and a look at &#8216;financial toxicity&#8217;",
-          "url": "https://www.statnews.com/2026/12/14/ash-highlights-relay-therapeutics-financial-toxicity/?utm_campaign=rss",
-          "publishedDate": "Mon, 14 Dec 2026 21:20:00 +0000",
-          "source": "statnews.com",
-          "summary": "Highlights from a hematology meeting include fresh data on a drug for a rare blood vessel disorder and Merck’s acquired treatment for chronic myeloid leukemia.",
-          "authors": "Adam Feuerstein, Angus Chen, Matthew Herper,and Damian Garde"
-        },
-        {
-          "title": "Ohio reports first measles death in decades, in Wayne County",
-          "url": "https://www.statnews.com/2026/12/14/ohio-measles-death-first-in-decades/?utm_campaign=rss",
-          "publishedDate": "Mon, 14 Dec 2026 17:35:19 +0000",
-          "source": "statnews.com",
-          "summary": "Ohio has reported its first measles-associated death in decades, involving an unvaccinated 17-year-old from a county south of Cleveland.",
-          "authors": "Associated Press"
         }
       ]
     },
@@ -118,52 +118,52 @@
       "itemCount": 6,
       "items": [
         {
+          "title": "STAT+: How Epic is helping draft legislation in its home state to oversee health AI pilots",
+          "url": "https://www.statnews.com/2026/12/16/epic-systems-lobbying-wisconsin-health-ai-sandbox/?utm_campaign=rss",
+          "publishedDate": "Wed, 16 Dec 2026 09:30:00 +0000",
+          "source": "statnews.com",
+          "summary": "In recent weeks, Epic’s ability to shape public policies that overlap with its business interests was on vivid display in Wisconsin.",
+          "authors": "Mario Aguilar and Casey Ross"
+        },
+        {
+          "title": "Fish, chicken, or beef? One is linked to a 17% lower risk of depression",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
+          "publishedDate": "Tue, 15 Dec 2026 23:25:00 EST",
+          "source": "sciencedaily.com",
+          "summary": "Could the type of meat you eat influence your risk of depression and anxiety? A review of 22 studies found that fish consumption had the most consistent links to better mental health, while poultry generally showed favorable or neutral…",
+          "authors": ""
+        },
+        {
+          "title": "Scientists discover the brain’s secret weapon against cancer",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
+          "publishedDate": "Tue, 15 Dec 2026 22:15:28 EST",
+          "source": "sciencedaily.com",
+          "summary": "Scientists have discovered that the brain may possess a natural defense against aggressive brain tumors. While previous research has shown that certain types of brain activity can fuel cancer growth, researchers have now identified neural…",
+          "authors": ""
+        },
+        {
+          "title": "STAT+: Bernie Sanders plans to use FDA funding bill to push for drug price cuts, agency reforms",
+          "url": "https://www.statnews.com/2026/12/15/bernie-sanders-fda-reform-drug-price-cuts-pdufa-process/?utm_campaign=rss",
+          "publishedDate": "Tue, 15 Dec 2026 18:56:23 +0000",
+          "source": "statnews.com",
+          "summary": "Sanders plans to push for FDA reforms, and for lower drug prices.",
+          "authors": "Margaret Manto"
+        },
+        {
+          "title": "STAT+: Medicare’s obesity drug pilot cost almost $900 million in five months, attracts 1.1 million seniors",
+          "url": "https://www.statnews.com/2026/12/15/medicare-50-dollar-weight-loss-drug-program-tops-1-million-enrollees/?utm_campaign=rss",
+          "publishedDate": "Tue, 15 Dec 2026 16:27:47 +0000",
+          "source": "statnews.com",
+          "summary": "The government is on track to spend billions to offer weight loss drugs in a Medicare pilot program.",
+          "authors": "John Wilkerson, Bob Herman,and J. Emory Parker"
+        },
+        {
           "title": "STAT+: Major health package is in Senate’s hands",
           "url": "https://www.statnews.com/2026/12/15/major-healthcare-policy-package-passes-house-dc-diagnosis/?utm_campaign=rss",
           "publishedDate": "Tue, 15 Dec 2026 15:04:02 +0000",
           "source": "statnews.com",
           "summary": "The House passed a major health package, and the Senate prepares to vote on a delay to SNAP cuts.",
           "authors": "John Wilkerson"
-        },
-        {
-          "title": "AI could help prevent rheumatoid arthritis before the pain begins",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
-          "publishedDate": "Tue, 15 Dec 2026 08:24:02 EST",
-          "source": "sciencedaily.com",
-          "summary": "Rheumatoid arthritis begins developing years before painful joint symptoms emerge, leaving behind hidden biological clues that scientists are learning to recognize. Researchers hope artificial intelligence can connect these signals to…",
-          "authors": ""
-        },
-        {
-          "title": "A simple five-minute ultrasound could reveal hidden heart disease",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261213004656.htm",
-          "publishedDate": "Tue, 15 Dec 2026 07:07:40 EST",
-          "source": "sciencedaily.com",
-          "summary": "Hidden heart disease may leave detectable clues in the arteries of the neck and legs long before symptoms develop or coronary calcium appears. Researchers found that more than 90% of people with early, non-calcified coronary plaques had…",
-          "authors": ""
-        },
-        {
-          "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
-          "publishedDate": "Tue, 15 Dec 2026 05:38:55 EST",
-          "source": "sciencedaily.com",
-          "summary": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the…",
-          "authors": ""
-        },
-        {
-          "title": "STAT+: The nation’s biggest anti-weed advocate is playing the long game",
-          "url": "https://www.statnews.com/2026/12/15/kevin-sabet-profile-founder-smart-approaches-to-marijuana/?utm_campaign=rss",
-          "publishedDate": "Tue, 15 Dec 2026 09:30:00 +0000",
-          "source": "statnews.com",
-          "summary": "The nation’s most prominent critic of legalized marijuana is playing the long game: \"Not going to have a drug-free America tomorrow.\"",
-          "authors": "Theresa Gaffney"
-        },
-        {
-          "title": "Experimental cancer drug could strengthen bones and fight weight gain after menopause",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261211205658.htm",
-          "publishedDate": "Mon, 14 Dec 2026 19:23:49 EST",
-          "source": "sciencedaily.com",
-          "summary": "Scientists have discovered that an experimental cancer drug can strengthen bones and reduce body fat in mice experiencing menopause-like hormonal changes, even without a reduction in food intake. The findings raise hopes for a future…",
-          "authors": ""
         }
       ]
     },
@@ -173,67 +173,99 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "Exact Quotients of Evolutionary Search under Selection and Mutation",
-          "url": "https://arxiv.org/abs/2612.20140",
-          "publishedDate": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "title": "Temporal Processing with Delays in Spiking Neural Networks for Intracortical Phoneme Decoding",
+          "url": "https://arxiv.org/abs/2612.23091",
+          "publishedDate": "Wed, 16 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "An evolutionary algorithm on bit strings is a Markov process on a huge state space, but sometimes the genotypes can be grouped into blocks whose totals evolve on their own, exactly. For binary tournament selection followed by any…",
-          "authors": "Dominic A. Wilson"
+          "summary": "Spiking neural networks (SNNs) have recently shown promising results for efficient intracortical phoneme decoding, with connection delays improving performance under constrained model capacity. However, the mechanisms through which these…",
+          "authors": "Aleksandra Wisniewska, Jun-Young Kim, Seo-Hyun Lee, Seong-Whan Lee"
         },
         {
-          "title": "A Balanced Cross-Family Benchmark for Algorithm Selection in Continuous Optimization",
-          "url": "https://arxiv.org/abs/2612.21132",
-          "publishedDate": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "title": "Understanding Pareto Compliant Quality Indicators via Axiomatic Analysis",
+          "url": "https://arxiv.org/abs/2612.23361",
+          "publishedDate": "Wed, 16 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Algorithm selection maps each optimization problem to the optimizer expected to perform best on it. For this mapping to generalize, a selector must be trained on a diverse set of landscape characteristics, but standard benchmark suites are…",
-          "authors": "Martin van der Schelling, Deepesh Toshniwal, Miguel A. Bessa"
+          "summary": "Quality indicators assign scores to approximations of a Pareto front and are a central tool for benchmarking and optimization in multiobjective optimization. Around a hundred indicators have been proposed in previous work, yet a structured…",
+          "authors": "Maximilian T. Wittmann, Niclas Boehmer"
         },
         {
-          "title": "Learning While Searching: Optimizer-Agnostic Online Surrogates for Expensive Multi-Objective Optimization",
-          "url": "https://arxiv.org/abs/2612.21237",
-          "publishedDate": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "title": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
+          "url": "https://arxiv.org/abs/2612.25084",
+          "publishedDate": "Wed, 16 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Population-based optimizers can trace Pareto fronts of engineering designs without gradients, but they typically require thousands of fitness evaluations, prohibitive when each is a high-fidelity simulation. We propose the Optimization…",
-          "authors": "Omer F. Erdem, Majdi I. Radaideh"
+          "summary": "Understanding which features of biological neural circuits are needed for stable memory storage and pattern completion can guide the design of adaptive and energy-efficient artificial neural networks. The hippocampal CA3 region is believed…",
+          "authors": "Ribka Tiruneh, Joseph A. Kilgore, Gina C. Adam"
         },
         {
-          "title": "Reservoir Computing with Circulant Matrices",
-          "url": "https://arxiv.org/abs/2612.21242",
-          "publishedDate": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "title": "Stimulus-Evoked Network Dynamics in Human Cortical Organoids: An Invariant Synchronous Response, Frequency-Dependent Bidirectional Plasticity, and the Reproducibility of Organoid Intelligence",
+          "url": "https://arxiv.org/abs/2612.24080",
+          "publishedDate": "Wed, 16 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Randomized recurrent neural networks can provide intelligent systems with a reservoir through which short-term memories can be stored and retrieved. Typically, these networks rely on unstructured random recurrent connectivity, and…",
-          "authors": "Kenny Schlegel, Jari Beysen, E. Paxon Frady, A. Loutfi, Evgeny Osipov, Dmitri A. Rachkovskij, Friedrich T. Sommer, Stefan Streif, Christopher J. Kymn, Denis Kleyko"
+          "summary": "Human cortical organoids are increasingly used as computational substrates in organoid intelligence, where patterned electrical stimulation is used to train networks, and their evoked responses are read out to classify inputs or drive…",
+          "authors": "Esmaeil S. Nadimi, Anne W. Mikkelsen, Vinay C. Gogineni, Jan-Matthias Braun, Sissel I. Schmidt, Victoria Blanes-Vidal, Martin Røssel Larsen, Helle Bogetofte"
         },
         {
-          "title": "Reservoir computing plays Super Mario World: a frozen echo state network trained by imitating a save-state planner",
-          "url": "https://arxiv.org/abs/2612.21265",
-          "publishedDate": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "title": "Coupled Weight Decay Inflates Forgetting in Continual Learning",
+          "url": "https://arxiv.org/abs/2612.24452",
+          "publishedDate": "Wed, 16 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Reservoir computing trains only a linear readout on a fixed random recurrent network and has mostly been studied on time-series prediction. Here we ask whether this minimal scheme can control an agent in a real video game. A frozen echo…",
-          "authors": "Felix Köster"
+          "summary": "In PyTorch, Adam(weight_decay=$\\lambda$) adds $\\lambda w$ to the gradient before Adam's per-parameter normalisation (coupled decay), whereas AdamW applies the decay after it. We show that in continual learning this one-argument difference…",
+          "authors": "Motaz Sabri"
         },
         {
-          "title": "Spikemaxxing: more expression per spike at less hardware cost using learned reordering matrices",
-          "url": "https://arxiv.org/abs/2612.21544",
-          "publishedDate": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "title": "Theta: A Foundation Model of Neural Networks",
+          "url": "https://arxiv.org/abs/2612.25075",
+          "publishedDate": "Wed, 16 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Motivated by the issue of power consumption of AI algorithms in digital hardware, we propose a novel low power neural network layer, which we call LacyNet, an anagram of ``latency\", that processes one-hot input and output vectors using…",
-          "authors": "Sebastian Fieldhouse, Yi-Chiao Wang, Chi-Wei Kao, Erfan Bayat, Jericho Fajardo, Nathaniel Rensly, Kea-Tiong Tang"
+          "summary": "Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly. Theta is a family of transformer autoencoders…",
+          "authors": "Boris Knyazev, Urban Lutz, Damian Falk, David Jin, Aron Asefaw, Léo Meynent, Moritz Grävinghoff, Tobias Ettling, Konstantinos Tzevelekakis, Rico Städeli, Damian Borth"
         }
       ]
     },
     "bci": {
       "label": "BCI / ニューラルインターフェース",
       "sublabel": "techcrunch.com + rss.arxiv.org +1",
-      "itemCount": 1,
+      "itemCount": 5,
       "items": [
         {
-          "title": "BioLT: Streaming Biosignal Modeling",
-          "url": "https://arxiv.org/abs/2612.19056",
-          "publishedDate": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "title": "Neural Decoding for Brain-Machine Interfaces: A Review and Roadmap via the Lens of Signal Separation",
+          "url": "https://arxiv.org/abs/2612.24729",
+          "publishedDate": "Wed, 16 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Clinical biosignals such as ECG, PPG, and EEG are increasingly acquired as hours-long streams from bedside monitors and wearables, yet existing analysis pipelines almost universally operate on isolated short windows of around 10 seconds…",
-          "authors": "Jinpei Han, Yuxuan Liu, Wei Tang, Louise Thwaites, David A. Clifton, Xiao Gu"
+          "summary": "Neural decoding for intracortical brain-machine interfaces (BMIs) faces two persistent challenges: achieving high within-domain accuracy and maintaining cross-domain robustness. Substantial trial-to-trial variability and limited…",
+          "authors": "Yangang Li, Yueming Wang"
+        },
+        {
+          "title": "QSTSENet: Lightweight Quantum Hybrid Architecture for EEG-based Cognitive Workload Detection",
+          "url": "https://arxiv.org/abs/2612.23012",
+          "publishedDate": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Cognitive workload classification from electroencephalography (EEG) underpins brain-computer interfaces (BCIs) for operator monitoring, yet conventional deep CNN models carry parameter counts that impede edge and near-term quantum…",
+          "authors": "Gourav Siddhad, Laura Alejandra Martinez-Tejada, Natsue Yoshimura, Partha Pratim Roy"
+        },
+        {
+          "title": "Four-Element Sparse Arrays for Indoor 5G NR AoA Estimation",
+          "url": "https://arxiv.org/abs/2612.24547",
+          "publishedDate": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Uplink angle of arrival (AoA) estimation enables 5G New Radio (NR) indoor positioning without synchronization between sites, but the four receive chains of typical indoor radio units limit the antenna array aperture and thus the angle…",
+          "authors": "Leon Horn, Roya Khanzadeh, Tim B. Johansson, Andreas Springer"
+        },
+        {
+          "title": "An Adaptive EEG Learning Framework for Early Mild Cognitive Impairment Detection Using Knowledge Distillation",
+          "url": "https://arxiv.org/abs/2612.23001",
+          "publishedDate": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Early and accurate detection of Mild Cognitive Impairment and Dementia remains an open issue in electroencephalogram (EEG)-based decision support systems. In this article, the researchers introduced an end-to-end adaptive EEG…",
+          "authors": "Aditya P Kamath, Xiaohui Tao, Taotao Cai, Prabal Datta Barua, Abdulkadir Sengur"
+        },
+        {
+          "title": "FullVibes: Event Detection From Full Spectrum Vibration",
+          "url": "https://arxiv.org/abs/2612.24680",
+          "publishedDate": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Human activity recognition using environmental vibration sensing offers an alternative to traditional camera-based and wearable sensing approaches. This paper presents a tabletop activity recognition system that combines a Voice Pickup…",
+          "authors": "Yihang Yin, Alec Zettel, Andrew Morgan, Jiale Zhang, Pei Zhang"
         }
       ]
     }

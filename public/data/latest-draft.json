@@ -1,21 +1,28 @@
 {
-  "generatedAt": "2026-12-15T16:12:30.203Z",
-  "date": "2026-12-15",
-  "topic": "脳情報科学の最新研究",
-  "templateName": "data-driven",
+  "generatedAt": "2026-12-16T09:57:03.683Z",
+  "date": "2026-12-16",
+  "topic": "視覚野と海馬",
+  "templateName": "three-insights",
   "riskScore": 0,
-  "paperTitle": "Turning AI success on human benchmarks into cognitive discovery",
-  "paperLink": "https://arxiv.org/abs/2612.19611",
-  "formatted": "10年後「あの論文が転換点だった」と言われるかもしれない。\n\n数字が語る、脳情報科学の最新研究の新事実。\n\n最新の研究がインパクトのあるデータを示しています。\n\n🔬 脳情報科学\n\n> AI systems are increasingly succeeding on tests of mathematics, reasoning and creativity, while the urgent need to understand their behaviour is driving advances in mechanistic interpretability. This convergence creates an opportunity for behavioural science and cognitive...\n\nなぜこの数字が重要か。\n\n脳情報科学において、\n定量的な裏付けのある知見は\n仮説から「科学的事実」への転換点になり得る。\n\n再現性と実用性の両立——\nこの研究はその道筋を明確に示しています。\n\n📄 Turning AI success on human benchmarks into cognitive discovery\n🔗 https://arxiv.org/abs/2612.19611\n\n---\n\nこの研究に衝撃を受けたのは私だけでしょうか？コメントで教えてください。\n\n#Neuroscience #脳科学 #脳情報 #ComputationalNeuroscience #神経科学",
-  "summaryJP": "脳情報科学の最新研究 — 数値で示された新事実",
-  "paperAuthors": "Vanessa Hadid, Antoine Bellemare-Pépin, Thomas L. Griffiths, Karim Jerbi",
-  "publishedDate": "Tue, 15 Dec 2026 00:00:00 -0500",
-  "paperId": "2612.19611",
+  "paperTitle": "A simple origin for diverse scaling laws in neural activity",
+  "paperLink": "https://arxiv.org/abs/2612.23510",
+  "figureUrl": "https://arxiv.org/html/2612.23510/2612.23510v1/figure1_model.png",
+  "formatted": "研究者もエンジニアも、この論文は必読です。\n\nこの研究から得られる3つの重要な示唆。\n\n視覚野と海馬の最新成果を整理しました。\n\n🔬 視覚野 × 海馬 × 視床\n\n> Scale-free patterns across neural populations are observed throughout the brain, with a zoology of scaling exponents reported across brain regions, species, and experimental conditions. Why these differences arise is not known.\n\n①【方法論の革新】\nこの研究が採用したアプローチ自体が、\nコネクトミクス・回路解析の今後の標準になり得る。\n\n②【分野横断の波及効果】\n神経科学に留まらず、\nAI設計やデータサイエンスへの応用可能性が高い。\n\n③【未解決の問い】\nこの成果が新たに投げかける問いにも注目すべき。\n次のブレイクスルーの種はここにある。\n\n📄 A simple origin for diverse scaling laws in neural activity\n🔗 https://arxiv.org/abs/2612.23510\n\n---\n\n同じ分野の方、この解釈に異なる視点があればぜひコメントで。\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #BrainComputerInterface #ニューロテック",
+  "summaryJP": "視覚野と海馬 — 注目すべき3つの示唆（コネクトミクス・回路解析）",
+  "paperAuthors": "Benyuan Liu, Eslam Abdelaleem, Audrey Sederberg",
+  "publishedDate": "Wed, 16 Dec 2026 00:00:00 -0500",
+  "paperId": "2612.23510",
   "paperSource": "arxiv",
-  "themeArea": "脳情報科学",
+  "themeArea": "コネクトミクス・回路解析",
   "jpKeywords": [
-    "脳情報科学"
+    "視覚野",
+    "海馬",
+    "視床"
   ],
-  "abstractExcerpt": "AI systems are increasingly succeeding on tests of mathematics, reasoning and creativity, while the urgent need to understand their behaviour is driving advances in mechanistic interpretability. This convergence creates an opportunity for…",
-  "figureUrls": []
+  "abstractExcerpt": "Scale-free patterns across neural populations are observed throughout the brain, with a zoology of scaling exponents reported across brain regions, species, and experimental conditions. Why these differences arise is not known. Scaling has…",
+  "figureUrls": [
+    "https://arxiv.org/html/2612.23510/2612.23510v1/figure1_model.png",
+    "https://arxiv.org/html/2612.23510/2612.23510v1/figure3_parameters.png",
+    "https://arxiv.org/html/2612.23510/2612.23510v1/figure5_shifts.png"
+  ]
 }
