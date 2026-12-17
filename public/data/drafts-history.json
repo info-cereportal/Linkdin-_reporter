@@ -1,5 +1,32 @@
 [
   {
+    "generatedAt": "2026-12-17T02:45:58.664Z",
+    "date": "2026-12-17",
+    "topic": "ワーキングメモリと記憶",
+    "templateName": "future-vision",
+    "riskScore": 0,
+    "paperTitle": "Where does the rule live? Width allocation and trial stage shape the division of labor in recurrent networks for working memory",
+    "paperLink": "https://arxiv.org/abs/2612.08577",
+    "figureUrl": "https://arxiv.org/html/2612.08577/2612.08577v3/S5_Fig_EXP2_grid_r3.png",
+    "formatted": "10年後「あの論文が転換点だった」と言われるかもしれない。\n\n2030年の脳科学は、今とは全く違う風景になる。\n\nその布石の一つが、\nワーキングメモリと記憶の最新研究です。\n\n🔬 ワーキングメモリ × 記憶 × TMS(経頭蓋磁気刺激)\n\n> When an animal makes an error in a working-memory task, it may have lost the item or applied the wrong rule, and behavior alone cannot tell these apart. Neural recordings could, but a variable that is decodable from an area need not be used there.\n\nこの研究が切り開く可能性：\n\n→ より精密なAIアーキテクチャの設計\n→ 神経疾患の早期診断・介入戦略\n→ ヒトの認知能力の理解と拡張\n\n基礎研究の一報が、\nこれだけの応用可能性を秘めている。\n\n研究者もエンジニアも、この流れは見逃せません。\n\n📄 Where does the rule live? Width allocation and trial stage shape the division of labor in recurrent networks for working memory\n🔗 https://arxiv.org/abs/2612.08577\n\n---\n\nこの研究に衝撃を受けたのは私だけでしょうか？コメントで教えてください。\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #BCI #認知科学",
+    "summaryJP": "ワーキングメモリと記憶 — 次世代へ続く布石（認知・意思決定）",
+    "paperAuthors": "Xuanyu Yang",
+    "publishedDate": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "paperId": "2612.08577",
+    "paperSource": "arxiv",
+    "themeArea": "認知・意思決定",
+    "jpKeywords": [
+      "ワーキングメモリ",
+      "記憶",
+      "TMS(経頭蓋磁気刺激)"
+    ],
+    "abstractExcerpt": "When an animal makes an error in a working-memory task, it may have lost the item or applied the wrong rule, and behavior alone cannot tell these apart. Neural recordings could, but a variable that is decodable from an area need not be…",
+    "figureUrls": [
+      "https://arxiv.org/html/2612.08577/2612.08577v3/S5_Fig_EXP2_grid_r3.png",
+      "https://arxiv.org/html/2612.08577/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg=="
+    ]
+  },
+  {
     "generatedAt": "2026-12-16T09:57:03.683Z",
     "date": "2026-12-16",
     "topic": "視覚野と海馬",
@@ -1224,32 +1251,5 @@
     ],
     "abstractExcerpt": "Cognition is implemented by distributed neural populations whose collective activity evolves through structured, low-dimensional state spaces. In this review, we survey the analytical and conceptual tools used to study latent population…",
     "figureUrls": []
-  },
-  {
-    "generatedAt": "2026-10-28T01:39:48.811Z",
-    "date": "2026-10-28",
-    "topic": "リカレントニューラルネットワーク(RNN)と学習",
-    "templateName": "data-driven",
-    "riskScore": 0,
-    "paperTitle": "Multitask Interactions in Recurrent Dynamics across 100 Cognitive Tasks",
-    "paperLink": "https://arxiv.org/abs/2610.33926",
-    "figureUrl": "https://arxiv.org/html/2610.33926/2610.33926v1/figures/fig1_vmagma.png",
-    "formatted": "10年後「あの論文が転換点だった」と言われるかもしれない。\n\n数字が語る、リカレントニューラルネットワーク(RNN)と学習の新事実。\n\n最新の研究がインパクトのあるデータを示しています。\n\n🔬 リカレントニューラルネットワーク(RNN) × 学習\n\n📊 注目すべきデータ：\n→ On this task battery, performance improves with both nonlinear capacity and task-feature dimensionality, with the joint hierarchical model outperforming both individually trained...\n\nなぜこの数字が重要か。\n\n神経デコーディングにおいて、\n定量的な裏付けのある知見は\n仮説から「科学的事実」への転換点になり得る。\n\n再現性と実用性の両立——\nこの研究はその道筋を明確に示しています。\n\n📄 Multitask Interactions in Recurrent Dynamics across 100 Cognitive Tasks\n🔗 https://arxiv.org/abs/2610.33926\n\n---\n\n異論・反論も大歓迎。あなたの見解を聞かせてください。\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #ニューロテック #神経科学",
-    "summaryJP": "リカレントニューラルネットワーク(RNN)と学習 — 数値で示された新事実（神経デコーディング）",
-    "paperAuthors": "Sílvia García-Hernández, Leema Hamid, Manuel Brenner",
-    "publishedDate": "Tue, 27 Oct 2026 00:00:00 -0400",
-    "paperId": "2610.33926",
-    "paperSource": "arxiv",
-    "themeArea": "神経デコーディング",
-    "jpKeywords": [
-      "リカレントニューラルネットワーク(RNN)",
-      "学習"
-    ],
-    "abstractExcerpt": "The brain continually learns tasks with very different computational demands. Recurrent neural networks (RNNs) have been used as dynamical surrogates for studying task solutions, with recent work extending this approach to joint training…",
-    "figureUrls": [
-      "https://arxiv.org/html/2610.33926/2610.33926v1/figures/fig1_vmagma.png",
-      "https://arxiv.org/html/2610.33926/2610.33926v1/figures/test_accuracy_training_time.png",
-      "https://arxiv.org/html/2610.33926/2610.33926v1/figures/magma_version.png"
-    ]
   }
 ]

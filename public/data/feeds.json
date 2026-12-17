@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:57:04.309Z",
+  "generatedAt": "2026-12-17T02:45:59.310Z",
   "schemaVersion": 1,
   "categories": {
     "papers": {
@@ -63,6 +63,30 @@
       "itemCount": 6,
       "items": [
         {
+          "title": "After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos",
+          "url": "https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/?utm_campaign=rss",
+          "publishedDate": "Wed, 16 Dec 2026 20:00:54 +0000",
+          "source": "statnews.com",
+          "summary": "After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehlers-Danlos syndrome.",
+          "authors": "Isabella Cueto"
+        },
+        {
+          "title": "STAT+: CDC circulates draft plan to halt measles outbreaks and regain elimination status",
+          "url": "https://www.statnews.com/2026/12/16/us-measles-elimination-status-cdc-unveils-action-plan/?utm_campaign=rss",
+          "publishedDate": "Wed, 16 Dec 2026 18:20:49 +0000",
+          "source": "statnews.com",
+          "summary": "The CDC plan includes a heavy focus on vaccination to curb the U.S. measles outbreak.",
+          "authors": "Chelsea Cirruzzo"
+        },
+        {
+          "title": "Senate hearing puts pressure on whole-leaf kratom",
+          "url": "https://www.statnews.com/2026/12/16/health-news-senate-hearing-puts-pressure-on-whole-leaf-kratom/?utm_campaign=rss",
+          "publishedDate": "Wed, 16 Dec 2026 12:52:53 +0000",
+          "source": "statnews.com",
+          "summary": "Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI.",
+          "authors": "Theresa Gaffney"
+        },
+        {
           "title": "STAT+: ASH highlights: AstraZeneca aims to help CAR-T reach its potential, and Novo sickle cell drug shows promise",
           "url": "https://www.statnews.com/2026/12/15/ash-highlights-astrazeneca-cart-cancer-novo-sickle-cell-therapy/?utm_campaign=rss",
           "publishedDate": "Tue, 15 Dec 2026 20:29:15 +0000",
@@ -85,30 +109,6 @@
           "source": "statnews.com",
           "summary": "The government is on track to spend billions to offer weight loss drugs in a Medicare pilot program.",
           "authors": "John Wilkerson, Bob Herman,and J. Emory Parker"
-        },
-        {
-          "title": "Congress bans disability discrimination in organ transplants",
-          "url": "https://www.statnews.com/2026/12/15/health-news-congress-bans-disability-discrimination-in-organ-transplants/?utm_campaign=rss",
-          "publishedDate": "Tue, 15 Dec 2026 15:24:11 +0000",
-          "source": "statnews.com",
-          "summary": "Congress passed the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which bans entities that offer organ transplant services and receive federal dollars from denying access to a transplant.",
-          "authors": "O. Rose Broderick"
-        },
-        {
-          "title": "STAT+: Major health package is in Senate’s hands",
-          "url": "https://www.statnews.com/2026/12/15/major-healthcare-policy-package-passes-house-dc-diagnosis/?utm_campaign=rss",
-          "publishedDate": "Tue, 15 Dec 2026 15:04:02 +0000",
-          "source": "statnews.com",
-          "summary": "The House passed a major health package, and the Senate prepares to vote on a delay to SNAP cuts.",
-          "authors": "John Wilkerson"
-        },
-        {
-          "title": "STAT+: The nation’s biggest anti-weed advocate is playing the long game",
-          "url": "https://www.statnews.com/2026/12/15/kevin-sabet-profile-founder-smart-approaches-to-marijuana/?utm_campaign=rss",
-          "publishedDate": "Tue, 15 Dec 2026 09:30:00 +0000",
-          "source": "statnews.com",
-          "summary": "The nation’s most prominent critic of legalized marijuana is playing the long game: \"Not going to have a drug-free America tomorrow.\"",
-          "authors": "Theresa Gaffney"
         }
       ]
     },
@@ -118,52 +118,52 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "STAT+: How Epic is helping draft legislation in its home state to oversee health AI pilots",
-          "url": "https://www.statnews.com/2026/12/16/epic-systems-lobbying-wisconsin-health-ai-sandbox/?utm_campaign=rss",
-          "publishedDate": "Wed, 16 Dec 2026 09:30:00 +0000",
+          "title": "STAT+: CDC circulates draft plan to halt measles outbreaks and regain elimination status",
+          "url": "https://www.statnews.com/2026/12/16/us-measles-elimination-status-cdc-unveils-action-plan/?utm_campaign=rss",
+          "publishedDate": "Wed, 16 Dec 2026 18:20:49 +0000",
           "source": "statnews.com",
-          "summary": "In recent weeks, Epic’s ability to shape public policies that overlap with its business interests was on vivid display in Wisconsin.",
-          "authors": "Mario Aguilar and Casey Ross"
+          "summary": "The CDC plan includes a heavy focus on vaccination to curb the U.S. measles outbreak.",
+          "authors": "Chelsea Cirruzzo"
         },
         {
-          "title": "Fish, chicken, or beef? One is linked to a 17% lower risk of depression",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
-          "publishedDate": "Tue, 15 Dec 2026 23:25:00 EST",
+          "title": "STAT+: Lawmakers introduce legislation to block prediction market bets on clinical trials, FDA drug approvals",
+          "url": "https://www.statnews.com/pharmalot/2026/12/16/lawmakers-introduce-bill-aimed-at-blocking-betting-on-clinical-trials-fda-approvals/?utm_campaign=rss",
+          "publishedDate": "Wed, 16 Dec 2026 17:07:32 +0000",
+          "source": "statnews.com",
+          "summary": "Rep. Alexandria Ocasio-Cortez is a co-sponsor of legislation that would prohibit prediction markets from allowing bets on clinical trials and regulatory approvals.",
+          "authors": "Ed Silverman"
+        },
+        {
+          "title": "Scientists make healthier bread using an ingredient we usually throw away",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214013837.htm",
+          "publishedDate": "Wed, 16 Dec 2026 07:50:50 EST",
           "source": "sciencedaily.com",
-          "summary": "Could the type of meat you eat influence your risk of depression and anxiety? A review of 22 studies found that fish consumption had the most consistent links to better mental health, while poultry generally showed favorable or neutral…",
+          "summary": "A research team led by Professor Zhou Weibiao from the Department of Food Science and Technology at the NUS Faculty of Science has shown that compounds extracted from red dragon fruit peel can be incorporated into bread to increase…",
           "authors": ""
         },
         {
-          "title": "Scientists discover the brain’s secret weapon against cancer",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
-          "publishedDate": "Tue, 15 Dec 2026 22:15:28 EST",
+          "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+          "publishedDate": "Wed, 16 Dec 2026 07:15:43 EST",
           "source": "sciencedaily.com",
-          "summary": "Scientists have discovered that the brain may possess a natural defense against aggressive brain tumors. While previous research has shown that certain types of brain activity can fuel cancer growth, researchers have now identified neural…",
+          "summary": "Ancient Roman scrolls buried nearly 2,000 years ago by the eruption of Mount Vesuvius may finally reveal their long-lost secrets thanks to a combination of X-ray technology, artificial intelligence, and a surprising ingredient in their…",
           "authors": ""
         },
         {
-          "title": "STAT+: Bernie Sanders plans to use FDA funding bill to push for drug price cuts, agency reforms",
-          "url": "https://www.statnews.com/2026/12/15/bernie-sanders-fda-reform-drug-price-cuts-pdufa-process/?utm_campaign=rss",
-          "publishedDate": "Tue, 15 Dec 2026 18:56:23 +0000",
-          "source": "statnews.com",
-          "summary": "Sanders plans to push for FDA reforms, and for lower drug prices.",
-          "authors": "Margaret Manto"
+          "title": "COVID-19 vaccines generated a stunning $809 in value for every dollar spent",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213035437.htm",
+          "publishedDate": "Wed, 16 Dec 2026 06:50:03 EST",
+          "source": "sciencedaily.com",
+          "summary": "COVID-19 vaccines proved to be an extraordinary economic investment, generating up to $809 in value for every dollar spent during their first year of use. An analysis of 173 countries estimated that vaccination delivered trillions of…",
+          "authors": ""
         },
         {
-          "title": "STAT+: Medicare’s obesity drug pilot cost almost $900 million in five months, attracts 1.1 million seniors",
-          "url": "https://www.statnews.com/2026/12/15/medicare-50-dollar-weight-loss-drug-program-tops-1-million-enrollees/?utm_campaign=rss",
-          "publishedDate": "Tue, 15 Dec 2026 16:27:47 +0000",
-          "source": "statnews.com",
-          "summary": "The government is on track to spend billions to offer weight loss drugs in a Medicare pilot program.",
-          "authors": "John Wilkerson, Bob Herman,and J. Emory Parker"
-        },
-        {
-          "title": "STAT+: Major health package is in Senate’s hands",
-          "url": "https://www.statnews.com/2026/12/15/major-healthcare-policy-package-passes-house-dc-diagnosis/?utm_campaign=rss",
-          "publishedDate": "Tue, 15 Dec 2026 15:04:02 +0000",
-          "source": "statnews.com",
-          "summary": "The House passed a major health package, and the Senate prepares to vote on a delay to SNAP cuts.",
-          "authors": "John Wilkerson"
+          "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
+          "publishedDate": "Wed, 16 Dec 2026 06:12:40 EST",
+          "source": "sciencedaily.com",
+          "summary": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic compounds and antibiotics sneak inside. The discovery could help scientists turn bacteria’s own need to…",
+          "authors": ""
         }
       ]
     },
