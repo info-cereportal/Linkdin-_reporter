@@ -1,27 +1,29 @@
 {
-  "generatedAt": "2026-12-17T02:45:58.664Z",
-  "date": "2026-12-17",
-  "topic": "ワーキングメモリと記憶",
-  "templateName": "future-vision",
+  "generatedAt": "2026-12-18T01:43:39.279Z",
+  "date": "2026-12-18",
+  "topic": "神経デコーディングとブレイン・コンピュータ・インターフェース(BCI)",
+  "templateName": "neuro-ai-bridge",
   "riskScore": 0,
-  "paperTitle": "Where does the rule live? Width allocation and trial stage shape the division of labor in recurrent networks for working memory",
-  "paperLink": "https://arxiv.org/abs/2612.08577",
-  "figureUrl": "https://arxiv.org/html/2612.08577/2612.08577v3/S5_Fig_EXP2_grid_r3.png",
-  "formatted": "10年後「あの論文が転換点だった」と言われるかもしれない。\n\n2030年の脳科学は、今とは全く違う風景になる。\n\nその布石の一つが、\nワーキングメモリと記憶の最新研究です。\n\n🔬 ワーキングメモリ × 記憶 × TMS(経頭蓋磁気刺激)\n\n> When an animal makes an error in a working-memory task, it may have lost the item or applied the wrong rule, and behavior alone cannot tell these apart. Neural recordings could, but a variable that is decodable from an area need not be used there.\n\nこの研究が切り開く可能性：\n\n→ より精密なAIアーキテクチャの設計\n→ 神経疾患の早期診断・介入戦略\n→ ヒトの認知能力の理解と拡張\n\n基礎研究の一報が、\nこれだけの応用可能性を秘めている。\n\n研究者もエンジニアも、この流れは見逃せません。\n\n📄 Where does the rule live? Width allocation and trial stage shape the division of labor in recurrent networks for working memory\n🔗 https://arxiv.org/abs/2612.08577\n\n---\n\nこの研究に衝撃を受けたのは私だけでしょうか？コメントで教えてください。\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #BCI #認知科学",
-  "summaryJP": "ワーキングメモリと記憶 — 次世代へ続く布石（認知・意思決定）",
-  "paperAuthors": "Xuanyu Yang",
-  "publishedDate": "Wed, 16 Dec 2026 00:00:00 -0500",
-  "paperId": "2612.08577",
+  "paperTitle": "Few-Shot Cross-Day Neural Decoding of Attempted Handwriting",
+  "paperLink": "https://arxiv.org/abs/2612.25948",
+  "figureUrl": "https://arxiv.org/html/2612.25948/2612.25948v1/fig1a.png",
+  "formatted": "この研究データ、知らないままでいいですか？\n\n脳科学とAI——その境界線が消えつつある。\n\n神経デコーディングとブレイン・コンピュータ・インターフェース(BCI)に関する本研究が、\n両分野を橋渡しする決定的な知見を示しています。\n\n🔬 神経デコーディング × ブレイン・コンピュータ・インターフェース(BCI) × 学習 × 言語処理\n\n📊 注目すべきデータ：\n→ We evaluate their performance on FALCON H2, a few-shot neural decoding benchmark for attempted handwriting, with data from a single participant and three calibration sentences per...\n\n注目すべきは、\n脳の情報処理原理と\n最新のAIアルゴリズムの間に\n驚くほどの類似性が見られること。\n\nBCI・ニューラルインターフェースの知見が\n次世代の計算モデルを設計するヒントになる。\nこの研究はその仮説を強力に支持しています。\n\n神経科学者とAIエンジニア、\n今こそ対話が必要な時です。\n\n📄 Few-Shot Cross-Day Neural Decoding of Attempted Handwriting\n🔗 https://arxiv.org/abs/2612.25948\n\n---\n\nこの研究に衝撃を受けたのは私だけでしょうか？コメントで教えてください。\n\n#Neuroscience #BCI #脳科学 #ComputationalNeuroscience #ニューロテック",
+  "summaryJP": "神経デコーディングとブレイン・コンピュータ・インターフェース(BCI) — 脳科学とAIをつなぐ研究（BCI・ニューラルインターフェース）",
+  "paperAuthors": "Yue Chen, Menghan Li, Tatsuo S. Okubo",
+  "publishedDate": "Thu, 17 Dec 2026 00:00:00 -0500",
+  "paperId": "2612.25948",
   "paperSource": "arxiv",
-  "themeArea": "認知・意思決定",
+  "themeArea": "BCI・ニューラルインターフェース",
   "jpKeywords": [
-    "ワーキングメモリ",
-    "記憶",
-    "TMS(経頭蓋磁気刺激)"
+    "神経デコーディング",
+    "ブレイン・コンピュータ・インターフェース(BCI)",
+    "学習",
+    "言語処理"
   ],
-  "abstractExcerpt": "When an animal makes an error in a working-memory task, it may have lost the item or applied the wrong rule, and behavior alone cannot tell these apart. Neural recordings could, but a variable that is decodable from an area need not be…",
+  "abstractExcerpt": "Intracortical brain-computer interfaces (iBCIs) can restore movement and communication, but neural drift can degrade performance across recording sessions and make frequent recalibration burdensome. Conventional approaches jointly train a…",
   "figureUrls": [
-    "https://arxiv.org/html/2612.08577/2612.08577v3/S5_Fig_EXP2_grid_r3.png",
-    "https://arxiv.org/html/2612.08577/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg=="
+    "https://arxiv.org/html/2612.25948/2612.25948v1/fig1a.png",
+    "https://arxiv.org/html/2612.25948/2612.25948v1/fig2a.png",
+    "https://arxiv.org/html/2612.25948/2612.25948v1/fig4.png"
   ]
 }
