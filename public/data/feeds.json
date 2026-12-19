@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:43:39.920Z",
+  "generatedAt": "2026-12-19T01:38:29.125Z",
   "schemaVersion": 1,
   "categories": {
     "papers": {
@@ -8,52 +8,52 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "Attention-based Routing for Interpretable Multimodal Brain Encoding",
-          "url": "https://arxiv.org/abs/2612.25194",
-          "publishedDate": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "title": "A Drosophila connectome prior enables adaptable embodied control",
+          "url": "https://arxiv.org/abs/2612.27285",
+          "publishedDate": "Fri, 18 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Understanding how the brain processes information across sensory modalities in naturalistic settings remains a central challenge in cognitive computational neuroscience. Despite recent progress in multimodal brain encoding driven by the…",
-          "authors": "Pinyuan Feng, Ethan Hwang, Richard Antonello, Nikolaus Kriegeskorte, Hossein Adeli"
+          "summary": "Embodied intelligence requires effective control as environments, movement demands and body morphologies change. Biological nervous systems support such adaptability through highly structured connectivity, yet whether evolved neural wiring…",
+          "authors": "Siyu Yu, Kanglei Zhou, Hongwei Yan, Xinyi Wang, Sen Song, Bo Hong, Liyuan Wang"
         },
         {
-          "title": "TMSWarp: An Accelerated Implementation for Brain Stimulation Analysis",
-          "url": "https://arxiv.org/abs/2612.25205",
-          "publishedDate": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "title": "Three-timescale analysis reveals mechanisms for cycling between non-rapid eye movement sleep and rapid eye movement sleep in the Diniz Behn-Booth model",
+          "url": "https://arxiv.org/abs/2612.27287",
+          "publishedDate": "Fri, 18 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Methods for treating neuropsychiatric disorders, including Transcranial Magnetic Stimulation (TMS), involve introducing electromagnetic energy to leverage brain plasticity and modify neural circuits. To improve the planning and performance…",
-          "authors": "Steve Pieper, Lipeng Ning"
+          "summary": "A core feature of human sleep is the switching between non-rapid eye movement sleep (NREMS) and rapid eye movement (REMS) on an approximately 90-minute cycle. The Diniz Behn-Booth (DBB) model is a system of first order differential…",
+          "authors": "Rachel Bernasconi, Gianne Derks, Panagiotis Kaklamanos, Anne C. Skeldon"
         },
         {
-          "title": "fMRI Emotion Recognition",
-          "url": "https://arxiv.org/abs/2612.25214",
-          "publishedDate": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "title": "Neuron Order Can Create Apparent Topology Effects in Lempel-Ziv Perturbational Complexity",
+          "url": "https://arxiv.org/abs/2612.27438",
+          "publishedDate": "Fri, 18 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Previous studies have shown that observing facial expressions can trigger automatic mimicry and corresponding emotional neural responses. However, it remains unclear whether the emotion-related responses can be reliably decoded from the…",
-          "authors": "Feng Liu, Bingyu Nan, Junhan Gu, Yijun Ge, Xiaolan Fu"
+          "summary": "Background: The Lempel-Ziv (LZ) complexity of binarized multichannel activity is widely used to compare brain states. It is also the core step of the original Perturbational Complexity Index (PCI). Because LZ parses a one-dimensional…",
+          "authors": "Farbod Bigdeli, Ishfaq Ahmad"
         },
         {
-          "title": "Generative pretraining and measurement calibration for recovery of electroencephalographic contrasts",
-          "url": "https://arxiv.org/abs/2612.25230",
-          "publishedDate": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "title": "Heterogeneous Delays Bias Bump Stability While Preserving a Continuous Attractor",
+          "url": "https://arxiv.org/abs/2612.27747",
+          "publishedDate": "Fri, 18 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Partially observed electroencephalography (EEG) trials contain measurements that can improve comparisons of brain responses across experimental conditions. Recovering this information requires a link between waveform reconstruction and the…",
-          "authors": "Xiao Jia"
+          "summary": "Propagation delays arise in neural circuits from the finite speed of membrane and synaptic signaling. Circuit models typically take delays to be uniform or to depend on the distance between neurons, which preserves translation symmetry.…",
+          "authors": "Noah Parks, Zachary P. Kilpatrick"
         },
         {
-          "title": "An information budget for neural decoding",
-          "url": "https://arxiv.org/abs/2612.25541",
-          "publishedDate": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "title": "Intracranial recordings from different subjects as a geometry prior for reading natural sounds from human fMRI",
+          "url": "https://arxiv.org/abs/2612.28496",
+          "publishedDate": "Fri, 18 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Decoding accuracy is used as evidence for neural representations, as the objective of brain-computer interfaces, and as the premise of neural-data regulation, yet it confounds how much information a recording contains with how well a…",
-          "authors": "Michael X Cohen"
+          "summary": "Intracranial recordings resolve neural populations that functional MRI blurs, but they come from few patients with sparse electrode coverage. Here, we ask whether a description of natural sounds taken from electrocorticography (ECoG) in…",
+          "authors": "Omer Shalev, Yuval Tamir"
         },
         {
-          "title": "Few-Shot Cross-Day Neural Decoding of Attempted Handwriting",
-          "url": "https://arxiv.org/abs/2612.25948",
-          "publishedDate": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "title": "Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share",
+          "url": "https://arxiv.org/abs/2612.28320",
+          "publishedDate": "Fri, 18 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Intracortical brain-computer interfaces (iBCIs) can restore movement and communication, but neural drift can degrade performance across recording sessions and make frequent recalibration burdensome. Conventional approaches jointly train a…",
-          "authors": "Yue Chen, Menghan Li, Tatsuo S. Okubo"
+          "summary": "Language models can predict neural activity recorded during reading, and this is frequently interpreted as evidence that models and human brains process language in similar ways. However, prediction alone does not explain what is being…",
+          "authors": "Maria K. Tzevelekou, Alexandros Barmperis, George K. Matsopoulos"
         }
       ]
     },
@@ -63,52 +63,52 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "STAT+: FDA approves next-generation weight loss treatment from Novo Nordisk",
-          "url": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/?utm_campaign=rss",
-          "publishedDate": "Thu, 17 Dec 2026 22:22:42 +0000",
+          "title": "STAT+: Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare’s Brian Thompson",
+          "url": "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/?utm_campaign=rss",
+          "publishedDate": "Fri, 18 Dec 2026 22:16:48 +0000",
           "source": "statnews.com",
-          "summary": "A next-generation weight loss treatment from Novo Nordisk received FDA approval, making it the first approved obesity drug to target the amylin hormone.",
-          "authors": "Elaine Chen"
+          "summary": "Luigi Mangione was sentenced to more than 35 years in prison for killing UnitedHealthcare CEO Brian Thompson.",
+          "authors": "Associated Press"
         },
         {
-          "title": "STAT+: CDC backs vaccines in measles fight",
-          "url": "https://www.statnews.com/2026/12/17/cdc-mmr-vaccines-measles-elimination-status-senate-health-package/?utm_campaign=rss",
-          "publishedDate": "Thu, 17 Dec 2026 15:16:50 +0000",
+          "title": "CDC director announces some laid-off employees are returning to agency",
+          "url": "https://www.statnews.com/2026/12/18/cdc-employees-reinstated-court-battle-government-layoffs/?utm_campaign=rss",
+          "publishedDate": "Fri, 18 Dec 2026 15:27:03 +0000",
           "source": "statnews.com",
-          "summary": "Time is running out for the Senate to pass a major health package, and vaccines are a major component of the CDC plan to fight measles.",
-          "authors": "John Wilkerson"
+          "summary": "The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs.",
+          "authors": "Associated Press"
         },
         {
-          "title": "When is Tamiflu actually effective? New research puts antiviral to test",
-          "url": "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/?utm_campaign=rss",
-          "publishedDate": "Thu, 17 Dec 2026 13:22:36 +0000",
+          "title": "JAMA expresses concern over &#8216;Havana syndrome&#8217; investigations",
+          "url": "https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/?utm_campaign=rss",
+          "publishedDate": "Fri, 18 Dec 2026 13:00:55 +0000",
           "source": "statnews.com",
-          "summary": "Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds.",
-          "authors": "Amanda Erickson"
+          "summary": "Following NIH Director Jay Bhattacharya's comments that two agency papers investigating thousands of cases of brain injuries were not to be trusted, JAMA published an expression of concern.",
+          "authors": "Annalisa Merelli"
         },
         {
-          "title": "STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
-          "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/?utm_campaign=rss",
-          "publishedDate": "Thu, 17 Dec 2026 11:45:00 +0000",
+          "title": "‘We have to fly off island for radiation and chemotherapy’",
+          "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss",
+          "publishedDate": "Fri, 18 Dec 2026 09:30:00 +0000",
           "source": "statnews.com",
-          "summary": "Merck and Moderna said the mRNA cancer vaccine that posted strong Phase 3 results in melanoma has also shown preliminary efficacy against a form of bladder cancer.",
-          "authors": "Matthew Herper"
+          "summary": "Distance has always been one of the greatest obstacles for rural cancer patients. For Hawai‘i, the ocean geography takes that to another level. Three patients share their stories.",
+          "authors": "Angus Chen"
         },
         {
-          "title": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness",
-          "url": "https://www.statnews.com/2026/12/17/ms-invisible-disability-broken-leg-story-diagnosis/?utm_campaign=rss",
-          "publishedDate": "Thu, 17 Dec 2026 09:30:00 +0000",
+          "title": "How influencers twisted the ‘sunscreen paradox’ into a false cancer scare",
+          "url": "https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/?utm_campaign=rss",
+          "publishedDate": "Fri, 18 Dec 2026 09:30:00 +0000",
           "source": "statnews.com",
-          "summary": "“Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland.",
-          "authors": "Mariska Breland"
+          "summary": "A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion.",
+          "authors": "Christine Mehta"
         },
         {
-          "title": "After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos",
-          "url": "https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/?utm_campaign=rss",
-          "publishedDate": "Wed, 16 Dec 2026 20:00:54 +0000",
+          "title": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options",
+          "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss",
+          "publishedDate": "Fri, 18 Dec 2026 09:30:00 +0000",
           "source": "statnews.com",
-          "summary": "After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehlers-Danlos syndrome.",
-          "authors": "Isabella Cueto"
+          "summary": "For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. A new center for early-phase research aims to bring relief.",
+          "authors": "Angus Chen"
         }
       ]
     },
@@ -118,52 +118,52 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "STAT+: Kennedy gives health department employees extra days off for the holidays",
-          "url": "https://www.statnews.com/2026/12/17/kennedy-gives-hhs-workers-extra-days-off-holidays/?utm_campaign=rss",
-          "publishedDate": "Thu, 17 Dec 2026 16:54:29 +0000",
-          "source": "statnews.com",
-          "summary": "Health secretary Robert F. Kennedy Jr. is giving HHS employees extra days off for the holidays, a major shift from how the Trump administration has previously treated federal workers.",
-          "authors": "Margaret Manto"
-        },
-        {
-          "title": "STAT+: CDC backs vaccines in measles fight",
-          "url": "https://www.statnews.com/2026/12/17/cdc-mmr-vaccines-measles-elimination-status-senate-health-package/?utm_campaign=rss",
-          "publishedDate": "Thu, 17 Dec 2026 15:16:50 +0000",
-          "source": "statnews.com",
-          "summary": "Time is running out for the Senate to pass a major health package, and vaccines are a major component of the CDC plan to fight measles.",
-          "authors": "John Wilkerson"
-        },
-        {
-          "title": "Fluctuating blood pressure may be more dangerous than previously thought",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261214215242.htm",
-          "publishedDate": "Thu, 17 Dec 2026 08:07:29 EST",
+          "title": "Scientists reveal the hidden cost of losing weight too quickly",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
+          "publishedDate": "Fri, 18 Dec 2026 08:09:37 EST",
           "source": "sciencedaily.com",
-          "summary": "Scientists have linked fluctuating blood pressure to a higher risk of stroke and death, even after accounting for average blood pressure levels. People with type 2 diabetes and large blood pressure fluctuations faced nearly three times the…",
+          "summary": "Losing weight too quickly could mean sacrificing more than just unwanted fat. Researchers discovered that protein accounted for more than twice the proportion of early weight loss in men following a severely calorie-restricted diet…",
           "authors": ""
         },
         {
-          "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
-          "publishedDate": "Thu, 17 Dec 2026 07:58:10 EST",
+          "title": "AI could spot early signs of Alzheimer’s in under a minute",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+          "publishedDate": "Fri, 18 Dec 2026 07:53:19 EST",
           "source": "sciencedaily.com",
-          "summary": "Researchers have discovered that high-dose vitamin B3 may help children with a devastating genetic disorder survive potentially deadly complications triggered by common illnesses. The breakthrough offers new hope for treating a condition…",
+          "summary": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak. The technology could detect subtle cognitive changes in under a minute,…",
           "authors": ""
         },
         {
-          "title": "Your pet may not be the stress reliever you think it is",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261215225742.htm",
-          "publishedDate": "Thu, 17 Dec 2026 07:49:19 EST",
+          "title": "Ancient Romans may have loved this mysterious plant into extinction",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
+          "publishedDate": "Fri, 18 Dec 2026 07:08:57 EST",
           "source": "sciencedaily.com",
-          "summary": "Cats and dogs appear to offer similar emotional benefits, but scientists have uncovered a surprising difference in how interactions with them may affect stressed owners. The findings challenge the popular belief that pets improve emotional…",
+          "summary": "Silphium was one of the ancient world’s most treasured plants, valued by Greeks and Romans for its purported contraceptive properties, medicinal uses, and distinctive flavor. The elusive herb resisted cultivation and eventually…",
           "authors": ""
         },
         {
-          "title": "How health insurers built a system that ensures they come out ahead",
-          "url": "https://www.statnews.com/2026/12/17/how-health-insurers-squeeze-employers/?utm_campaign=rss",
-          "publishedDate": "Thu, 17 Dec 2026 09:30:00 +0000",
-          "source": "statnews.com",
-          "summary": "A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts.",
-          "authors": "Bob Herman"
+          "title": "Your voice may reveal how fast your brain and body are aging",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+          "publishedDate": "Fri, 18 Dec 2026 05:47:39 EST",
+          "source": "sciencedaily.com",
+          "summary": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech…",
+          "authors": ""
+        },
+        {
+          "title": "A few days of high-fat eating could fuel inflammation for weeks",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215075919.htm",
+          "publishedDate": "Thu, 17 Dec 2026 23:48:39 EST",
+          "source": "sciencedaily.com",
+          "summary": "Just a few days of eating a high-fat diet can dramatically amplify inflammation in mice and leave the immune system primed to overreact weeks later. The discovery suggests that recent dietary choices may influence inflammation…",
+          "authors": ""
+        },
+        {
+          "title": "Antibiotic use from childhood linked to higher odds of IBS in young adulthood",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213035423.htm",
+          "publishedDate": "Thu, 17 Dec 2026 19:41:36 EST",
+          "source": "sciencedaily.com",
+          "summary": "Repeated antibiotic use during childhood and early adulthood has been linked to significantly higher odds of developing IBS by age 24. Scientists suspect that persistent changes to the gut microbiome may help explain this connection, with…",
+          "authors": ""
         }
       ]
     },
@@ -173,69 +173,61 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "Decodable Is Not Clusterable: Lessons from Self-Supervised Spike Sorting",
-          "url": "https://arxiv.org/abs/2612.25262",
-          "publishedDate": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "title": "Artificial Non-Neuronal Networks (AN3)",
+          "url": "https://arxiv.org/abs/2612.27568",
+          "publishedDate": "Fri, 18 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Spike sorting assigns each spike to the neuron that fired it without knowing the number of neurons K, yet learned spike representations are developed and evaluated with K given. This misses what sorting needs, because decodable is not…",
-          "authors": "Zihan Jin, Dongze Ye, Shawn Li, Yue Zhao, Dong Song"
+          "summary": "Artificial intelligence has largely evolved around computational architectures inspired by neuronal information processing. However, biological intelligence also emerges in organisms without nervous systems, offering alternative principles…",
+          "authors": "Samitha Somathilaka, Sasitharan Balasubramaniam"
         },
         {
-          "title": "Biological Realism in Spiking Neural Networks: Receptive Fields, Reward-Modulated Plasticity, and Prediction Reliability",
-          "url": "https://arxiv.org/abs/2612.25274",
-          "publishedDate": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "title": "An ANN-like Temporal Spiking Neural Network for Direct Learning With Sparse Firing and Reduced Operator Complexity",
+          "url": "https://arxiv.org/abs/2612.27665",
+          "publishedDate": "Fri, 18 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Spiking neural networks (SNNs) are often motivated by their biological realism, yet whether a given realistic feature improves predictive performance is usually assumed rather than tested. We test two such features, network connectivity…",
-          "authors": "Andreas Massey (Norwegian University of Life Sciences, Ås, Norway), Domantas Sakalys (University of Oslo, Oslo, Norway), Torbjørn Vefferstad Ness (University of Oslo, Oslo, Norway), Gaute Einevoll (Norwegian University of Life Sciences, Ås, Norway), Aliaksandr Hubin (Norwegian University of Life Sciences, Ås, Norway)"
+          "summary": "Artificial neural networks (ANNs) have achieved strong performance, but their dense multiply-and-accumulate operations, frequent memory access, and high-precision arithmetic limit efficiency on resource-constrained platforms. Spiking…",
+          "authors": "Qixuan Li, Lei Zhang"
         },
         {
-          "title": "Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression",
-          "url": "https://arxiv.org/abs/2612.26359",
-          "publishedDate": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "title": "A Drosophila connectome prior enables adaptable embodied control",
+          "url": "https://arxiv.org/abs/2612.27285",
+          "publishedDate": "Fri, 18 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Genetic programming (GP) and other evolutionary methods remain widely used for symbolic regression, but their operators and strategies typically remain unchanged throughout a run, and variation perturbs and recombines expressions at…",
-          "authors": "Ji\\vrí Kubalík, Erik Derner, Na\\vda Fu\\vcelová, Robert Babu\\vska"
+          "summary": "Embodied intelligence requires effective control as environments, movement demands and body morphologies change. Biological nervous systems support such adaptability through highly structured connectivity, yet whether evolved neural wiring…",
+          "authors": "Siyu Yu, Kanglei Zhou, Hongwei Yan, Xinyi Wang, Sen Song, Bo Hong, Liyuan Wang"
         },
         {
-          "title": "Capturing High-Frequency Features Using HF-Boost Based Spectrally Adaptive Physics-Informed Neural Networks",
-          "url": "https://arxiv.org/abs/2612.25426",
-          "publishedDate": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "title": "Neuron Order Can Create Apparent Topology Effects in Lempel-Ziv Perturbational Complexity",
+          "url": "https://arxiv.org/abs/2612.27438",
+          "publishedDate": "Fri, 18 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Neural networks are known to exhibit spectral bias, often learning low-frequency components faster than high-frequency components. This limitation is especially important in scientific machine learning, where sharp gradients, boundary…",
-          "authors": "Ridham Patel"
+          "summary": "Background: The Lempel-Ziv (LZ) complexity of binarized multichannel activity is widely used to compare brain states. It is also the core step of the original Perturbational Complexity Index (PCI). Because LZ parses a one-dimensional…",
+          "authors": "Farbod Bigdeli, Ishfaq Ahmad"
         },
         {
-          "title": "The power of simplicity: band power outperforms frozen EEG embeddings in a controlled temporal test",
-          "url": "https://arxiv.org/abs/2612.25770",
-          "publishedDate": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "title": "Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning",
+          "url": "https://arxiv.org/abs/2612.28168",
+          "publishedDate": "Fri, 18 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "EEG foundation models often encode short windows independently. Can a readout use the resulting sequence of vectors to detect how periods of strong and weak alpha activity cluster over time? Each of 96 synthetic families contained 60…",
-          "authors": "Marzieh Zare, Samer Zumot"
+          "summary": "Artificial intelligence has achieved remarkable progress in multimodal understanding through large Vision-Language Models (VLMs), which map visual and linguistic concepts into shared, continuous semantic spaces. However, the immense…",
+          "authors": "Zinan Liu, Soumyaratna Debnath, Zhaolin Men, Lin Wang"
         },
         {
-          "title": "$h$-Adaptive Robust Variational Physics Informed Neural Networks",
-          "url": "https://arxiv.org/abs/2612.26094",
-          "publishedDate": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "title": "One prediction, many explanations: evolutionary multi-objective evidence search over discourse units for suicide-risk detection",
+          "url": "https://arxiv.org/abs/2612.28504",
+          "publishedDate": "Fri, 18 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Bubnov-Galerkin formulations employ mesh-based discretizations of the trial and test spaces. The quality of the solution can be improved by using the adaptive algorithm that enhances both the trial and test spaces. The Petrov-Galerkin…",
-          "authors": "Maciej Paszyński, Olha Titova, Marcin Łoś"
+          "summary": "Detectors of suicide risk in social-media posts must justify their output with evidence that reflects what the model uses. Most explanation methods return a single fixed-size explanation and are rarely compared at equal cost with…",
+          "authors": "Víctor Ramos-Osuna, Raúl Lara-Cabrera, Alberto Díaz-Álvarez"
         }
       ]
     },
     "bci": {
       "label": "BCI / ニューラルインターフェース",
       "sublabel": "techcrunch.com + rss.arxiv.org +1",
-      "itemCount": 1,
-      "items": [
-        {
-          "title": "Angle-Coded Temporal Focusing for Low-Latency Beam, Delay, and Doppler Acquisition",
-          "url": "https://arxiv.org/abs/2612.26454",
-          "publishedDate": "Thu, 17 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Beam acquisition in 5G New Radio (NR) sweeps synchronization signal blocks over a codebook and feeds back only quantized received powers, so its latency scales with the codebook size. This paper studies angle-coded temporal focusing…",
-          "authors": "Ayoub Ammar Boudjelal, Huseyin Arslan"
-        }
-      ]
+      "itemCount": 0,
+      "error": "no BCI-keyword match in fetched feed",
+      "items": []
     }
   }
 }
