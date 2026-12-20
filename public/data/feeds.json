@@ -1,61 +1,12 @@
 {
-  "generatedAt": "2026-12-19T01:38:29.125Z",
+  "generatedAt": "2026-12-20T01:24:32.074Z",
   "schemaVersion": 1,
   "categories": {
     "papers": {
       "label": "最新論文",
       "sublabel": "rss.arxiv.org",
-      "itemCount": 6,
-      "items": [
-        {
-          "title": "A Drosophila connectome prior enables adaptable embodied control",
-          "url": "https://arxiv.org/abs/2612.27285",
-          "publishedDate": "Fri, 18 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Embodied intelligence requires effective control as environments, movement demands and body morphologies change. Biological nervous systems support such adaptability through highly structured connectivity, yet whether evolved neural wiring…",
-          "authors": "Siyu Yu, Kanglei Zhou, Hongwei Yan, Xinyi Wang, Sen Song, Bo Hong, Liyuan Wang"
-        },
-        {
-          "title": "Three-timescale analysis reveals mechanisms for cycling between non-rapid eye movement sleep and rapid eye movement sleep in the Diniz Behn-Booth model",
-          "url": "https://arxiv.org/abs/2612.27287",
-          "publishedDate": "Fri, 18 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "A core feature of human sleep is the switching between non-rapid eye movement sleep (NREMS) and rapid eye movement (REMS) on an approximately 90-minute cycle. The Diniz Behn-Booth (DBB) model is a system of first order differential…",
-          "authors": "Rachel Bernasconi, Gianne Derks, Panagiotis Kaklamanos, Anne C. Skeldon"
-        },
-        {
-          "title": "Neuron Order Can Create Apparent Topology Effects in Lempel-Ziv Perturbational Complexity",
-          "url": "https://arxiv.org/abs/2612.27438",
-          "publishedDate": "Fri, 18 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Background: The Lempel-Ziv (LZ) complexity of binarized multichannel activity is widely used to compare brain states. It is also the core step of the original Perturbational Complexity Index (PCI). Because LZ parses a one-dimensional…",
-          "authors": "Farbod Bigdeli, Ishfaq Ahmad"
-        },
-        {
-          "title": "Heterogeneous Delays Bias Bump Stability While Preserving a Continuous Attractor",
-          "url": "https://arxiv.org/abs/2612.27747",
-          "publishedDate": "Fri, 18 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Propagation delays arise in neural circuits from the finite speed of membrane and synaptic signaling. Circuit models typically take delays to be uniform or to depend on the distance between neurons, which preserves translation symmetry.…",
-          "authors": "Noah Parks, Zachary P. Kilpatrick"
-        },
-        {
-          "title": "Intracranial recordings from different subjects as a geometry prior for reading natural sounds from human fMRI",
-          "url": "https://arxiv.org/abs/2612.28496",
-          "publishedDate": "Fri, 18 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Intracranial recordings resolve neural populations that functional MRI blurs, but they come from few patients with sparse electrode coverage. Here, we ask whether a description of natural sounds taken from electrocorticography (ECoG) in…",
-          "authors": "Omer Shalev, Yuval Tamir"
-        },
-        {
-          "title": "Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share",
-          "url": "https://arxiv.org/abs/2612.28320",
-          "publishedDate": "Fri, 18 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Language models can predict neural activity recorded during reading, and this is frequently interpreted as evidence that models and human brains process language in similar ways. However, prediction alone does not explain what is being…",
-          "authors": "Maria K. Tzevelekou, Alexandros Barmperis, George K. Matsopoulos"
-        }
-      ]
+      "itemCount": 0,
+      "items": []
     },
     "market": {
       "label": "MARKET / 産業動向",
@@ -87,6 +38,14 @@
           "authors": "Annalisa Merelli"
         },
         {
+          "title": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options",
+          "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss",
+          "publishedDate": "Fri, 18 Dec 2026 09:30:00 +0000",
+          "source": "statnews.com",
+          "summary": "For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. A new center for early-phase research aims to bring relief.",
+          "authors": "Angus Chen"
+        },
+        {
           "title": "‘We have to fly off island for radiation and chemotherapy’",
           "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss",
           "publishedDate": "Fri, 18 Dec 2026 09:30:00 +0000",
@@ -101,14 +60,6 @@
           "source": "statnews.com",
           "summary": "A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion.",
           "authors": "Christine Mehta"
-        },
-        {
-          "title": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options",
-          "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss",
-          "publishedDate": "Fri, 18 Dec 2026 09:30:00 +0000",
-          "source": "statnews.com",
-          "summary": "For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. A new center for early-phase research aims to bring relief.",
-          "authors": "Angus Chen"
         }
       ]
     },
@@ -170,64 +121,63 @@
     "aineuro": {
       "label": "AI for NEURO",
       "sublabel": "rss.arxiv.org + rss.arxiv.org",
-      "itemCount": 6,
-      "items": [
-        {
-          "title": "Artificial Non-Neuronal Networks (AN3)",
-          "url": "https://arxiv.org/abs/2612.27568",
-          "publishedDate": "Fri, 18 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Artificial intelligence has largely evolved around computational architectures inspired by neuronal information processing. However, biological intelligence also emerges in organisms without nervous systems, offering alternative principles…",
-          "authors": "Samitha Somathilaka, Sasitharan Balasubramaniam"
-        },
-        {
-          "title": "An ANN-like Temporal Spiking Neural Network for Direct Learning With Sparse Firing and Reduced Operator Complexity",
-          "url": "https://arxiv.org/abs/2612.27665",
-          "publishedDate": "Fri, 18 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Artificial neural networks (ANNs) have achieved strong performance, but their dense multiply-and-accumulate operations, frequent memory access, and high-precision arithmetic limit efficiency on resource-constrained platforms. Spiking…",
-          "authors": "Qixuan Li, Lei Zhang"
-        },
-        {
-          "title": "A Drosophila connectome prior enables adaptable embodied control",
-          "url": "https://arxiv.org/abs/2612.27285",
-          "publishedDate": "Fri, 18 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Embodied intelligence requires effective control as environments, movement demands and body morphologies change. Biological nervous systems support such adaptability through highly structured connectivity, yet whether evolved neural wiring…",
-          "authors": "Siyu Yu, Kanglei Zhou, Hongwei Yan, Xinyi Wang, Sen Song, Bo Hong, Liyuan Wang"
-        },
-        {
-          "title": "Neuron Order Can Create Apparent Topology Effects in Lempel-Ziv Perturbational Complexity",
-          "url": "https://arxiv.org/abs/2612.27438",
-          "publishedDate": "Fri, 18 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Background: The Lempel-Ziv (LZ) complexity of binarized multichannel activity is widely used to compare brain states. It is also the core step of the original Perturbational Complexity Index (PCI). Because LZ parses a one-dimensional…",
-          "authors": "Farbod Bigdeli, Ishfaq Ahmad"
-        },
-        {
-          "title": "Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning",
-          "url": "https://arxiv.org/abs/2612.28168",
-          "publishedDate": "Fri, 18 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Artificial intelligence has achieved remarkable progress in multimodal understanding through large Vision-Language Models (VLMs), which map visual and linguistic concepts into shared, continuous semantic spaces. However, the immense…",
-          "authors": "Zinan Liu, Soumyaratna Debnath, Zhaolin Men, Lin Wang"
-        },
-        {
-          "title": "One prediction, many explanations: evolutionary multi-objective evidence search over discourse units for suicide-risk detection",
-          "url": "https://arxiv.org/abs/2612.28504",
-          "publishedDate": "Fri, 18 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Detectors of suicide risk in social-media posts must justify their output with evidence that reflects what the model uses. Most explanation methods return a single fixed-size explanation and are rarely compared at equal cost with…",
-          "authors": "Víctor Ramos-Osuna, Raúl Lara-Cabrera, Alberto Díaz-Álvarez"
-        }
-      ]
+      "itemCount": 0,
+      "items": []
     },
     "bci": {
       "label": "BCI / ニューラルインターフェース",
       "sublabel": "techcrunch.com + rss.arxiv.org +1",
-      "itemCount": 0,
-      "error": "no BCI-keyword match in fetched feed",
-      "items": []
+      "itemCount": 6,
+      "items": [
+        {
+          "title": "BrainQ aims to cure stroke and spinal cord injuries through mind-reader tech",
+          "url": "https://techcrunch.com/2018/02/27/brainq-aims-to-cure-stroke-and-spinal-cord-injuries-through-mind-reader-tech/",
+          "publishedDate": "Tue, 27 Feb 2018 18:34:06 +0000",
+          "source": "techcrunch.com",
+          "summary": "Israel-based BrainQ is a new neurotech startup hoping to take on brain-computer interface (BCI) companies Kernel and Neuralink. But it's early days in this industry, including for BrainQ, which plans to use a non-surgically embedded EEG…",
+          "authors": "Sarah Buhr"
+        },
+        {
+          "title": "Elon Musk-backed Neuralink to detail its progress on upgrading the brain to keep pace with AI",
+          "url": "https://techcrunch.com/2019/07/12/elon-musk-backed-neuralink-to-detail-its-progress-on-upgrading-the-brain-to-keep-pace-with-ai/",
+          "publishedDate": "Fri, 12 Jul 2019 14:02:04 +0000",
+          "source": "techcrunch.com",
+          "summary": "Elon Musk&#8217;s brain computer interface (BCI) venture Neuralink will provide some more insight into what they&#8217;ve been working on for the past two years, during which time we&#8217;ve heard very little in the way of updates on…",
+          "authors": "Darrell Etherington"
+        },
+        {
+          "title": "Neuralink human testing has reportedly received one FDA rejection already",
+          "url": "https://techcrunch.com/2023/03/02/neuralink-human-testing-has-reportedly-received-one-fda-rejection-already/",
+          "publishedDate": "Thu, 02 Mar 2023 18:15:34 +0000",
+          "source": "techcrunch.com",
+          "summary": "Neuralink&#8217;s ambition to provide a brain-computer interface orders of magnitude better than what&#8217;s out there now has hit headwinds with the FDA, Reuters reports. The agency reportedly rejected the company&#8217;s application to…",
+          "authors": "Devin Coldewey"
+        },
+        {
+          "title": "Elon Musk sets update on brain-computer interface company Neuralink for August 28",
+          "url": "https://techcrunch.com/2020/07/09/elon-musk-sets-update-on-brain-computer-interface-company-neuralink-for-august-28/",
+          "publishedDate": "Thu, 09 Jul 2020 12:59:03 +0000",
+          "source": "techcrunch.com",
+          "summary": "Elon Musk said on Twitter this week that Neuralink, the company he founded in 2016 to develop computer-brain interfaces for the explicit purpose of helping humans keep pace with advanced artificial intelligence, will provide an update on…",
+          "authors": "Darrell Etherington"
+        },
+        {
+          "title": "Researchers create first mind-controlled robot arm that works well without surgery",
+          "url": "https://techcrunch.com/2019/06/20/researchers-create-first-mind-controlled-robot-arm-that-works-well-without-surgery/",
+          "publishedDate": "Thu, 20 Jun 2019 17:19:21 +0000",
+          "source": "techcrunch.com",
+          "summary": "Carnegie Mellon researchers working with peers from the University of Minnesota have made a big breakthrough in brain-computer interface (BCI) and robotic technology: They&#8217;ve developed a way for a person to control a robot arm with…",
+          "authors": "Darrell Etherington"
+        },
+        {
+          "title": "After Neuralink, Max Hodak is building something even wilder",
+          "url": "https://techcrunch.com/2025/12/05/after-neuralink-max-hodak-is-building-something-stranger/",
+          "publishedDate": "Fri, 05 Dec 2025 12:56:47 +0000",
+          "source": "techcrunch.com",
+          "summary": "\"You could really, in a very fundamental sense, talk about redrawing the border around a brain,\" Hodak says, \"possibly to include four hemispheres, or a device, or a whole group of people.\"",
+          "authors": "Connie Loizos"
+        }
+      ]
     }
   }
 }
