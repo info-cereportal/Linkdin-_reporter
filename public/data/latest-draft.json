@@ -1,22 +1,25 @@
 {
-  "generatedAt": "2026-12-20T01:24:31.329Z",
-  "date": "2026-12-20",
-  "topic": "深層学習と学習",
-  "templateName": "paradigm-shift",
+  "generatedAt": "2026-12-21T01:31:57.432Z",
+  "date": "2026-12-21",
+  "topic": "大規模言語モデル(LLM)と意思決定",
+  "templateName": "data-driven",
   "riskScore": 0,
-  "paperTitle": "Critical dynamics governs deep learning, enhancing performance, enabling continual learning and mitigating model collapse.",
-  "paperLink": "https://pubmed.ncbi.nlm.nih.gov/43212309/",
-  "formatted": "深層学習と学習に関する「常識」が、\nこの研究で大きく揺らいでいます。\n\n🔬 深層学習 × 学習\n\n> Artificial intelligence advances have largely been driven by scaling deep neural networks in size, data and compute. Yet any network's performance ultimately depends on its dynamics, whose limited consideration in deep learning contributes to poor robustness, suboptimal...\n\nこれまでの定説では説明しきれない現象が、\nデータで裏付けられ始めている。\n\nニューロAI・計算論の研究が示す方向性は明確です。\n従来のモデルの限界を認め、\n新しいフレームワークを構築すべきフェーズに入っている。\n\nこの知見はAIアーキテクチャの設計にも\n直接的な示唆を与えると考えています。\n\n📄 Critical dynamics governs deep learning, enhancing performance, enabling continual learning and mitigating model collapse.\n🔗 https://pubmed.ncbi.nlm.nih.gov/43212309/\n\n---\n\n同じ分野の方、この解釈に異なる視点があればぜひコメントで。\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #認知科学 #NeuroAI",
-  "summaryJP": "深層学習と学習 — 通説を揺さぶる新たな知見（ニューロAI・計算論）",
-  "paperAuthors": "Simon Vock, Christian Meisel",
-  "publishedDate": "2026-12-18",
-  "paperId": "43212309",
+  "paperTitle": "Artificial intelligence in pharmacogenomics: From data integration to clinical decision support.",
+  "paperLink": "https://pubmed.ncbi.nlm.nih.gov/43217124/",
+  "formatted": "これを読んで、脳に対する見方が変わりました。\n\n数字が語る、大規模言語モデル(LLM)と意思決定の新事実。\n\n最新の研究がインパクトのあるデータを示しています。\n\n🔬 大規模言語モデル(LLM) × 意思決定 × 深層学習 × 学習\n\n> Artificial intelligence (AI) has shown potential to support pharmacogenomics (PGx), advancing the broader precision-medicine research agenda. This narrative review provides a comprehensive overview of the latest progress in AI technologies applied to PGx, including traditional...\n\nなぜこの数字が重要か。\n\nニューロAI・計算論において、\n定量的な裏付けのある知見は\n仮説から「科学的事実」への転換点になり得る。\n\n再現性と実用性の両立——\nこの研究はその道筋を明確に示しています。\n\n📄 Artificial intelligence in pharmacogenomics: From data integration to clinical decision support.\n🔗 https://pubmed.ncbi.nlm.nih.gov/43217124/\n\n---\n\n保存して後で読み返す価値がある研究です。いいね＆シェアで広めてください。\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #BrainComputerInterface #計算論的神経科学",
+  "summaryJP": "大規模言語モデル(LLM)と意思決定 — 数値で示された新事実（ニューロAI・計算論）",
+  "paperAuthors": "Xiang Fang, Pan-Yu Ji, Chao Mei, Xin-Xin Zhu, Wei-Jing Gong, San-Lan Wu",
+  "publishedDate": "2026-12-20",
+  "paperId": "43217124",
   "paperSource": "pubmed",
   "themeArea": "ニューロAI・計算論",
   "jpKeywords": [
+    "大規模言語モデル(LLM)",
+    "意思決定",
     "深層学習",
-    "学習"
+    "学習",
+    "言語処理"
   ],
-  "abstractExcerpt": "Artificial intelligence advances have largely been driven by scaling deep neural networks in size, data and compute. Yet any network's performance ultimately depends on its dynamics, whose limited consideration in deep learning contributes…",
+  "abstractExcerpt": "Artificial intelligence (AI) has shown potential to support pharmacogenomics (PGx), advancing the broader precision-medicine research agenda. This narrative review provides a comprehensive overview of the latest progress in AI technologies…",
   "figureUrls": []
 }

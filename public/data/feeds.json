@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T01:24:32.074Z",
+  "generatedAt": "2026-12-21T01:31:58.182Z",
   "schemaVersion": 1,
   "categories": {
     "papers": {
@@ -38,14 +38,6 @@
           "authors": "Annalisa Merelli"
         },
         {
-          "title": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options",
-          "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss",
-          "publishedDate": "Fri, 18 Dec 2026 09:30:00 +0000",
-          "source": "statnews.com",
-          "summary": "For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. A new center for early-phase research aims to bring relief.",
-          "authors": "Angus Chen"
-        },
-        {
           "title": "‘We have to fly off island for radiation and chemotherapy’",
           "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss",
           "publishedDate": "Fri, 18 Dec 2026 09:30:00 +0000",
@@ -60,6 +52,14 @@
           "source": "statnews.com",
           "summary": "A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion.",
           "authors": "Christine Mehta"
+        },
+        {
+          "title": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options",
+          "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss",
+          "publishedDate": "Fri, 18 Dec 2026 09:30:00 +0000",
+          "source": "statnews.com",
+          "summary": "For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. A new center for early-phase research aims to bring relief.",
+          "authors": "Angus Chen"
         }
       ]
     },
@@ -68,6 +68,14 @@
       "sublabel": "statnews.com + sciencedaily.com",
       "itemCount": 6,
       "items": [
+        {
+          "title": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
+          "url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss",
+          "publishedDate": "Sun, 20 Dec 2026 19:56:40 +0000",
+          "source": "statnews.com",
+          "summary": "The U.S. Senate passed a large package of health care policies and confirmed several of President Trump’s health nominees early Sunday morning",
+          "authors": "John Wilkerson"
+        },
         {
           "title": "Scientists reveal the hidden cost of losing weight too quickly",
           "url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
@@ -106,14 +114,6 @@
           "publishedDate": "Thu, 17 Dec 2026 23:48:39 EST",
           "source": "sciencedaily.com",
           "summary": "Just a few days of eating a high-fat diet can dramatically amplify inflammation in mice and leave the immune system primed to overreact weeks later. The discovery suggests that recent dietary choices may influence inflammation…",
-          "authors": ""
-        },
-        {
-          "title": "Antibiotic use from childhood linked to higher odds of IBS in young adulthood",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261213035423.htm",
-          "publishedDate": "Thu, 17 Dec 2026 19:41:36 EST",
-          "source": "sciencedaily.com",
-          "summary": "Repeated antibiotic use during childhood and early adulthood has been linked to significantly higher odds of developing IBS by age 24. Scientists suspect that persistent changes to the gut microbiome may help explain this connection, with…",
           "authors": ""
         }
       ]
