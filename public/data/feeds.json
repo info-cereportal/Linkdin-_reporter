@@ -1,18 +1,91 @@
 {
-  "generatedAt": "2026-12-21T01:31:58.182Z",
+  "generatedAt": "2026-12-22T03:29:28.108Z",
   "schemaVersion": 1,
   "categories": {
     "papers": {
       "label": "最新論文",
       "sublabel": "rss.arxiv.org",
-      "itemCount": 0,
-      "items": []
+      "itemCount": 6,
+      "items": [
+        {
+          "title": "Prevalence of rhythmic brain oscillations in EEG dynamics",
+          "url": "https://arxiv.org/abs/2612.29490",
+          "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Oscillatory brain dynamics has been studied extensively for a century using electroencephalography, and spatial and temporal characteristics of oscillations have been linked to a variety of physiological and pathophysiological conditions.…",
+          "authors": "Max Potratzki, Manuel Adams, Timo Bröhl, Klaus Lehnertz"
+        },
+        {
+          "title": "Which Stimuli to Scan? Small Image-Set Selection for Image-to-fmri Encoder Training",
+          "url": "https://arxiv.org/abs/2612.29576",
+          "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Functional MRI (fMRI) offers a powerful way to study human visual perception. Recently, Image-to-fMRI encoders trained on hundreds of participant-specific image--fMRI pairs were shown to accurately predict the participant's fMRI response…",
+          "authors": "Navve Wasserman, Roman Beliy, Alex Nguyen, Kenneth A. Norman, Michal Irani"
+        },
+        {
+          "title": "Across-Brain Rhythms",
+          "url": "https://arxiv.org/abs/2612.29661",
+          "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Neural oscillations are usually studied within single brains, yet human behaviour unfolds between them. Hyperscanning shows that partners converge and diverge in language, movement, physiology and neural activity, but its inter-brain…",
+          "authors": "Nicolás Hinrichs, Merle Fairhurst, Benjamin Rieger, Konrad Lehmann, Dimitris Bolis, Agustín Ibáñez, Leonhard Schilbach"
+        },
+        {
+          "title": "Data-Enabled Local Reach-Avoid Control Near Saddle Equilibria with a Neuronal Interpretation",
+          "url": "https://arxiv.org/abs/2612.29830",
+          "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Control is often most valuable precisely where autonomous dynamics are most fragile, and neighborhoods of saddle equilibria provide a canonical local setting in which small perturbations can redirect trajectories toward qualitatively…",
+          "authors": "Ábel Ságodi, Joshua L. Pughe-Sanford, Xuehao Ding, Dmitri B. Chklovskii"
+        },
+        {
+          "title": "Does Claude possess a conscious global workspace? A commentary on \"Verbalizable Representations Form a Global Workspace in Language Models\" (Gurnee et al., Anthropic)",
+          "url": "https://arxiv.org/abs/2612.30393",
+          "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Inspired by the neuroscientific theory of a global neuronal workspace (GNW), Gurnee et al. report the discovery, within a band of intermediate layers of a large language model, of a reportable subframe called \"J-space\" with several points…",
+          "authors": "Stanislas Dehaene, Lionel Naccache"
+        },
+        {
+          "title": "Dynamical mechanisms of flexible phase-locking in cortical theta oscillators",
+          "url": "https://arxiv.org/abs/2605.08014",
+          "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Oscillatory activity in auditory cortex is thought to play a central role in auditory and speech processing by synchronizing neural rhythms to external acoustic features of the speech stream. To support this function, cortical oscillators…",
+          "authors": "Yangyang Wang, Benjamin R. Pittman-Polletta"
+        }
+      ]
     },
     "market": {
       "label": "MARKET / 産業動向",
       "sublabel": "statnews.com",
       "itemCount": 6,
       "items": [
+        {
+          "title": "NIH launches first long Covid drug trial for young people",
+          "url": "https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/?utm_campaign=rss",
+          "publishedDate": "Mon, 21 Dec 2026 17:53:08 +0000",
+          "source": "statnews.com",
+          "summary": "Long Covid patients have been calling for more clinical trials for years. The hope for this one is that an addiction treatment will decrease inflammation and thus fatigue.",
+          "authors": "Isabella Cueto"
+        },
+        {
+          "title": "New cases of the coronavirus MERS confirmed in China, raising questions about spread",
+          "url": "https://www.statnews.com/2026/12/21/health-news-new-coronavirus-mers-cases-confirmed-in-china-raising-questions/?utm_campaign=rss",
+          "publishedDate": "Mon, 21 Dec 2026 14:46:55 +0000",
+          "source": "statnews.com",
+          "summary": "China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area.",
+          "authors": "Amanda Erickson, Andrew Joseph,and John Wilkerson"
+        },
+        {
+          "title": "STAT+: The keys to staving off Alzheimer’s? You can pay to find out",
+          "url": "https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/?utm_campaign=rss",
+          "publishedDate": "Mon, 21 Dec 2026 09:30:00 +0000",
+          "source": "statnews.com",
+          "summary": "Brain health has become a business, catering to people eager to avoid developing Alzheimer’s, but some experts worry that companies are taking advantage of people with inflated claims.",
+          "authors": "Sarah Todd"
+        },
         {
           "title": "STAT+: Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare’s Brian Thompson",
           "url": "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/?utm_campaign=rss",
@@ -36,30 +109,6 @@
           "source": "statnews.com",
           "summary": "Following NIH Director Jay Bhattacharya's comments that two agency papers investigating thousands of cases of brain injuries were not to be trusted, JAMA published an expression of concern.",
           "authors": "Annalisa Merelli"
-        },
-        {
-          "title": "‘We have to fly off island for radiation and chemotherapy’",
-          "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss",
-          "publishedDate": "Fri, 18 Dec 2026 09:30:00 +0000",
-          "source": "statnews.com",
-          "summary": "Distance has always been one of the greatest obstacles for rural cancer patients. For Hawai‘i, the ocean geography takes that to another level. Three patients share their stories.",
-          "authors": "Angus Chen"
-        },
-        {
-          "title": "How influencers twisted the ‘sunscreen paradox’ into a false cancer scare",
-          "url": "https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/?utm_campaign=rss",
-          "publishedDate": "Fri, 18 Dec 2026 09:30:00 +0000",
-          "source": "statnews.com",
-          "summary": "A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion.",
-          "authors": "Christine Mehta"
-        },
-        {
-          "title": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options",
-          "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss",
-          "publishedDate": "Fri, 18 Dec 2026 09:30:00 +0000",
-          "source": "statnews.com",
-          "summary": "For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. A new center for early-phase research aims to bring relief.",
-          "authors": "Angus Chen"
         }
       ]
     },
@@ -69,51 +118,51 @@
       "itemCount": 6,
       "items": [
         {
+          "title": "STAT+: Employers make a ‘deal with the devil,’ and Humana cuts ties with NaviHealth",
+          "url": "https://www.statnews.com/2026/12/21/workplace-health-insurance-loopholes-unitedhealth-updates-health-care-inc/?utm_campaign=rss",
+          "publishedDate": "Mon, 21 Dec 2026 15:37:49 +0000",
+          "source": "statnews.com",
+          "summary": "We examine the shortcoming of workplace health insurance, and Humana breaks up with NaviHealth.",
+          "authors": "Bob Herman"
+        },
+        {
+          "title": "Scientists discover a hidden cause of diabetes in a long-ignored part of our DNA",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm",
+          "publishedDate": "Mon, 21 Dec 2026 07:46:52 EST",
+          "source": "sciencedaily.com",
+          "summary": "Scientists have discovered a previously unknown genetic cause of diabetes in babies lurking within an overlooked region of human DNA. Mutations in two genes that do not produce proteins were found to disrupt around 800 other genes, many…",
+          "authors": ""
+        },
+        {
+          "title": "Losing muscle as you age could signal a 42% higher risk of dementia",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215075926.htm",
+          "publishedDate": "Mon, 21 Dec 2026 07:23:15 EST",
+          "source": "sciencedaily.com",
+          "summary": "Researchers have linked age-related muscle loss to a 42% higher risk of dementia, uncovering a potentially important warning sign of declining brain health. The findings also reveal a surprising shift in how body weight relates to dementia…",
+          "authors": ""
+        },
+        {
+          "title": "These 3 common sleep habits may be quietly aging your brain",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
+          "publishedDate": "Sun, 20 Dec 2026 20:24:24 EST",
+          "source": "sciencedaily.com",
+          "summary": "Scientists have linked three common sleep habits to brain damage associated with aging and an increased risk of dementia. Getting too little sleep, frequently napping during the day, and struggling to sleep may be important warning signs…",
+          "authors": ""
+        },
+        {
           "title": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
           "url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss",
           "publishedDate": "Sun, 20 Dec 2026 19:56:40 +0000",
           "source": "statnews.com",
-          "summary": "The U.S. Senate passed a large package of health care policies and confirmed several of President Trump’s health nominees early Sunday morning",
+          "summary": "The U.S. Senate passed a large package of health care policies and confirmed several of President Trump’s health nominees early Sunday morning.",
           "authors": "John Wilkerson"
         },
         {
-          "title": "Scientists reveal the hidden cost of losing weight too quickly",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
-          "publishedDate": "Fri, 18 Dec 2026 08:09:37 EST",
+          "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
+          "publishedDate": "Sun, 20 Dec 2026 09:22:17 EST",
           "source": "sciencedaily.com",
-          "summary": "Losing weight too quickly could mean sacrificing more than just unwanted fat. Researchers discovered that protein accounted for more than twice the proportion of early weight loss in men following a severely calorie-restricted diet…",
-          "authors": ""
-        },
-        {
-          "title": "AI could spot early signs of Alzheimer’s in under a minute",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
-          "publishedDate": "Fri, 18 Dec 2026 07:53:19 EST",
-          "source": "sciencedaily.com",
-          "summary": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak. The technology could detect subtle cognitive changes in under a minute,…",
-          "authors": ""
-        },
-        {
-          "title": "Ancient Romans may have loved this mysterious plant into extinction",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
-          "publishedDate": "Fri, 18 Dec 2026 07:08:57 EST",
-          "source": "sciencedaily.com",
-          "summary": "Silphium was one of the ancient world’s most treasured plants, valued by Greeks and Romans for its purported contraceptive properties, medicinal uses, and distinctive flavor. The elusive herb resisted cultivation and eventually…",
-          "authors": ""
-        },
-        {
-          "title": "Your voice may reveal how fast your brain and body are aging",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
-          "publishedDate": "Fri, 18 Dec 2026 05:47:39 EST",
-          "source": "sciencedaily.com",
-          "summary": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech…",
-          "authors": ""
-        },
-        {
-          "title": "A few days of high-fat eating could fuel inflammation for weeks",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261215075919.htm",
-          "publishedDate": "Thu, 17 Dec 2026 23:48:39 EST",
-          "source": "sciencedaily.com",
-          "summary": "Just a few days of eating a high-fat diet can dramatically amplify inflammation in mice and leave the immune system primed to overreact weeks later. The discovery suggests that recent dietary choices may influence inflammation…",
+          "summary": "Ancient sediment buried beneath a former secret U.S. military base reveals that Greenland’s ice sheet experienced a dramatic retreat when summers were just 4.7°C (8.5°F) warmer than today. The discovery suggests that sustained warming…",
           "authors": ""
         }
       ]
@@ -121,61 +170,78 @@
     "aineuro": {
       "label": "AI for NEURO",
       "sublabel": "rss.arxiv.org + rss.arxiv.org",
-      "itemCount": 0,
-      "items": []
+      "itemCount": 6,
+      "items": [
+        {
+          "title": "MARCO: Multi-Agent Research-and-Coding for Algorithm Optimization using External Knowledge",
+          "url": "https://arxiv.org/abs/2612.29655",
+          "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "We propose MARCO, a methodology for multi-agent-driven algorithm optimization that explicitly separates the research phase (literature survey and design of proposal alternatives via the agent's web search and document reading tools) from…",
+          "authors": "Sandeep Nishad, Venkatraman Ramakrishna, Akshar Kaul, Jayant Kalagnanam, Andrea Giovannini"
+        },
+        {
+          "title": "Filter-Guided Evolutionary Gene Selection with a Regularized Neural Network for Colon Cancer under Unbiased Nested Evaluation",
+          "url": "https://arxiv.org/abs/2411.13326",
+          "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Hybrids of a genetic algorithm (GA) and a multilayer perceptron (MLP) neural network have been proposed for classifying colon tissue as tumor or normal from microarray gene-expression data. This paper proposes an improved GA-MLP model with…",
+          "authors": "Maryam Eshraghi Evari, Md Nasir Sulaiman, Amir Rajabi Behjat"
+        },
+        {
+          "title": "Evolving Generalizable Parallel Algorithm Portfolios for Binary Optimization Problems via Domain-Agnostic Instance Generation",
+          "url": "https://arxiv.org/abs/2501.02906",
+          "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Generalization is the core objective when training optimizers from data. However, limited training instances often constrain the generalization capability of the trained optimizers. Co-evolutionary approaches address this challenge by…",
+          "authors": "Zhiyuan Wang, Shengcai Liu, Peng Yang, Ke Tang"
+        },
+        {
+          "title": "Spiking Local Interaction and Adaptive Complementary Fusion for Spiking Transformer",
+          "url": "https://arxiv.org/abs/2608.19238",
+          "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Spiking Transformers model token interactions primarily through spiking self-attention (SSA). However, binary query and key representations can produce sparse, discrete relation responses, which may suppress weak relations and limit the…",
+          "authors": "Dongcheng Zhao, Sicheng Shen, Zhenyu Yang, Zhiyuan Li, Jinyan Yu, Yongjian Wang, Tiechui Yao, Wenli Zhang, Tielin Zhang"
+        },
+        {
+          "title": "What a recurrent neural population must preserve to remember",
+          "url": "https://arxiv.org/abs/2612.10343",
+          "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Working memory persists while the neural activity that carries it changes. What must that activity preserve for recall? Using recurrent neural networks, we compared observational measures of population activity before and after training…",
+          "authors": "Daison Darlan, Adeyinka Adedigba, Rammohan Mallipeddi"
+        },
+        {
+          "title": "Gradient-Based Rule Induction for Joint Optimization of Evolving Neuro-Fuzzy Networks",
+          "url": "https://arxiv.org/abs/2506.21771",
+          "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Neuro-fuzzy networks (NFNs) are transparent, symbolic, and universal function approximations that perform as well as conventional neural architectures, but their knowledge can be expressed as linguistic IF-THEN rules. Despite these…",
+          "authors": "John Wesley Hostetter, Min Chi"
+        }
+      ]
     },
     "bci": {
       "label": "BCI / ニューラルインターフェース",
       "sublabel": "techcrunch.com + rss.arxiv.org +1",
-      "itemCount": 6,
+      "itemCount": 2,
       "items": [
         {
-          "title": "BrainQ aims to cure stroke and spinal cord injuries through mind-reader tech",
-          "url": "https://techcrunch.com/2018/02/27/brainq-aims-to-cure-stroke-and-spinal-cord-injuries-through-mind-reader-tech/",
-          "publishedDate": "Tue, 27 Feb 2018 18:34:06 +0000",
-          "source": "techcrunch.com",
-          "summary": "Israel-based BrainQ is a new neurotech startup hoping to take on brain-computer interface (BCI) companies Kernel and Neuralink. But it's early days in this industry, including for BrainQ, which plans to use a non-surgically embedded EEG…",
-          "authors": "Sarah Buhr"
+          "title": "Toward Brain-Heart Interaction Analysis Using eECG Extracted from EEG",
+          "url": "https://arxiv.org/abs/2612.29470",
+          "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Sudden Unexpected Death in Epilepsy (SUDEP) involves complex interactions between neural and cardiac dysfunction, motivating the need for simultaneous electroencephalographic (EEG) and electrocardiographic (ECG) monitoring. However, access…",
+          "authors": "Moses Nkgari, Yujiang Wang, Alaa Alahmadi"
         },
         {
-          "title": "Elon Musk-backed Neuralink to detail its progress on upgrading the brain to keep pace with AI",
-          "url": "https://techcrunch.com/2019/07/12/elon-musk-backed-neuralink-to-detail-its-progress-on-upgrading-the-brain-to-keep-pace-with-ai/",
-          "publishedDate": "Fri, 12 Jul 2019 14:02:04 +0000",
-          "source": "techcrunch.com",
-          "summary": "Elon Musk&#8217;s brain computer interface (BCI) venture Neuralink will provide some more insight into what they&#8217;ve been working on for the past two years, during which time we&#8217;ve heard very little in the way of updates on…",
-          "authors": "Darrell Etherington"
-        },
-        {
-          "title": "Neuralink human testing has reportedly received one FDA rejection already",
-          "url": "https://techcrunch.com/2023/03/02/neuralink-human-testing-has-reportedly-received-one-fda-rejection-already/",
-          "publishedDate": "Thu, 02 Mar 2023 18:15:34 +0000",
-          "source": "techcrunch.com",
-          "summary": "Neuralink&#8217;s ambition to provide a brain-computer interface orders of magnitude better than what&#8217;s out there now has hit headwinds with the FDA, Reuters reports. The agency reportedly rejected the company&#8217;s application to…",
-          "authors": "Devin Coldewey"
-        },
-        {
-          "title": "Elon Musk sets update on brain-computer interface company Neuralink for August 28",
-          "url": "https://techcrunch.com/2020/07/09/elon-musk-sets-update-on-brain-computer-interface-company-neuralink-for-august-28/",
-          "publishedDate": "Thu, 09 Jul 2020 12:59:03 +0000",
-          "source": "techcrunch.com",
-          "summary": "Elon Musk said on Twitter this week that Neuralink, the company he founded in 2016 to develop computer-brain interfaces for the explicit purpose of helping humans keep pace with advanced artificial intelligence, will provide an update on…",
-          "authors": "Darrell Etherington"
-        },
-        {
-          "title": "Researchers create first mind-controlled robot arm that works well without surgery",
-          "url": "https://techcrunch.com/2019/06/20/researchers-create-first-mind-controlled-robot-arm-that-works-well-without-surgery/",
-          "publishedDate": "Thu, 20 Jun 2019 17:19:21 +0000",
-          "source": "techcrunch.com",
-          "summary": "Carnegie Mellon researchers working with peers from the University of Minnesota have made a big breakthrough in brain-computer interface (BCI) and robotic technology: They&#8217;ve developed a way for a person to control a robot arm with…",
-          "authors": "Darrell Etherington"
-        },
-        {
-          "title": "After Neuralink, Max Hodak is building something even wilder",
-          "url": "https://techcrunch.com/2025/12/05/after-neuralink-max-hodak-is-building-something-stranger/",
-          "publishedDate": "Fri, 05 Dec 2025 12:56:47 +0000",
-          "source": "techcrunch.com",
-          "summary": "\"You could really, in a very fundamental sense, talk about redrawing the border around a brain,\" Hodak says, \"possibly to include four hemispheres, or a device, or a whole group of people.\"",
-          "authors": "Connie Loizos"
+          "title": "On early warning for epileptic seizures via patient-specific parsimonious implicit piece-wise polynomial normality characterization of single EEG channels",
+          "url": "https://arxiv.org/abs/2612.29488",
+          "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "In this paper, it is shown that EEG signals obey dynamical relationships that show a universal structure among the patients. Such dynamical relationships are defined for each EEG channel and hence express something different from…",
+          "authors": "Mazen Alamir"
         }
       ]
     }
