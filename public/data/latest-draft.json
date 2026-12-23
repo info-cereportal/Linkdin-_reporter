@@ -1,24 +1,31 @@
 {
-  "generatedAt": "2026-12-22T03:29:27.596Z",
-  "date": "2026-12-22",
-  "topic": "言語処理と大規模言語モデル(LLM)",
-  "templateName": "three-insights",
+  "generatedAt": "2026-12-23T02:53:07.308Z",
+  "date": "2026-12-23",
+  "topic": "学習",
+  "templateName": "future-vision",
   "riskScore": 0,
-  "paperTitle": "Does Claude possess a conscious global workspace? A commentary on \"Verbalizable Representations Form a Global Workspace in Language Models\" (Gurnee et al., Anthropic)",
-  "paperLink": "https://arxiv.org/abs/2612.30393",
-  "formatted": "脳科学の最前線から、衝撃の一報です。\n\nこの研究から得られる3つの重要な示唆。\n\n言語処理と大規模言語モデル(LLM)の最新成果を整理しました。\n\n🔬 言語処理 × 大規模言語モデル(LLM) × エピソード記憶 × 記憶\n\n> Inspired by the neuroscientific theory of a global neuronal workspace (GNW), Gurnee et al. report the discovery, within a band of intermediate layers of a large language model, of a reportable subframe called \"J-space\" with several points of close similarity to the human GNW.\n\n①【方法論の革新】\nこの研究が採用したアプローチ自体が、\n神経デコーディングの今後の標準になり得る。\n\n②【分野横断の波及効果】\n神経科学に留まらず、\nAI設計やデータサイエンスへの応用可能性が高い。\n\n③【未解決の問い】\nこの成果が新たに投げかける問いにも注目すべき。\n次のブレイクスルーの種はここにある。\n\n📄 Does Claude possess a conscious global workspace? A commentary on \"Verbalizable Representations Form a Global Workspace in Language Models\" (Gurnee et al., Anthropic)\n🔗 https://arxiv.org/abs/2612.30393\n\n---\n\nあなたの分野から見て、この知見はどう映りますか？\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #DeepLearning #認知科学",
-  "summaryJP": "言語処理と大規模言語モデル(LLM) — 注目すべき3つの示唆（神経デコーディング）",
-  "paperAuthors": "Stanislas Dehaene, Lionel Naccache",
-  "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
-  "paperId": "2612.30393",
+  "paperTitle": "Universal Brain Model: scaling a single architecture across recording devices",
+  "paperLink": "https://arxiv.org/abs/2612.34411",
+  "figureUrl": "https://arxiv.org/html/2612.34411/2612.34411v1/data.png",
+  "formatted": "10年後「あの論文が転換点だった」と言われるかもしれない。\n\n2030年の脳科学は、今とは全く違う風景になる。\n\nその布石の一つが、\n学習の最新研究です。\n\n🔬 学習 × fMRI × fMRI × fNIRS(近赤外分光法)\n\n📊 注目すべきデータ：\n→ Universal Brain Model obtains the highest overall score on every device and is in the top-3 on 73% of task-device pairs.\n→ It outperforms highly specialized architectures on competitive tasks such as epileptic seizure detection or text decoding.\n\nこの研究が切り開く可能性：\n\n→ より精密なAIアーキテクチャの設計\n→ 神経疾患の早期診断・介入戦略\n→ ヒトの認知能力の理解と拡張\n\n基礎研究の一報が、\nこれだけの応用可能性を秘めている。\n\n研究者もエンジニアも、この流れは見逃せません。\n\n📄 Universal Brain Model: scaling a single architecture across recording devices\n🔗 https://arxiv.org/abs/2612.34411\n\n---\n\n同じ分野の方、この解釈に異なる視点があればぜひコメントで。\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #NeuroAI #BCI",
+  "summaryJP": "学習 — 次世代へ続く布石（神経デコーディング）",
+  "paperAuthors": "Hubert Banville, Stéphane d'Ascoli, Simon Dahan, Julien Gadonneix, Bruno Aristimunha, Yohann Benchetrit, Pierre Guetschel, Jérémy Rapin, Marlène Careil, Jarod Lévy, Saarang Panchavati, Antoine Ratouchniak, Linnea Evanson, Lucy Zhang, Elisa Cascardi, Katelyn Begany, Teon Brooks, Josephine Raugel, Sophia Houhamdi, Corentin Bel, Andrea Santos Revilla, Cédric Rommel, Bhargav Kowshik, Juan Cobos Álvarez, Cuong Trinh Manh, Quoc Duc Nguyen, Julie Bonnaire, Pierre Bourdillon, Christophe Pallier, Thomas Moreau, Arnaud Delorme, Jean-Rémi King",
+  "publishedDate": "Tue, 22 Dec 2026 00:00:00 -0500",
+  "paperId": "2612.34411",
   "paperSource": "arxiv",
   "themeArea": "神経デコーディング",
   "jpKeywords": [
-    "言語処理",
-    "大規模言語モデル(LLM)",
-    "エピソード記憶",
-    "記憶"
+    "学習",
+    "fMRI",
+    "fMRI",
+    "fNIRS(近赤外分光法)",
+    "EEG",
+    "MEG(脳磁図)"
   ],
-  "abstractExcerpt": "Inspired by the neuroscientific theory of a global neuronal workspace (GNW), Gurnee et al. report the discovery, within a band of intermediate layers of a large language model, of a reportable subframe called \"J-space\" with several points…",
-  "figureUrls": []
+  "abstractExcerpt": "Human brain activity can be recorded with a variety of devices to resolve, down to the millisecond and the sub-millimeter scales, the unfolding of neural processes. This technical diversity has led clinical and cognitive neuroscience to a…",
+  "figureUrls": [
+    "https://arxiv.org/html/2612.34411/2612.34411v1/data.png",
+    "https://arxiv.org/html/2612.34411/2612.34411v1/performance.png",
+    "https://arxiv.org/html/2612.34411/2612.34411v1/scaling.png"
+  ]
 }

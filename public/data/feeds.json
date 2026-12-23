@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T03:29:28.108Z",
+  "generatedAt": "2026-12-23T02:53:08.263Z",
   "schemaVersion": 1,
   "categories": {
     "papers": {
@@ -8,52 +8,52 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "Prevalence of rhythmic brain oscillations in EEG dynamics",
-          "url": "https://arxiv.org/abs/2612.29490",
-          "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "title": "Body language reveals mental workload through directed brain-body coupling",
+          "url": "https://arxiv.org/abs/2612.31609",
+          "publishedDate": "Tue, 22 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Oscillatory brain dynamics has been studied extensively for a century using electroencephalography, and spatial and temporal characteristics of oscillations have been linked to a variety of physiological and pathophysiological conditions.…",
-          "authors": "Max Potratzki, Manuel Adams, Timo Bröhl, Klaus Lehnertz"
+          "summary": "Mental workload affects performance and well-being, yet its continuous and non-invasive assessment during naturalistic tasks remains an open challenge. In this paper, we investigated whether spontaneous upper-body kinematics provide…",
+          "authors": "Marta Lagomarsino, Valentina Cesari, Jacopo Elettari, Jia Liu, Alberto Ranavolo, Davide De Tommaso, Marta Lorenzini, Agnieszka Wykowska, Arash Ajoudani"
         },
         {
-          "title": "Which Stimuli to Scan? Small Image-Set Selection for Image-to-fmri Encoder Training",
-          "url": "https://arxiv.org/abs/2612.29576",
-          "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "title": "edgeofpy: a Python toolbox for measuring the distance to criticality in brain dynamics",
+          "url": "https://arxiv.org/abs/2612.31634",
+          "publishedDate": "Tue, 22 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Functional MRI (fMRI) offers a powerful way to study human visual perception. Recently, Image-to-fMRI encoders trained on hundreds of participant-specific image--fMRI pairs were shown to accurately predict the participant's fMRI response…",
-          "authors": "Navve Wasserman, Roman Beliy, Alex Nguyen, Kenneth A. Norman, Michal Irani"
+          "summary": "The hypothesis that the brain operates near a critical point, poised between order and disorder, has motivated many ways of measuring how close neural activity lies to such a transition. These measures come from separate traditions…",
+          "authors": "Jordan O'Byrne, Karim Jerbi"
         },
         {
-          "title": "Across-Brain Rhythms",
-          "url": "https://arxiv.org/abs/2612.29661",
-          "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "title": "Sharp stability constants of the weighted mean equation on an interval",
+          "url": "https://arxiv.org/abs/2612.31835",
+          "publishedDate": "Tue, 22 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Neural oscillations are usually studied within single brains, yet human behaviour unfolds between them. Hyperscanning shows that partners converge and diverge in language, movement, physiology and neural activity, but its inter-brain…",
-          "authors": "Nicolás Hinrichs, Merle Fairhurst, Benjamin Rieger, Konrad Lehmann, Dimitris Bolis, Agustín Ibáñez, Leonhard Schilbach"
+          "summary": "In a symmetric loudness match, a listener sets one tone, played to both ears, to sound as loud as two tones split between the ears. Suppose the listener's loudness scale averages each match with a fixed ear weight $\\eta$. Then a candidate…",
+          "authors": "Adam Y. Shavit"
         },
         {
-          "title": "Data-Enabled Local Reach-Avoid Control Near Saddle Equilibria with a Neuronal Interpretation",
-          "url": "https://arxiv.org/abs/2612.29830",
-          "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "title": "A DNA rhapsody on data storage and processing",
+          "url": "https://arxiv.org/abs/2612.32142",
+          "publishedDate": "Tue, 22 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Control is often most valuable precisely where autonomous dynamics are most fragile, and neighborhoods of saddle equilibria provide a canonical local setting in which small perturbations can redirect trajectories toward qualitatively…",
-          "authors": "Ábel Ságodi, Joshua L. Pughe-Sanford, Xuehao Ding, Dmitri B. Chklovskii"
+          "summary": "I compare information processing in DNA and computers. The potential coding capacity of our reference genome is arguably beyond the limit of everyday comprehension as it is just one of many billions of possible sequences. DNA can store…",
+          "authors": "Peter R. Cook"
         },
         {
-          "title": "Does Claude possess a conscious global workspace? A commentary on \"Verbalizable Representations Form a Global Workspace in Language Models\" (Gurnee et al., Anthropic)",
-          "url": "https://arxiv.org/abs/2612.30393",
-          "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "title": "Diagnosing mean-field reductions of spiking networks with machine learning: from single-neuron fits to network forecasts",
+          "url": "https://arxiv.org/abs/2612.33347",
+          "publishedDate": "Tue, 22 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Inspired by the neuroscientific theory of a global neuronal workspace (GNW), Gurnee et al. report the discovery, within a band of intermediate layers of a large language model, of a reportable subframe called \"J-space\" with several points…",
-          "authors": "Stanislas Dehaene, Lionel Naccache"
+          "summary": "A transfer function that predicts single-neuron firing more accurately can give a worse forecast of population activity. We traced this reversal by replacing parts of a first-order mean field with small neural networks and testing…",
+          "authors": "Yannaël Bossard, Axel Even, Hugo M. Martin, Alain Destexhe"
         },
         {
-          "title": "Dynamical mechanisms of flexible phase-locking in cortical theta oscillators",
-          "url": "https://arxiv.org/abs/2605.08014",
-          "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "title": "Space, time, energy, and data: A multi-resource cost framework for neural computation",
+          "url": "https://arxiv.org/abs/2612.33923",
+          "publishedDate": "Tue, 22 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Oscillatory activity in auditory cortex is thought to play a central role in auditory and speech processing by synchronizing neural rhythms to external acoustic features of the speech stream. To support this function, cortical oscillators…",
-          "authors": "Yangyang Wang, Benjamin R. Pittman-Polletta"
+          "summary": "Intelligence can be defined as the ability to achieve goals with limited and costly resources. There are four broad categories of computational resources: space, time, energy, and data. Understanding how limited resources shape natural…",
+          "authors": "Eivinas Butkus, Jascha Achterberg, Vijay Balasubramanian, Nicholas M. Blauch, Pratik Chaudhari, Joshua I. Gold, Thomas L. Griffiths, Tim C. Kietzmann, Grace W. Lindsay, Xaq Pitkow, Paul R. Schrater, David J. Schwab, Alan A. Stocker, Xue-Xin Wei, Zhuofan Ying, Richard Zemel, Nikolaus Kriegeskorte"
         }
       ]
     },
@@ -63,52 +63,52 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "NIH launches first long Covid drug trial for young people",
-          "url": "https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/?utm_campaign=rss",
-          "publishedDate": "Mon, 21 Dec 2026 17:53:08 +0000",
+          "title": "STAT+: CDC releases plan to eliminate measles again — but says it will take years",
+          "url": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/?utm_campaign=rss",
+          "publishedDate": "Tue, 22 Dec 2026 17:01:52 +0000",
           "source": "statnews.com",
-          "summary": "Long Covid patients have been calling for more clinical trials for years. The hope for this one is that an addiction treatment will decrease inflammation and thus fatigue.",
-          "authors": "Isabella Cueto"
+          "summary": "Public health leaders warn funding cuts and mixed messages on vaccines could hamper the plan to regain measles elimination status.",
+          "authors": "Daniel Payne"
         },
         {
-          "title": "New cases of the coronavirus MERS confirmed in China, raising questions about spread",
-          "url": "https://www.statnews.com/2026/12/21/health-news-new-coronavirus-mers-cases-confirmed-in-china-raising-questions/?utm_campaign=rss",
-          "publishedDate": "Mon, 21 Dec 2026 14:46:55 +0000",
+          "title": "STAT+: Money, access, power: The MEHA summit",
+          "url": "https://www.statnews.com/2026/12/22/meha-summit-rfk-jr-congress-passes-health-bill-dc-diagnosis/?utm_campaign=rss",
+          "publishedDate": "Tue, 22 Dec 2026 16:14:29 +0000",
           "source": "statnews.com",
-          "summary": "China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area.",
-          "authors": "Amanda Erickson, Andrew Joseph,and John Wilkerson"
+          "summary": "Everyone wanted RFK Jr.'s ear at an unusual summit at Trump's golf club, and more from STAT's D.C. Diagnosis newsletter.",
+          "authors": "John Wilkerson"
         },
         {
-          "title": "STAT+: The keys to staving off Alzheimer’s? You can pay to find out",
-          "url": "https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/?utm_campaign=rss",
-          "publishedDate": "Mon, 21 Dec 2026 09:30:00 +0000",
+          "title": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
+          "url": "https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/?utm_campaign=rss",
+          "publishedDate": "Tue, 22 Dec 2026 15:52:19 +0000",
           "source": "statnews.com",
-          "summary": "Brain health has become a business, catering to people eager to avoid developing Alzheimer’s, but some experts worry that companies are taking advantage of people with inflated claims.",
-          "authors": "Sarah Todd"
+          "summary": "The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S.",
+          "authors": "Theresa Gaffney"
         },
         {
-          "title": "STAT+: Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare’s Brian Thompson",
-          "url": "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/?utm_campaign=rss",
-          "publishedDate": "Fri, 18 Dec 2026 22:16:48 +0000",
+          "title": "Deaths caused by infectious diseases are falling, study reports",
+          "url": "https://www.statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports/?utm_campaign=rss",
+          "publishedDate": "Tue, 22 Dec 2026 15:41:42 +0000",
           "source": "statnews.com",
-          "summary": "Luigi Mangione was sentenced to more than 35 years in prison for killing UnitedHealthcare CEO Brian Thompson.",
-          "authors": "Associated Press"
+          "summary": "Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023.",
+          "authors": "Amanda Erickson and Megan Molteni"
         },
         {
-          "title": "CDC director announces some laid-off employees are returning to agency",
-          "url": "https://www.statnews.com/2026/12/18/cdc-employees-reinstated-court-battle-government-layoffs/?utm_campaign=rss",
-          "publishedDate": "Fri, 18 Dec 2026 15:27:03 +0000",
+          "title": "STAT+: Key Senate Democrat asks for input on how to spend billions to rebuild U.S. public health system",
+          "url": "https://www.statnews.com/2026/12/22/patty-murray-public-comment-public-health-infrastructure-saves-lives-act/?utm_campaign=rss",
+          "publishedDate": "Tue, 22 Dec 2026 11:00:00 +0000",
           "source": "statnews.com",
-          "summary": "The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs.",
-          "authors": "Associated Press"
+          "summary": "Sen. Patty Murray is crafting a plan to spend billions on science and public health.",
+          "authors": "Chelsea Cirruzzo"
         },
         {
-          "title": "JAMA expresses concern over &#8216;Havana syndrome&#8217; investigations",
-          "url": "https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/?utm_campaign=rss",
-          "publishedDate": "Fri, 18 Dec 2026 13:00:55 +0000",
+          "title": "The new drug talk parents — and physicians — are having with teens",
+          "url": "https://www.statnews.com/2026/12/22/peptides-now-included-parent-teen-drug-talk/?utm_campaign=rss",
+          "publishedDate": "Tue, 22 Dec 2026 09:30:00 +0000",
           "source": "statnews.com",
-          "summary": "Following NIH Director Jay Bhattacharya's comments that two agency papers investigating thousands of cases of brain injuries were not to be trusted, JAMA published an expression of concern.",
-          "authors": "Annalisa Merelli"
+          "summary": "A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers.",
+          "authors": "Rina Raphael"
         }
       ]
     },
@@ -118,52 +118,52 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "STAT+: Employers make a ‘deal with the devil,’ and Humana cuts ties with NaviHealth",
-          "url": "https://www.statnews.com/2026/12/21/workplace-health-insurance-loopholes-unitedhealth-updates-health-care-inc/?utm_campaign=rss",
-          "publishedDate": "Mon, 21 Dec 2026 15:37:49 +0000",
+          "title": "STAT+: FTC forces anesthesia giant backed by Welsh Carson to scale back operations in Texas",
+          "url": "https://www.statnews.com/2026/12/22/ftc-settlement-us-anesthesia-partners-texas-hospitals/?utm_campaign=rss",
+          "publishedDate": "Tue, 22 Dec 2026 17:36:36 +0000",
           "source": "statnews.com",
-          "summary": "We examine the shortcoming of workplace health insurance, and Humana breaks up with NaviHealth.",
+          "summary": "U.S. Anesthesia Partners is required to terminate 'exclusive' contracts with 10 Texas hospitals and free clinicians to work elsewhere.",
           "authors": "Bob Herman"
         },
         {
-          "title": "Scientists discover a hidden cause of diabetes in a long-ignored part of our DNA",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm",
-          "publishedDate": "Mon, 21 Dec 2026 07:46:52 EST",
-          "source": "sciencedaily.com",
-          "summary": "Scientists have discovered a previously unknown genetic cause of diabetes in babies lurking within an overlooked region of human DNA. Mutations in two genes that do not produce proteins were found to disrupt around 800 other genes, many…",
-          "authors": ""
-        },
-        {
-          "title": "Losing muscle as you age could signal a 42% higher risk of dementia",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261215075926.htm",
-          "publishedDate": "Mon, 21 Dec 2026 07:23:15 EST",
-          "source": "sciencedaily.com",
-          "summary": "Researchers have linked age-related muscle loss to a 42% higher risk of dementia, uncovering a potentially important warning sign of declining brain health. The findings also reveal a surprising shift in how body weight relates to dementia…",
-          "authors": ""
-        },
-        {
-          "title": "These 3 common sleep habits may be quietly aging your brain",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
-          "publishedDate": "Sun, 20 Dec 2026 20:24:24 EST",
-          "source": "sciencedaily.com",
-          "summary": "Scientists have linked three common sleep habits to brain damage associated with aging and an increased risk of dementia. Getting too little sleep, frequently napping during the day, and struggling to sleep may be important warning signs…",
-          "authors": ""
-        },
-        {
-          "title": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
-          "url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss",
-          "publishedDate": "Sun, 20 Dec 2026 19:56:40 +0000",
+          "title": "STAT+: CDC releases plan to eliminate measles again — but says it will take years",
+          "url": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/?utm_campaign=rss",
+          "publishedDate": "Tue, 22 Dec 2026 17:01:52 +0000",
           "source": "statnews.com",
-          "summary": "The U.S. Senate passed a large package of health care policies and confirmed several of President Trump’s health nominees early Sunday morning.",
+          "summary": "Public health leaders warn funding cuts and mixed messages on vaccines could hamper the plan to regain measles elimination status.",
+          "authors": "Daniel Payne"
+        },
+        {
+          "title": "STAT+: Money, access, power: The MEHA summit",
+          "url": "https://www.statnews.com/2026/12/22/meha-summit-rfk-jr-congress-passes-health-bill-dc-diagnosis/?utm_campaign=rss",
+          "publishedDate": "Tue, 22 Dec 2026 16:14:29 +0000",
+          "source": "statnews.com",
+          "summary": "Everyone wanted RFK Jr.'s ear at an unusual summit at Trump's golf club, and more from STAT's D.C. Diagnosis newsletter.",
           "authors": "John Wilkerson"
         },
         {
-          "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
-          "publishedDate": "Sun, 20 Dec 2026 09:22:17 EST",
+          "title": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
+          "url": "https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/?utm_campaign=rss",
+          "publishedDate": "Tue, 22 Dec 2026 15:52:19 +0000",
+          "source": "statnews.com",
+          "summary": "The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S.",
+          "authors": "Theresa Gaffney"
+        },
+        {
+          "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+          "publishedDate": "Tue, 22 Dec 2026 10:37:12 EST",
           "source": "sciencedaily.com",
-          "summary": "Ancient sediment buried beneath a former secret U.S. military base reveals that Greenland’s ice sheet experienced a dramatic retreat when summers were just 4.7°C (8.5°F) warmer than today. The discovery suggests that sustained warming…",
+          "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive…",
           "authors": ""
+        },
+        {
+          "title": "STAT+: Key Senate Democrat asks for input on how to spend billions to rebuild U.S. public health system",
+          "url": "https://www.statnews.com/2026/12/22/patty-murray-public-comment-public-health-infrastructure-saves-lives-act/?utm_campaign=rss",
+          "publishedDate": "Tue, 22 Dec 2026 11:00:00 +0000",
+          "source": "statnews.com",
+          "summary": "Sen. Patty Murray is crafting a plan to spend billions on science and public health.",
+          "authors": "Chelsea Cirruzzo"
         }
       ]
     },
@@ -173,75 +173,83 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "MARCO: Multi-Agent Research-and-Coding for Algorithm Optimization using External Knowledge",
-          "url": "https://arxiv.org/abs/2612.29655",
-          "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "title": "Memory and Recall of Color Images Using Neural Networks-2 - On the Recall of Learned and Memorized Images with Missing Parts Using a Cue-Ball Model -",
+          "url": "https://arxiv.org/abs/2612.31880",
+          "publishedDate": "Tue, 22 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "We propose MARCO, a methodology for multi-agent-driven algorithm optimization that explicitly separates the research phase (literature survey and design of proposal alternatives via the agent's web search and document reading tools) from…",
-          "authors": "Sandeep Nishad, Venkatraman Ramakrishna, Akshar Kaul, Jayant Kalagnanam, Andrea Giovannini"
+          "summary": "This paper is a follow up to our previous study on image learning and recall using the Cue Ball-Recall Net system, reported in Memory and Recall of Color Images Using Neural Networks-1. In previous paper, color images of various sizes were…",
+          "authors": "Hiroshi Inazawa"
         },
         {
-          "title": "Filter-Guided Evolutionary Gene Selection with a Regularized Neural Network for Colon Cancer under Unbiased Nested Evaluation",
-          "url": "https://arxiv.org/abs/2411.13326",
-          "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "title": "Learning Recurrent Dynamics with Training-Time Memory Kernel Attention",
+          "url": "https://arxiv.org/abs/2612.32150",
+          "publishedDate": "Tue, 22 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Hybrids of a genetic algorithm (GA) and a multilayer perceptron (MLP) neural network have been proposed for classifying colon tissue as tumor or normal from microarray gene-expression data. This paper proposes an improved GA-MLP model with…",
-          "authors": "Maryam Eshraghi Evari, Md Nasir Sulaiman, Amir Rajabi Behjat"
+          "summary": "In a delta-rule memory, updating one key can erase information stored under another. We introduce memory kernel attention (MKA) to help recurrent networks learn to protect earlier writes during repeated edits. In the top recurrent layer of…",
+          "authors": "Sungwoo Goo, Hwi-yeol Yun, Sangkeun Jung"
         },
         {
-          "title": "Evolving Generalizable Parallel Algorithm Portfolios for Binary Optimization Problems via Domain-Agnostic Instance Generation",
-          "url": "https://arxiv.org/abs/2501.02906",
-          "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "title": "When Weak Attention Goes Silent: Repairing Context-Amplified Attention Distortion in Spiking Language Models",
+          "url": "https://arxiv.org/abs/2612.33343",
+          "publishedDate": "Tue, 22 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Generalization is the core objective when training optimizers from data. However, limited training instances often constrain the generalization capability of the trained optimizers. Co-evolutionary approaches address this challenge by…",
-          "authors": "Zhiyuan Wang, Shengcai Liu, Peng Yang, Ke Tang"
+          "summary": "Spiking neural networks (SNNs) offer sparse, event-driven inference for large language models (LLMs). Converting pretrained artificial neural networks (ANNs) to SNNs with few timesteps can preserve short-input performance yet impair…",
+          "authors": "Sihang Guo, Chenlin Zhou, Jiaqi Wang, Qingyan Meng, Zhengyu Ma"
         },
         {
-          "title": "Spiking Local Interaction and Adaptive Complementary Fusion for Spiking Transformer",
-          "url": "https://arxiv.org/abs/2608.19238",
-          "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "title": "How Expressive Are Spike-Driven Transformers? An Image-Capped Finite-Trace Analysis",
+          "url": "https://arxiv.org/abs/2612.33955",
+          "publishedDate": "Tue, 22 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Spiking Transformers model token interactions primarily through spiking self-attention (SSA). However, binary query and key representations can produce sparse, discrete relation responses, which may suppress weak relations and limit the…",
-          "authors": "Dongcheng Zhao, Sicheng Shen, Zhenyu Yang, Zhiyuan Li, Jinyan Yu, Yongjian Wang, Tiechui Yao, Wenli Zhang, Tielin Zhang"
+          "summary": "We study the expressive power of spike-driven Transformers beyond conventional linear-region counting. Once spiking dynamics map continuous inputs to finite states, downstream Transformer layers need not create new input regions to realize…",
+          "authors": "Xinzhe Yuan, Xiang Peng, Jianshu Zhang, Xinyue Liu, Huan Xiong"
         },
         {
-          "title": "What a recurrent neural population must preserve to remember",
-          "url": "https://arxiv.org/abs/2612.10343",
-          "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "title": "Enhanced-Dynamic Evolving Neuro-Fuzzy Inference System (E-DENFIS) With Self-Adaptive Threshold for MPPT Control System",
+          "url": "https://arxiv.org/abs/2612.31728",
+          "publishedDate": "Tue, 22 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Working memory persists while the neural activity that carries it changes. What must that activity preserve for recall? Using recurrent neural networks, we compared observational measures of population activity before and after training…",
-          "authors": "Daison Darlan, Adeyinka Adedigba, Rammohan Mallipeddi"
+          "summary": "This paper presents an Enhanced Dynamic Evolving Neuro-Fuzzy Inference System (E-DENFIS) for maximum power point tracking (MPPT) in variable-speed permanent magnet synchronous generator (PMSG)-based wind energy conversion systems under…",
+          "authors": "Floyd L. Mabiala (Department of Computer Science, University of the Western Cape, Cape Town, South Africa), Atanda Raji (Electrical, Electronic and Computer Engineering, Cape Peninsula University of Technology, Cape Town, South Africa), Mohamed T. E. Kahn (Energy Institute, Cape Town, South Africa, Electrical, Electronic and Computer Engineering, Cape Peninsula University of Technology, Cape Town, South Africa), Clement N. Nyirenda (Department of Computer Science, University of the Western Cape, Cape Town, South Africa, eResearch Office, University of the Western Cape, Cape Town, South Africa)"
         },
         {
-          "title": "Gradient-Based Rule Induction for Joint Optimization of Evolving Neuro-Fuzzy Networks",
-          "url": "https://arxiv.org/abs/2506.21771",
-          "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "title": "Transferring Interpretable Arithmetic Skeletons Across Scientific Equations",
+          "url": "https://arxiv.org/abs/2612.31876",
+          "publishedDate": "Tue, 22 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Neuro-fuzzy networks (NFNs) are transparent, symbolic, and universal function approximations that perform as well as conventional neural architectures, but their knowledge can be expressed as linguistic IF-THEN rules. Despite these…",
-          "authors": "John Wesley Hostetter, Min Chi"
+          "summary": "Compact scientific approximators require architectures that capture how variables interact. We present a source-to-target framework that transfers interaction structures across scientific domains as a reusable finite bank of sparse neural…",
+          "authors": "Boyan Liu"
         }
       ]
     },
     "bci": {
       "label": "BCI / ニューラルインターフェース",
       "sublabel": "techcrunch.com + rss.arxiv.org +1",
-      "itemCount": 2,
+      "itemCount": 3,
       "items": [
         {
-          "title": "Toward Brain-Heart Interaction Analysis Using eECG Extracted from EEG",
-          "url": "https://arxiv.org/abs/2612.29470",
-          "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "title": "Session Identity Dominates Retrieval Neighbourhoods in Retrieval-Augmented Personalisation for Cross-Session EEG Workload Detection",
+          "url": "https://arxiv.org/abs/2612.33768",
+          "publishedDate": "Tue, 22 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Sudden Unexpected Death in Epilepsy (SUDEP) involves complex interactions between neural and cardiac dysfunction, motivating the need for simultaneous electroencephalographic (EEG) and electrocardiographic (ECG) monitoring. However, access…",
-          "authors": "Moses Nkgari, Yujiang Wang, Alaa Alahmadi"
+          "summary": "Passive brain-computer interfaces that monitor mental workload often lose accuracy when a classifier calibrated in one session is reused days later. Retrieval-augmented personalisation keeps the model frozen and uses labels from a user's…",
+          "authors": "Chandan Das, Johnny Kwok-Wai Wong, Sai Ho Ling"
         },
         {
-          "title": "On early warning for epileptic seizures via patient-specific parsimonious implicit piece-wise polynomial normality characterization of single EEG channels",
-          "url": "https://arxiv.org/abs/2612.29488",
-          "publishedDate": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "title": "Vibration-Based Recognition of Fingertip Contact Combinations on a Laptop Using a Single Exciter",
+          "url": "https://arxiv.org/abs/2612.31703",
+          "publishedDate": "Tue, 22 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "In this paper, it is shown that EEG signals obey dynamical relationships that show a universal structure among the patients. Such dynamical relationships are defined for each EEG channel and hence express something different from…",
-          "authors": "Mazen Alamir"
+          "summary": "We investigate whether a non-touch laptop can serve as a physical input surface using one finger-mounted vibration exciter and its built-in microphone. A fixed orthogonal frequency-division multiplexing (OFDM) probe and multilayer…",
+          "authors": "Wooyoung Song, Nicholas Lu"
+        },
+        {
+          "title": "EEG Front-End With Active Shielding for Dry-Contact Electrode Recordings",
+          "url": "https://arxiv.org/abs/2612.33650",
+          "publishedDate": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Dry-contact EEG electrodes facilitate long-term wearable recordings with improved usability, but their high and variable electrode-skin impedance places high demands on the electrical performance of the recording instrumentation. This work…",
+          "authors": "Simon L. Kappel, Preben Kidmose"
         }
       ]
     }
