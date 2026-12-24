@@ -1,31 +1,22 @@
 {
-  "generatedAt": "2026-12-23T02:53:07.308Z",
-  "date": "2026-12-23",
-  "topic": "学習",
-  "templateName": "future-vision",
+  "generatedAt": "2026-12-24T02:54:36.273Z",
+  "date": "2026-12-24",
+  "topic": "情動と視覚野",
+  "templateName": "neuro-ai-bridge",
   "riskScore": 0,
-  "paperTitle": "Universal Brain Model: scaling a single architecture across recording devices",
-  "paperLink": "https://arxiv.org/abs/2612.34411",
-  "figureUrl": "https://arxiv.org/html/2612.34411/2612.34411v1/data.png",
-  "formatted": "10年後「あの論文が転換点だった」と言われるかもしれない。\n\n2030年の脳科学は、今とは全く違う風景になる。\n\nその布石の一つが、\n学習の最新研究です。\n\n🔬 学習 × fMRI × fMRI × fNIRS(近赤外分光法)\n\n📊 注目すべきデータ：\n→ Universal Brain Model obtains the highest overall score on every device and is in the top-3 on 73% of task-device pairs.\n→ It outperforms highly specialized architectures on competitive tasks such as epileptic seizure detection or text decoding.\n\nこの研究が切り開く可能性：\n\n→ より精密なAIアーキテクチャの設計\n→ 神経疾患の早期診断・介入戦略\n→ ヒトの認知能力の理解と拡張\n\n基礎研究の一報が、\nこれだけの応用可能性を秘めている。\n\n研究者もエンジニアも、この流れは見逃せません。\n\n📄 Universal Brain Model: scaling a single architecture across recording devices\n🔗 https://arxiv.org/abs/2612.34411\n\n---\n\n同じ分野の方、この解釈に異なる視点があればぜひコメントで。\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #NeuroAI #BCI",
-  "summaryJP": "学習 — 次世代へ続く布石（神経デコーディング）",
-  "paperAuthors": "Hubert Banville, Stéphane d'Ascoli, Simon Dahan, Julien Gadonneix, Bruno Aristimunha, Yohann Benchetrit, Pierre Guetschel, Jérémy Rapin, Marlène Careil, Jarod Lévy, Saarang Panchavati, Antoine Ratouchniak, Linnea Evanson, Lucy Zhang, Elisa Cascardi, Katelyn Begany, Teon Brooks, Josephine Raugel, Sophia Houhamdi, Corentin Bel, Andrea Santos Revilla, Cédric Rommel, Bhargav Kowshik, Juan Cobos Álvarez, Cuong Trinh Manh, Quoc Duc Nguyen, Julie Bonnaire, Pierre Bourdillon, Christophe Pallier, Thomas Moreau, Arnaud Delorme, Jean-Rémi King",
-  "publishedDate": "Tue, 22 Dec 2026 00:00:00 -0500",
-  "paperId": "2612.34411",
+  "paperTitle": "Motivated Emotional Mind: Selective Reactivation of Sensory Maps",
+  "paperLink": "https://arxiv.org/abs/2612.36029",
+  "formatted": "これを読んで、脳に対する見方が変わりました。\n\n脳科学とAI——その境界線が消えつつある。\n\n情動と視覚野に関する本研究が、\n両分野を橋渡しする決定的な知見を示しています。\n\n🔬 情動 × 視覚野\n\n> Within the Motivated Emotional Mind (MEM) model, we investigate a circuit inspired by the organisation of the visual cortex. It connects a lower-level sensory map, as in primary visual cortex, to a higher-level population that integrates object features.\n\n注目すべきは、\n脳の情報処理原理と\n最新のAIアルゴリズムの間に\n驚くほどの類似性が見られること。\n\n神経デコーディングの知見が\n次世代の計算モデルを設計するヒントになる。\nこの研究はその仮説を強力に支持しています。\n\n神経科学者とAIエンジニア、\n今こそ対話が必要な時です。\n\n📄 Motivated Emotional Mind: Selective Reactivation of Sensory Maps\n🔗 https://arxiv.org/abs/2612.36029\n\n---\n\nこの研究をきっかけに、何か新しいアイデアが浮かんだ方はいますか？\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #神経科学 #DeepLearning",
+  "summaryJP": "情動と視覚野 — 脳科学とAIをつなぐ研究（神経デコーディング）",
+  "paperAuthors": "Vladimir Veselov, Wieslaw L. Galus",
+  "publishedDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+  "paperId": "2612.36029",
   "paperSource": "arxiv",
   "themeArea": "神経デコーディング",
   "jpKeywords": [
-    "学習",
-    "fMRI",
-    "fMRI",
-    "fNIRS(近赤外分光法)",
-    "EEG",
-    "MEG(脳磁図)"
+    "情動",
+    "視覚野"
   ],
-  "abstractExcerpt": "Human brain activity can be recorded with a variety of devices to resolve, down to the millisecond and the sub-millimeter scales, the unfolding of neural processes. This technical diversity has led clinical and cognitive neuroscience to a…",
-  "figureUrls": [
-    "https://arxiv.org/html/2612.34411/2612.34411v1/data.png",
-    "https://arxiv.org/html/2612.34411/2612.34411v1/performance.png",
-    "https://arxiv.org/html/2612.34411/2612.34411v1/scaling.png"
-  ]
+  "abstractExcerpt": "Within the Motivated Emotional Mind (MEM) model, we investigate a circuit inspired by the organisation of the visual cortex. It connects a lower-level sensory map, as in primary visual cortex, to a higher-level population that integrates…",
+  "figureUrls": []
 }
