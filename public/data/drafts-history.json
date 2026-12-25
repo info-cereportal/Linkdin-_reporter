@@ -1,5 +1,28 @@
 [
   {
+    "generatedAt": "2026-12-25T02:44:56.414Z",
+    "date": "2026-12-25",
+    "topic": "ブレイン・コンピュータ・インターフェース(BCI)と言語処理",
+    "templateName": "provocative-question",
+    "riskScore": 0,
+    "paperTitle": "Adapting Pretrained ASR Models for Brain-to-Text Decoding",
+    "paperLink": "https://arxiv.org/abs/2612.37829",
+    "formatted": "ブレイン・コンピュータ・インターフェース(BCI)と言語処理について、\n私たちの理解は10年後「完全に間違っていた」\nと言われるかもしれない。\n\n🔬 ブレイン・コンピュータ・インターフェース(BCI) × 言語処理 × ECoG(皮質脳波)\n\n> Intracortical brain-computer interfaces that transcribe text from neural activity were first introduced by cascading a phoneme decoder with a language model converting phonemes to words. However, in the field of automatic speech recognition (ASR), many decoders transcribe audio...\n\nこの研究が示唆する方向性は、\n現在の主流パラダイムとは異なる道を指している。\n\nもちろん、一つの研究で全てが変わるわけではない。\nしかしBCI・ニューラルインターフェースの文脈で俯瞰すると、\nパラダイムシフトの予兆が確実に見えてくる。\n\nこの研究が転換点だったと\n後から振り返る日が来るかもしれない。\n\n📄 Adapting Pretrained ASR Models for Brain-to-Text Decoding\n🔗 https://arxiv.org/abs/2612.37829\n\n---\n\nこの研究に衝撃を受けたのは私だけでしょうか？コメントで教えてください。\n\n#Neuroscience #BCI #脳科学 #ComputationalNeuroscience #BrainComputerInterface",
+    "summaryJP": "ブレイン・コンピュータ・インターフェース(BCI)と言語処理 — 常識への問題提起（BCI・ニューラルインターフェース）",
+    "paperAuthors": "Joseph T. Costello, Prateeksunder C. Pinchi, Matthew S. Willsey",
+    "publishedDate": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "paperId": "2612.37829",
+    "paperSource": "arxiv",
+    "themeArea": "BCI・ニューラルインターフェース",
+    "jpKeywords": [
+      "ブレイン・コンピュータ・インターフェース(BCI)",
+      "言語処理",
+      "ECoG(皮質脳波)"
+    ],
+    "abstractExcerpt": "Intracortical brain-computer interfaces that transcribe text from neural activity were first introduced by cascading a phoneme decoder with a language model converting phonemes to words. However, in the field of automatic speech…",
+    "figureUrls": []
+  },
+  {
     "generatedAt": "2026-12-24T02:54:36.273Z",
     "date": "2026-12-24",
     "topic": "情動と視覚野",
@@ -1227,36 +1250,6 @@
     "abstractExcerpt": "Both the heart and the brain are built from electrically excitable cells, yet the emergent dynamics of these organs could not differ more. In the myocardium, a coherent traveling wave of action potentials ensures coordinated contraction;…",
     "figureUrls": [
       "https://arxiv.org/html/2611.06618/2611.06618v1/fig2.png"
-    ]
-  },
-  {
-    "generatedAt": "2026-11-05T02:44:26.509Z",
-    "date": "2026-11-05",
-    "topic": "ニューロモデュレーションと深層学習",
-    "templateName": "future-vision",
-    "riskScore": 0,
-    "paperTitle": "A Bayesian Optimized Biquad Filter-Burg Model for Real-Time EEG Phase Estimation",
-    "paperLink": "https://arxiv.org/abs/2611.05374",
-    "figureUrl": "https://arxiv.org/html/2611.05374/2611.05374v1/final_figures/panel_2/panel_2_combined.png",
-    "formatted": "脳科学の「常識」が、また一つ書き換えられました。\n\n2030年の脳科学は、今とは全く違う風景になる。\n\nその布石の一つが、\nニューロモデュレーションと深層学習の最新研究です。\n\n🔬 EEG × ニューロモデュレーション × 深層学習 × クローズドループ制御\n\n> Real-time phase estimation on stimulus-aligned transient EEG is critical for closed-loop neuromodulation systems targeting the theta-band, yet most real-time phase estimation methods have been developed and validated on resting-state, high-fidelity signals in the alpha band....\n\nこの研究が切り開く可能性：\n\n→ より精密なAIアーキテクチャの設計\n→ 神経疾患の早期診断・介入戦略\n→ ヒトの認知能力の理解と拡張\n\n基礎研究の一報が、\nこれだけの応用可能性を秘めている。\n\n研究者もエンジニアも、この流れは見逃せません。\n\n📄 A Bayesian Optimized Biquad Filter-Burg Model for Real-Time EEG Phase Estimation\n🔗 https://arxiv.org/abs/2611.05374\n\n---\n\n異論・反論も大歓迎。あなたの見解を聞かせてください。\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #脳情報 #神経科学",
-    "summaryJP": "ニューロモデュレーションと深層学習 — 次世代へ続く布石（BCI・ニューラルインターフェース）",
-    "paperAuthors": "Ivan Martinez-Kay, Tatiana Kardashina, ShiNung Ching, Eric C. Leuthardt, Benjamin T. Acland",
-    "publishedDate": "Wed, 04 Nov 2026 00:00:00 -0500",
-    "paperId": "2611.05374",
-    "paperSource": "arxiv",
-    "themeArea": "BCI・ニューラルインターフェース",
-    "jpKeywords": [
-      "EEG",
-      "ニューロモデュレーション",
-      "深層学習",
-      "クローズドループ制御",
-      "学習"
-    ],
-    "abstractExcerpt": "Real-time phase estimation on stimulus-aligned transient EEG is critical for closed-loop neuromodulation systems targeting the theta-band, yet most real-time phase estimation methods have been developed and validated on resting-state,…",
-    "figureUrls": [
-      "https://arxiv.org/html/2611.05374/2611.05374v1/final_figures/panel_2/panel_2_combined.png",
-      "https://arxiv.org/html/2611.05374/2611.05374v1/final_figures/panel_3/panel_3_combined.png",
-      "https://arxiv.org/html/2611.05374/2611.05374v1/final_figures/panel_4/ablation_untuned_noncausal_order_comparison.png"
     ]
   }
 ]
