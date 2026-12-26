@@ -1,23 +1,26 @@
 {
-  "generatedAt": "2026-12-25T02:44:56.414Z",
-  "date": "2026-12-25",
-  "topic": "ブレイン・コンピュータ・インターフェース(BCI)と言語処理",
-  "templateName": "provocative-question",
+  "generatedAt": "2026-12-26T02:36:42.403Z",
+  "date": "2026-12-26",
+  "topic": "EEG",
+  "templateName": "paradigm-shift",
   "riskScore": 0,
-  "paperTitle": "Adapting Pretrained ASR Models for Brain-to-Text Decoding",
-  "paperLink": "https://arxiv.org/abs/2612.37829",
-  "formatted": "ブレイン・コンピュータ・インターフェース(BCI)と言語処理について、\n私たちの理解は10年後「完全に間違っていた」\nと言われるかもしれない。\n\n🔬 ブレイン・コンピュータ・インターフェース(BCI) × 言語処理 × ECoG(皮質脳波)\n\n> Intracortical brain-computer interfaces that transcribe text from neural activity were first introduced by cascading a phoneme decoder with a language model converting phonemes to words. However, in the field of automatic speech recognition (ASR), many decoders transcribe audio...\n\nこの研究が示唆する方向性は、\n現在の主流パラダイムとは異なる道を指している。\n\nもちろん、一つの研究で全てが変わるわけではない。\nしかしBCI・ニューラルインターフェースの文脈で俯瞰すると、\nパラダイムシフトの予兆が確実に見えてくる。\n\nこの研究が転換点だったと\n後から振り返る日が来るかもしれない。\n\n📄 Adapting Pretrained ASR Models for Brain-to-Text Decoding\n🔗 https://arxiv.org/abs/2612.37829\n\n---\n\nこの研究に衝撃を受けたのは私だけでしょうか？コメントで教えてください。\n\n#Neuroscience #BCI #脳科学 #ComputationalNeuroscience #BrainComputerInterface",
-  "summaryJP": "ブレイン・コンピュータ・インターフェース(BCI)と言語処理 — 常識への問題提起（BCI・ニューラルインターフェース）",
-  "paperAuthors": "Joseph T. Costello, Prateeksunder C. Pinchi, Matthew S. Willsey",
-  "publishedDate": "Thu, 24 Dec 2026 00:00:00 -0500",
-  "paperId": "2612.37829",
+  "paperTitle": "Model-agnostic calibration of deep reconstruction models for valid event-related potential inference from corrupted EEG",
+  "paperLink": "https://arxiv.org/abs/2612.25230",
+  "figureUrl": "https://arxiv.org/html/2612.25230/2612.25230v2/fig1_overview.png",
+  "formatted": "EEGに関する「常識」が、\nこの研究で大きく揺らいでいます。\n\n🔬 EEG\n\n📊 注目すべきデータ：\n→ Direct substitution shrinks contrasts toward cohort means ($\\beta = 0.83$), degrades interval coverage, and yields larger error than 25% trial rejection across 19/21 cognitive...\n→ Across five benchmarks (63 unique participants; 123 participant-paradigm records), seven predictor families, and four regimes, CalibEEG cut bias 8-12-fold ($\\beta = 1.00$),...\n→ On raw ERP CORE recordings (30 participants; 90 sessions), CalibEEG retained 99.7% of all epochs with up to $1.20\\times$ precision in high-loss N170 participants, while ablations...\n\nこれまでの定説では説明しきれない現象が、\nデータで裏付けられ始めている。\n\n脳情報科学の研究が示す方向性は明確です。\n従来のモデルの限界を認め、\n新しいフレームワークを構築すべきフェーズに入っている。\n\nこの知見はAIアーキテクチャの設計にも\n直接的な示唆を与えると考えています。\n\n📄 Model-agnostic calibration of deep reconstruction models for valid event-related potential inference from corrupted EEG\n🔗 https://arxiv.org/abs/2612.25230\n\n---\n\nこの研究の次の展開、あなたはどう予測しますか？\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #ニューロテック #神経科学",
+  "summaryJP": "EEG — 通説を揺さぶる新たな知見",
+  "paperAuthors": "Xiao Jia",
+  "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
+  "paperId": "2612.25230",
   "paperSource": "arxiv",
-  "themeArea": "BCI・ニューラルインターフェース",
+  "themeArea": "脳情報科学",
   "jpKeywords": [
-    "ブレイン・コンピュータ・インターフェース(BCI)",
-    "言語処理",
-    "ECoG(皮質脳波)"
+    "EEG"
   ],
-  "abstractExcerpt": "Intracortical brain-computer interfaces that transcribe text from neural activity were first introduced by cascading a phoneme decoder with a language model converting phonemes to words. However, in the field of automatic speech…",
-  "figureUrls": []
+  "abstractExcerpt": "Deep time-series imputers and electroencephalography (EEG) foundation models recover realistic waveforms from corrupted recordings, yet valid scientific measurement requires accurate individual inference beyond population fidelity. In…",
+  "figureUrls": [
+    "https://arxiv.org/html/2612.25230/2612.25230v2/fig1_overview.png",
+    "https://arxiv.org/html/2612.25230/2612.25230v2/fig2_bias_and_validity.png",
+    "https://arxiv.org/html/2612.25230/2612.25230v2/fig3_real_corruption.png"
+  ]
 }

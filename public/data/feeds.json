@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T02:44:57.096Z",
+  "generatedAt": "2026-12-26T02:36:43.041Z",
   "schemaVersion": 1,
   "categories": {
     "papers": {
@@ -8,52 +8,52 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "How minimal is the minimal theory of adaptive perception? Comment on \"On the minimal theory of consciousness implicit in active inference\" by Whyte et al",
-          "url": "https://arxiv.org/abs/2612.37999",
-          "publishedDate": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "title": "Bifurcation theory can predict behaviours of large assemblies of neurons",
+          "url": "https://arxiv.org/abs/2612.39891",
+          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Whyte et al. offer a constructive and, in our view, rather appealing proposal on the adaptive nature of perception. Instead of building a theory around a favored experimental paradigm, they start from a normative framework that casts…",
-          "authors": "Shervin Safavi"
+          "summary": "Large neuronal networks are notoriously difficult to analyse mathematically. A natural approach is to study their mean-field limit and investigate whether it captures the behaviour of finite-size populations. We address this question for…",
+          "authors": "Olivier Faugeras, Romain Veltz"
         },
         {
-          "title": "Assessing consciousness during text processing: Neural correlates of the J-space in large language models",
-          "url": "https://arxiv.org/abs/2612.38943",
-          "publishedDate": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "title": "Emergent oscillations as a phase code for sequential memory in recurrent networks",
+          "url": "https://arxiv.org/abs/2612.40120",
+          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "When we attend to a story, which brain operations unfold unconsciously, and which encode the current content of our consciousness? To address this issue, we evaluated the neural correlates of the J-space, a subframe of large language…",
-          "authors": "Pierre Orhan, Laurent Bonnasse-Gahot, Lina Jeantin, Alexis Thual, Bertrand Thirion, Laurent Cohen, Lionel Naccache, Stanislas Dehaene"
+          "summary": "Oscillations are a ubiquitous feature of neural activity, present at rest and during cognitive tasks, even those devoid of overt periodic structure. Yet their functional meaning remains unclear. While much is known about the biophysical…",
+          "authors": "Songhan Zhang, ShiNung Ching"
         },
         {
-          "title": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
-          "url": "https://arxiv.org/abs/2612.37772",
-          "publishedDate": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "title": "The geometry of behavioural invariance in representational alignment and drift",
+          "url": "https://arxiv.org/abs/2612.40896",
+          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Animals remember where they found water and return when thirsty. Such behaviour requires integrating information about the external world and the body's internal state. Whether model-free reinforcement learning agents spontaneously develop…",
-          "authors": "Mathis Immertreu, Achim Schilling, Thomas Kinfe, Patrick Krauss"
+          "summary": "Measures of representational alignment quantify how similarly two systems represent the same stimuli. Yet two representations can be perfectly aligned according to one of these measures and still give rise to different responses. To…",
+          "authors": "David Miralles"
         },
         {
-          "title": "Adapting Pretrained ASR Models for Brain-to-Text Decoding",
-          "url": "https://arxiv.org/abs/2612.37829",
-          "publishedDate": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "title": "Bringing Back State to State-Space Models",
+          "url": "https://arxiv.org/abs/2612.41031",
+          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Intracortical brain-computer interfaces that transcribe text from neural activity were first introduced by cascading a phoneme decoder with a language model converting phonemes to words. However, in the field of automatic speech…",
-          "authors": "Joseph T. Costello, Prateeksunder C. Pinchi, Matthew S. Willsey"
+          "summary": "The state of linear diagonal state-space models (SSMs) is called an illusion because, with parallel training and a fixed depth, they cannot track the state of a non-solvable group. The Parallelized Hierarchical Connectome (PHC) framework…",
+          "authors": "Po-Han Chiang"
         },
         {
-          "title": "An EEG foundation model trained on 250,000 hours of clinical recordings from a single epilepsy center",
-          "url": "https://arxiv.org/abs/2612.38557",
-          "publishedDate": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "title": "High-density EEG during imagined and executed vocalization and writing of Chinese strokes and English letters",
+          "url": "https://arxiv.org/abs/2612.40432",
+          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Electroencephalography (EEG) is central to diagnosing epilepsy and other neurological diseases, yet laborious to read and only moderately reproducible between experts. Foundation models could ease this burden by learning one representation…",
-          "authors": "Maximilian Kalcher, Mario Tachikawa, Murezi Capaul, Kristina Koenig, Debora Ledergerber, Mehmet Fatih Yanik, Lukas Imbach, Tena Dubcek"
+          "summary": "Non-invasive communication brain-computer interfaces require EEG datasets that link internally generated communication with overt symbolic actions. We present a high-density EEG dataset from 30 healthy, right-handed, native…",
+          "authors": "Jinfeng Huang, Kangqiao Liu, Zhongjie Li, Yongdong Jin"
         },
         {
-          "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
-          "url": "https://arxiv.org/abs/2612.39699",
-          "publishedDate": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "title": "Rethinking Multimodal Assessment of Anxiety: A Pilot Study on Binaural Beats Embedded in Classical Music",
+          "url": "https://arxiv.org/abs/2612.41333",
+          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Intracranial EEG (iEEG) provides high-resolution measurements of human brain activity, but building models that transfer across subjects and tasks is complicated by irregular electrode placement and by downstream tasks that rely on…",
-          "authors": "Mohammad Hosseini, Enes Burak Bilgin, Eray Erturk, Alireza Habibzadeh, Alper Ozdemir, Saba Hashemi, Parastoo Azizeddin, Didem Zeynep Unal, Lucine L. Oganesian, Maryam M. Shanechi"
+          "summary": "Low-cost, non-invasive auditory interventions such as music listening and binaural beat stimulation have been widely explored for their potential to alleviate state anxiety, and a growing number of studies combine the two. Given that the…",
+          "authors": "Sarah S. Jo, Yuxuan Liu, Youngjun Cho"
         }
       ]
     },
@@ -118,6 +118,30 @@
       "itemCount": 6,
       "items": [
         {
+          "title": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+          "publishedDate": "Fri, 25 Dec 2026 07:33:38 EST",
+          "source": "sciencedaily.com",
+          "summary": "Regular, structured exercise could dramatically reduce the burden of atrial fibrillation, according to a new clinical trial published in The BMJ. Patients who participated in a year-long exercise program spent 45% less time experiencing…",
+          "authors": ""
+        },
+        {
+          "title": "Ozempic may become less effective every time you stop and restart it",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
+          "publishedDate": "Fri, 25 Dec 2026 03:56:25 EST",
+          "source": "sciencedaily.com",
+          "summary": "A new study in mice suggests that repeatedly stopping and restarting Ozempic or Wegovy could undermine their weight-loss benefits, potentially by triggering a hidden biological mechanism that protects muscle mass. Even after two months of…",
+          "authors": ""
+        },
+        {
+          "title": "A common dietary fat may be fueling chronic itching",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214215235.htm",
+          "publishedDate": "Thu, 24 Dec 2026 22:27:26 EST",
+          "source": "sciencedaily.com",
+          "summary": "A breakdown product of a common dietary fat may be a hidden trigger behind chronic itching in psoriasis and eczema. Scientists discovered that the molecule activates a receptor on sensory nerves, setting off a chain reaction that produces…",
+          "authors": ""
+        },
+        {
           "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
           "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
           "publishedDate": "Thu, 24 Dec 2026 09:22:59 EST",
@@ -140,30 +164,6 @@
           "source": "statnews.com",
           "summary": "Wyden is teaming up with Sanders to push for a much larger government role in health care.",
           "authors": "John Wilkerson"
-        },
-        {
-          "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
-          "publishedDate": "Thu, 24 Dec 2026 00:33:48 EST",
-          "source": "sciencedaily.com",
-          "summary": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential…",
-          "authors": ""
-        },
-        {
-          "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
-          "publishedDate": "Wed, 23 Dec 2026 12:09:57 EST",
-          "source": "sciencedaily.com",
-          "summary": "A study of nearly 20,000 high-risk adults under 40 linked regular statin use to a lower risk of major cardiovascular events over five years. The findings suggest that starting cholesterol-lowering treatment earlier in life could offer…",
-          "authors": ""
-        },
-        {
-          "title": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
-          "publishedDate": "Wed, 23 Dec 2026 06:51:31 EST",
-          "source": "sciencedaily.com",
-          "summary": "An enhanced Mediterranean diet combined with moderate exercise and professional support reduced the risk of type 2 diabetes by 31% in a major six-year clinical trial. The findings highlight how relatively modest lifestyle changes could…",
-          "authors": ""
         }
       ]
     },
@@ -173,75 +173,107 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "On Unifying Biophysical Neuronal Dynamics, Predictive Coding, and Thousand Brains Theory for Neuromorphic Systems",
-          "url": "https://arxiv.org/abs/2612.37822",
-          "publishedDate": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "title": "A Massive Crossover Approach for Evolutionary Optimization of Generative Models",
+          "url": "https://arxiv.org/abs/2612.40012",
+          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Neuromorphic computing seeks to reduce the costs of computation and data transfer in artificial intelligence by leveraging biological principles such as neuronal dynamics, local learning mechanisms, and parallel network architectures.…",
-          "authors": "Rafiad Sadat Shahir, Md. Golam Rabiul Alam"
+          "summary": "We study crossover operators for evolutionary variational optimization (EVO). The EVO approach combines variational optimization techniques and evolutionary algorithms in a principled way. EVO has been shown to be very effective and…",
+          "authors": "Yidi Ke, Dmytro Velychko, Jörg Lücke"
         },
         {
-          "title": "Temporal moments at the SNN-ANN interface: what rate readout loses in event-based vision",
-          "url": "https://arxiv.org/abs/2612.37888",
-          "publishedDate": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "title": "Spikes as Needed: Energy-Efficient and Noise-Robust Distributed Neuromorphic Encoding",
+          "url": "https://arxiv.org/abs/2612.40014",
+          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Hybrid spiking-analog (SNN-ANN) event-camera pipelines run a spiking front-end in continuous time and invoke an analog head once per window on accumulated spikes. We formalise this handoff as a finite-dimensional linear sketch of a point…",
-          "authors": "Alfaj Uddin Ahmed, Shoaib Ahmed Dipu, Md. Shaown Miah, Ruhi Sharmin, Kamrul Hasan, Sayeed Shafayet Chowdhury"
+          "summary": "Scientific sensing tasks such as seismic inversion stream raw waveforms from distributed sensor arrays at rates that saturate the wireless uplink of a centralized workflow. A recent hardware-physics co-guided distributed design closes this…",
+          "authors": "Yuchen Yuan, Alberta Dadeboe, Ramashish Gaurav, Youzuo Lin, Yang Yi, Lei Yang"
         },
         {
-          "title": "How Reliable is Validation Accuracy for Estimating Surrogate Model Generalization in Surrogate-Assisted Evolutionary Algorithms?",
-          "url": "https://arxiv.org/abs/2612.38132",
-          "publishedDate": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "title": "MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory",
+          "url": "https://arxiv.org/abs/2612.40020",
+          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Surrogate-assisted evolutionary algorithms (SAEAs) address expensive optimization problems using surrogate models to approximate computationally expensive evaluation functions. To develop effective SAEAs, evaluating the generalization…",
-          "authors": "Yuki Hanawa, Tomohiro Harada, Yukiya Miura"
+          "summary": "Agents increasingly need to improve their behavior on complex tasks through repeated execution, evaluation, and adaptation. However, improvement attempts are often treated as individual steps, leaving limited persistent knowledge of which…",
+          "authors": "Amin Nikanjam, Ching-Ting Tsai, Bradley Rose, Soroosh Shahtalebi"
         },
         {
-          "title": "IFICON: Spike-driven in-context operator learning with graded spike-count neurons",
-          "url": "https://arxiv.org/abs/2612.39403",
-          "publishedDate": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "title": "SAN: Style-Adaptive Zero-Shot Coordination via Dynamic Partner Inference",
+          "url": "https://arxiv.org/abs/2612.40925",
+          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "In-context operator networks (ICON) learn a family of differential-equation solution operators with one transformer that infers each operator from a few input-output examples, without weight updates. This suits spiking hardware, where…",
-          "authors": "Sanjith Thirunavukkarasu, Eric C. Cyr, George Em Karniadakis"
+          "summary": "Zero-shot coordination aims to develop agents that can generalize to unseen human partners without relying on human data. To achieve this, Population-Based Training (PBT) has emerged as a prevailing paradigm, which constructs a diverse…",
+          "authors": "Yichao Fu, Chao Zhang, Wensong Bai, Hanbin Zhao, Hui Qian"
         },
         {
-          "title": "Co-Evolving Large Language Model with Vehicle Routing Solver: An LLM-Evolved Hybrid Genetic Search",
-          "url": "https://arxiv.org/abs/2612.39417",
-          "publishedDate": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "title": "A Mathematical Theory of Self-Transformation: Survival and Renewable Self-Revision in Physical Systems",
+          "url": "https://arxiv.org/abs/2612.40819",
+          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Vehicle Routing Problems (VRPs) are a fundamental class of combinatorial optimization problems aimed to find high-quality routes for vehicles under operational constraints. Despite decades of study in operations research, VRPs remain…",
-          "authors": "Zihao Guo, Yiding Shi, Xia Jiang, Yaoxin Wu, Jie Gao, Andrea Araldo, Awais Hussain Sani, Nassima Ould-Ouali, Moun\\^im El-Yacoubi"
+          "summary": "A system can replace a vital component and keep working, yet exhaust the resources needed to replace it again. How does the requirement to remain ready for another change affect the probability of continued service? We study finite…",
+          "authors": "Hossein Javidnia"
         },
         {
-          "title": "EvoFFT: Evolutionary Multi-Objective Design Space Exploration of Mixed-Precision FFT Architectures for RISC-V Systems",
-          "url": "https://arxiv.org/abs/2612.38323",
-          "publishedDate": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "title": "Expanders meet expressivity -- universal approximation and depth separation in sparse ReLU networks",
+          "url": "https://arxiv.org/abs/2612.41170",
+          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "As edge-computing demands increasingly dense on-chip digital signal processing (DSP) acceleration, navigating the trade-offs among precision, power dissipation, silicon area, and latency presents a massive design space intractable for…",
-          "authors": "Shaivi Nandi, H. Rohan Kamath, Madhav Rao"
+          "summary": "How sparse can a subnetwork be while preserving universal approximation at the minimum width of a dense ReLU network? Expanders are natural candidates for designing such sparse architectures because they allow every input to reach every…",
+          "authors": "Arindam Biswas, Pabitra Mitra, Biswajit Basu"
         }
       ]
     },
     "bci": {
       "label": "BCI / ニューラルインターフェース",
       "sublabel": "techcrunch.com + rss.arxiv.org +1",
-      "itemCount": 2,
+      "itemCount": 6,
       "items": [
         {
-          "title": "Environment-Aware Beam Prediction under Asynchronous Multimodal Observations",
-          "url": "https://arxiv.org/abs/2612.39279",
-          "publishedDate": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "title": "HEAR: An EEG Foundation Model with Heterogeneous Electrode Adaptive Representation",
+          "url": "https://arxiv.org/abs/2510.12515",
+          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "In millimeter-wave (mmWave) communication systems, accurate beam prediction is essential for reliable high rate transmission while reducing the reliance on exhaustive beam sweeping and training overhead. Multimodal approaches overcome the…",
-          "authors": "Kehui Li, Binggui Zhou, Feifei Gao, Guanghua Yang, Shaodan Ma"
+          "summary": "Electroencephalography (EEG) is an essential technique for neuroscience research and brain-computer interface (BCI) applications. Recently, large-scale EEG foundation models have been developed, exhibiting robust generalization…",
+          "authors": "Zhige Chen, Chengxuan Qin, Wenlong You, Rui Liu, Congying Chu, Rui Yang, Kay Chen Tan, Jibin Wu"
         },
         {
-          "title": "Analytical Spectral Mapping for the EEG Forward Problem in Geometrically Perturbed Multilayer Spherical Head Models",
-          "url": "https://arxiv.org/abs/2612.38317",
-          "publishedDate": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "title": "High-density EEG during imagined and executed vocalization and writing of Chinese strokes and English letters",
+          "url": "https://arxiv.org/abs/2612.40432",
+          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Understanding how neural electrical activity gives rise to scalp potentials in anatomically realistic head models is fundamental to the interpretation of electroencephalography (EEG). Although analytical studies of EEG forward propagation…",
-          "authors": "Zhihao Liu, Xiran Guo, Guanghua Liu"
+          "summary": "Non-invasive communication brain-computer interfaces require EEG datasets that link internally generated communication with overt symbolic actions. We present a high-density EEG dataset from 30 healthy, right-handed, native…",
+          "authors": "Jinfeng Huang, Kangqiao Liu, Zhongjie Li, Yongdong Jin"
+        },
+        {
+          "title": "Rank-One Structured Array Recovery for Joint DOA and Subarray Orientation Estimation in Partly Calibrated Arrays",
+          "url": "https://arxiv.org/abs/2612.40300",
+          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "We consider joint estimation of directions of arrival (DOAs) and subarray orientations in partly calibrated arrays when no single subarray can resolve all the sources. The array consists of synchronized uniform linear subarrays with…",
+          "authors": "Jialang Li, Lutao Liu, Muran Guo"
+        },
+        {
+          "title": "Repeat-pass interferometry for geosynchronous SAR: InSAR capability assessment of the LuTan-4 mission",
+          "url": "https://arxiv.org/abs/2612.40593",
+          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Launched by China in 2023, LuTan-4 (LT-4) is the world's first operational geosynchronous synthetic aperture radar (GEO SAR) satellite. Its nominal one-day repeat cycle and broad single-pass coverage provide new opportunities for…",
+          "authors": "Ke Wang, Ruikang Zhai, Qingjun Zhang, Zhibin Wang, Jian Chen, Weirong Chen, Yuxiao Qin"
+        },
+        {
+          "title": "Clinically Motivated Frequency Constraints Improve Transformer-Based EEG Classification of Dementia",
+          "url": "https://arxiv.org/abs/2612.40004",
+          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Deep learning models for dementia detection using electroencephalography (EEG) typically rely on broadband signals, including frequency components that may be irrelevant to dementia detection. We hypothesized that restricting the input…",
+          "authors": "Bryce Ma, Taida Li"
+        },
+        {
+          "title": "Rest, Identity, or Artefact? Auditing What EEG Workload Classifiers Learn on STEW",
+          "url": "https://arxiv.org/abs/2612.40910",
+          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "STEW is a popular dataset for EEG workload classification. Accuracy scores on STEW range from chance to over 0.99. We investigate what classifiers find in this dataset, using a pre-specified protocol. Shifting from random window splits to…",
+          "authors": "Larry Zhang, Revanth Kambhampati, Sparsh Roy, Ameer Abdulla, Bryan Bu"
         }
       ]
     }
