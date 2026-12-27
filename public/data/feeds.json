@@ -1,61 +1,12 @@
 {
-  "generatedAt": "2026-12-26T02:36:43.041Z",
+  "generatedAt": "2026-12-27T01:53:07.900Z",
   "schemaVersion": 1,
   "categories": {
     "papers": {
       "label": "最新論文",
       "sublabel": "rss.arxiv.org",
-      "itemCount": 6,
-      "items": [
-        {
-          "title": "Bifurcation theory can predict behaviours of large assemblies of neurons",
-          "url": "https://arxiv.org/abs/2612.39891",
-          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Large neuronal networks are notoriously difficult to analyse mathematically. A natural approach is to study their mean-field limit and investigate whether it captures the behaviour of finite-size populations. We address this question for…",
-          "authors": "Olivier Faugeras, Romain Veltz"
-        },
-        {
-          "title": "Emergent oscillations as a phase code for sequential memory in recurrent networks",
-          "url": "https://arxiv.org/abs/2612.40120",
-          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Oscillations are a ubiquitous feature of neural activity, present at rest and during cognitive tasks, even those devoid of overt periodic structure. Yet their functional meaning remains unclear. While much is known about the biophysical…",
-          "authors": "Songhan Zhang, ShiNung Ching"
-        },
-        {
-          "title": "The geometry of behavioural invariance in representational alignment and drift",
-          "url": "https://arxiv.org/abs/2612.40896",
-          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Measures of representational alignment quantify how similarly two systems represent the same stimuli. Yet two representations can be perfectly aligned according to one of these measures and still give rise to different responses. To…",
-          "authors": "David Miralles"
-        },
-        {
-          "title": "Bringing Back State to State-Space Models",
-          "url": "https://arxiv.org/abs/2612.41031",
-          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "The state of linear diagonal state-space models (SSMs) is called an illusion because, with parallel training and a fixed depth, they cannot track the state of a non-solvable group. The Parallelized Hierarchical Connectome (PHC) framework…",
-          "authors": "Po-Han Chiang"
-        },
-        {
-          "title": "High-density EEG during imagined and executed vocalization and writing of Chinese strokes and English letters",
-          "url": "https://arxiv.org/abs/2612.40432",
-          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Non-invasive communication brain-computer interfaces require EEG datasets that link internally generated communication with overt symbolic actions. We present a high-density EEG dataset from 30 healthy, right-handed, native…",
-          "authors": "Jinfeng Huang, Kangqiao Liu, Zhongjie Li, Yongdong Jin"
-        },
-        {
-          "title": "Rethinking Multimodal Assessment of Anxiety: A Pilot Study on Binaural Beats Embedded in Classical Music",
-          "url": "https://arxiv.org/abs/2612.41333",
-          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Low-cost, non-invasive auditory interventions such as music listening and binaural beat stimulation have been widely explored for their potential to alleviate state anxiety, and a growing number of studies combine the two. Given that the…",
-          "authors": "Sarah S. Jo, Yuxuan Liu, Youngjun Cho"
-        }
-      ]
+      "itemCount": 0,
+      "items": []
     },
     "market": {
       "label": "MARKET / 産業動向",
@@ -118,6 +69,30 @@
       "itemCount": 6,
       "items": [
         {
+          "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+          "publishedDate": "Sat, 26 Dec 2026 08:54:53 EST",
+          "source": "sciencedaily.com",
+          "summary": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially…",
+          "authors": ""
+        },
+        {
+          "title": "Scientists discover a surprising reason why your heart can’t heal itself",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
+          "publishedDate": "Sat, 26 Dec 2026 07:50:01 EST",
+          "source": "sciencedaily.com",
+          "summary": "Scientists have discovered that the machinery responsible for keeping the heart beating also actively prevents its muscle cells from regenerating. Unlocking this suppressed ability could eventually lead to new ways of repairing damaged…",
+          "authors": ""
+        },
+        {
+          "title": "Scientists develop $60 blood test that detects lung cancer with remarkable accuracy",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213035452.htm",
+          "publishedDate": "Sat, 26 Dec 2026 07:06:22 EST",
+          "source": "sciencedaily.com",
+          "summary": "A simple $60 blood test can identify lung cancer with remarkable accuracy by detecting the chemical fingerprints that tumors leave in the bloodstream. The technology eliminates the need for costly DNA sequencing and could also help doctors…",
+          "authors": ""
+        },
+        {
           "title": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
           "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
           "publishedDate": "Fri, 25 Dec 2026 07:33:38 EST",
@@ -140,87 +115,14 @@
           "source": "sciencedaily.com",
           "summary": "A breakdown product of a common dietary fat may be a hidden trigger behind chronic itching in psoriasis and eczema. Scientists discovered that the molecule activates a receptor on sensory nerves, setting off a chain reaction that produces…",
           "authors": ""
-        },
-        {
-          "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
-          "publishedDate": "Thu, 24 Dec 2026 09:22:59 EST",
-          "source": "sciencedaily.com",
-          "summary": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpected biological mechanism could unlock new…",
-          "authors": ""
-        },
-        {
-          "title": "STAT+: 3 hurdles to major health care reforms that could trip up the new Congress",
-          "url": "https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/?utm_campaign=rss",
-          "publishedDate": "Thu, 24 Dec 2026 09:30:00 +0000",
-          "source": "statnews.com",
-          "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
-          "authors": "Daniel Payne"
-        },
-        {
-          "title": "STAT+: Inside Ron Wyden’s evolution on &#8216;Medicare for All&#8217;",
-          "url": "https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/?utm_campaign=rss",
-          "publishedDate": "Thu, 24 Dec 2026 09:30:00 +0000",
-          "source": "statnews.com",
-          "summary": "Wyden is teaming up with Sanders to push for a much larger government role in health care.",
-          "authors": "John Wilkerson"
         }
       ]
     },
     "aineuro": {
       "label": "AI for NEURO",
       "sublabel": "rss.arxiv.org + rss.arxiv.org",
-      "itemCount": 6,
-      "items": [
-        {
-          "title": "A Massive Crossover Approach for Evolutionary Optimization of Generative Models",
-          "url": "https://arxiv.org/abs/2612.40012",
-          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "We study crossover operators for evolutionary variational optimization (EVO). The EVO approach combines variational optimization techniques and evolutionary algorithms in a principled way. EVO has been shown to be very effective and…",
-          "authors": "Yidi Ke, Dmytro Velychko, Jörg Lücke"
-        },
-        {
-          "title": "Spikes as Needed: Energy-Efficient and Noise-Robust Distributed Neuromorphic Encoding",
-          "url": "https://arxiv.org/abs/2612.40014",
-          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Scientific sensing tasks such as seismic inversion stream raw waveforms from distributed sensor arrays at rates that saturate the wireless uplink of a centralized workflow. A recent hardware-physics co-guided distributed design closes this…",
-          "authors": "Yuchen Yuan, Alberta Dadeboe, Ramashish Gaurav, Youzuo Lin, Yang Yi, Lei Yang"
-        },
-        {
-          "title": "MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory",
-          "url": "https://arxiv.org/abs/2612.40020",
-          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Agents increasingly need to improve their behavior on complex tasks through repeated execution, evaluation, and adaptation. However, improvement attempts are often treated as individual steps, leaving limited persistent knowledge of which…",
-          "authors": "Amin Nikanjam, Ching-Ting Tsai, Bradley Rose, Soroosh Shahtalebi"
-        },
-        {
-          "title": "SAN: Style-Adaptive Zero-Shot Coordination via Dynamic Partner Inference",
-          "url": "https://arxiv.org/abs/2612.40925",
-          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Zero-shot coordination aims to develop agents that can generalize to unseen human partners without relying on human data. To achieve this, Population-Based Training (PBT) has emerged as a prevailing paradigm, which constructs a diverse…",
-          "authors": "Yichao Fu, Chao Zhang, Wensong Bai, Hanbin Zhao, Hui Qian"
-        },
-        {
-          "title": "A Mathematical Theory of Self-Transformation: Survival and Renewable Self-Revision in Physical Systems",
-          "url": "https://arxiv.org/abs/2612.40819",
-          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "A system can replace a vital component and keep working, yet exhaust the resources needed to replace it again. How does the requirement to remain ready for another change affect the probability of continued service? We study finite…",
-          "authors": "Hossein Javidnia"
-        },
-        {
-          "title": "Expanders meet expressivity -- universal approximation and depth separation in sparse ReLU networks",
-          "url": "https://arxiv.org/abs/2612.41170",
-          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "How sparse can a subnetwork be while preserving universal approximation at the minimum width of a dense ReLU network? Expanders are natural candidates for designing such sparse architectures because they allow every input to reach every…",
-          "authors": "Arindam Biswas, Pabitra Mitra, Biswajit Basu"
-        }
-      ]
+      "itemCount": 0,
+      "items": []
     },
     "bci": {
       "label": "BCI / ニューラルインターフェース",
@@ -228,52 +130,52 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "HEAR: An EEG Foundation Model with Heterogeneous Electrode Adaptive Representation",
-          "url": "https://arxiv.org/abs/2510.12515",
-          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Electroencephalography (EEG) is an essential technique for neuroscience research and brain-computer interface (BCI) applications. Recently, large-scale EEG foundation models have been developed, exhibiting robust generalization…",
-          "authors": "Zhige Chen, Chengxuan Qin, Wenlong You, Rui Liu, Congying Chu, Rui Yang, Kay Chen Tan, Jibin Wu"
+          "title": "BrainQ aims to cure stroke and spinal cord injuries through mind-reader tech",
+          "url": "https://techcrunch.com/2018/02/27/brainq-aims-to-cure-stroke-and-spinal-cord-injuries-through-mind-reader-tech/",
+          "publishedDate": "Tue, 27 Feb 2018 18:34:06 +0000",
+          "source": "techcrunch.com",
+          "summary": "Israel-based BrainQ is a new neurotech startup hoping to take on brain-computer interface (BCI) companies Kernel and Neuralink. But it's early days in this industry, including for BrainQ, which plans to use a non-surgically embedded EEG…",
+          "authors": "Sarah Buhr"
         },
         {
-          "title": "High-density EEG during imagined and executed vocalization and writing of Chinese strokes and English letters",
-          "url": "https://arxiv.org/abs/2612.40432",
-          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Non-invasive communication brain-computer interfaces require EEG datasets that link internally generated communication with overt symbolic actions. We present a high-density EEG dataset from 30 healthy, right-handed, native…",
-          "authors": "Jinfeng Huang, Kangqiao Liu, Zhongjie Li, Yongdong Jin"
+          "title": "Elon Musk-backed Neuralink to detail its progress on upgrading the brain to keep pace with AI",
+          "url": "https://techcrunch.com/2019/07/12/elon-musk-backed-neuralink-to-detail-its-progress-on-upgrading-the-brain-to-keep-pace-with-ai/",
+          "publishedDate": "Fri, 12 Jul 2019 14:02:04 +0000",
+          "source": "techcrunch.com",
+          "summary": "Elon Musk&#8217;s brain computer interface (BCI) venture Neuralink will provide some more insight into what they&#8217;ve been working on for the past two years, during which time we&#8217;ve heard very little in the way of updates on…",
+          "authors": "Darrell Etherington"
         },
         {
-          "title": "Rank-One Structured Array Recovery for Joint DOA and Subarray Orientation Estimation in Partly Calibrated Arrays",
-          "url": "https://arxiv.org/abs/2612.40300",
-          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "We consider joint estimation of directions of arrival (DOAs) and subarray orientations in partly calibrated arrays when no single subarray can resolve all the sources. The array consists of synchronized uniform linear subarrays with…",
-          "authors": "Jialang Li, Lutao Liu, Muran Guo"
+          "title": "Neuralink human testing has reportedly received one FDA rejection already",
+          "url": "https://techcrunch.com/2023/03/02/neuralink-human-testing-has-reportedly-received-one-fda-rejection-already/",
+          "publishedDate": "Thu, 02 Mar 2023 18:15:34 +0000",
+          "source": "techcrunch.com",
+          "summary": "Neuralink&#8217;s ambition to provide a brain-computer interface orders of magnitude better than what&#8217;s out there now has hit headwinds with the FDA, Reuters reports. The agency reportedly rejected the company&#8217;s application to…",
+          "authors": "Devin Coldewey"
         },
         {
-          "title": "Repeat-pass interferometry for geosynchronous SAR: InSAR capability assessment of the LuTan-4 mission",
-          "url": "https://arxiv.org/abs/2612.40593",
-          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Launched by China in 2023, LuTan-4 (LT-4) is the world's first operational geosynchronous synthetic aperture radar (GEO SAR) satellite. Its nominal one-day repeat cycle and broad single-pass coverage provide new opportunities for…",
-          "authors": "Ke Wang, Ruikang Zhai, Qingjun Zhang, Zhibin Wang, Jian Chen, Weirong Chen, Yuxiao Qin"
+          "title": "Elon Musk sets update on brain-computer interface company Neuralink for August 28",
+          "url": "https://techcrunch.com/2020/07/09/elon-musk-sets-update-on-brain-computer-interface-company-neuralink-for-august-28/",
+          "publishedDate": "Thu, 09 Jul 2020 12:59:03 +0000",
+          "source": "techcrunch.com",
+          "summary": "Elon Musk said on Twitter this week that Neuralink, the company he founded in 2016 to develop computer-brain interfaces for the explicit purpose of helping humans keep pace with advanced artificial intelligence, will provide an update on…",
+          "authors": "Darrell Etherington"
         },
         {
-          "title": "Clinically Motivated Frequency Constraints Improve Transformer-Based EEG Classification of Dementia",
-          "url": "https://arxiv.org/abs/2612.40004",
-          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Deep learning models for dementia detection using electroencephalography (EEG) typically rely on broadband signals, including frequency components that may be irrelevant to dementia detection. We hypothesized that restricting the input…",
-          "authors": "Bryce Ma, Taida Li"
+          "title": "Researchers create first mind-controlled robot arm that works well without surgery",
+          "url": "https://techcrunch.com/2019/06/20/researchers-create-first-mind-controlled-robot-arm-that-works-well-without-surgery/",
+          "publishedDate": "Thu, 20 Jun 2019 17:19:21 +0000",
+          "source": "techcrunch.com",
+          "summary": "Carnegie Mellon researchers working with peers from the University of Minnesota have made a big breakthrough in brain-computer interface (BCI) and robotic technology: They&#8217;ve developed a way for a person to control a robot arm with…",
+          "authors": "Darrell Etherington"
         },
         {
-          "title": "Rest, Identity, or Artefact? Auditing What EEG Workload Classifiers Learn on STEW",
-          "url": "https://arxiv.org/abs/2612.40910",
-          "publishedDate": "Fri, 25 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "STEW is a popular dataset for EEG workload classification. Accuracy scores on STEW range from chance to over 0.99. We investigate what classifiers find in this dataset, using a pre-specified protocol. Shifting from random window splits to…",
-          "authors": "Larry Zhang, Revanth Kambhampati, Sparsh Roy, Ameer Abdulla, Bryan Bu"
+          "title": "After Neuralink, Max Hodak is building something even wilder",
+          "url": "https://techcrunch.com/2025/12/05/after-neuralink-max-hodak-is-building-something-stranger/",
+          "publishedDate": "Fri, 05 Dec 2025 12:56:47 +0000",
+          "source": "techcrunch.com",
+          "summary": "\"You could really, in a very fundamental sense, talk about redrawing the border around a brain,\" Hodak says, \"possibly to include four hemispheres, or a device, or a whole group of people.\"",
+          "authors": "Connie Loizos"
         }
       ]
     }
