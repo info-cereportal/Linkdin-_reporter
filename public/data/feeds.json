@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T02:21:11.989Z",
+  "generatedAt": "2026-12-29T04:23:28.491Z",
   "schemaVersion": 1,
   "categories": {
     "papers": {
@@ -69,51 +69,51 @@
       "itemCount": 6,
       "items": [
         {
+          "title": "How just 20 minutes of meditation could help you make fewer mistakes",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
+          "publishedDate": "Mon, 28 Dec 2026 12:07:57 EST",
+          "source": "sciencedaily.com",
+          "summary": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially improve attention and reduce everyday errors.",
+          "authors": ""
+        },
+        {
+          "title": "A common mineral may hold the key to shutting down gut inflammation",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
+          "publishedDate": "Mon, 28 Dec 2026 10:23:23 EST",
+          "source": "sciencedaily.com",
+          "summary": "Researchers have discovered that selenium helps activate a biological switch that enables the immune system to resolve inflammation and restore tissue health. The breakthrough could lead to more targeted treatments for inflammatory bowel…",
+          "authors": ""
+        },
+        {
+          "title": "Vitamin D could cut cancer deaths by 13%, but only for certain people",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220235612.htm",
+          "publishedDate": "Mon, 28 Dec 2026 09:50:22 EST",
+          "source": "sciencedaily.com",
+          "summary": "Vitamin D could help reduce cancer deaths, but its benefits may depend on how much of the vitamin people already have. An extensive analysis of UK Biobank data suggests that correcting vitamin D deficiency could reduce cancer mortality by…",
+          "authors": ""
+        },
+        {
+          "title": "A common eye health supplement could supercharge cancer treatments",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
+          "publishedDate": "Mon, 28 Dec 2026 05:42:26 EST",
+          "source": "sciencedaily.com",
+          "summary": "A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer immunotherapy more effective, though its benefits in patients…",
+          "authors": ""
+        },
+        {
+          "title": "California extending genetic privacy protections to life and disability insurance on Jan. 1",
+          "url": "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss",
+          "publishedDate": "Mon, 28 Dec 2026 09:30:00 +0000",
+          "source": "statnews.com",
+          "summary": "A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers.",
+          "authors": "Megan Molteni"
+        },
+        {
           "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
           "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
           "publishedDate": "Sun, 27 Dec 2026 11:03:59 EST",
           "source": "sciencedaily.com",
           "summary": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its…",
-          "authors": ""
-        },
-        {
-          "title": "The mummy’s curse may be real, but it’s not supernatural",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm",
-          "publishedDate": "Sun, 27 Dec 2026 10:58:36 EST",
-          "source": "sciencedaily.com",
-          "summary": "The mummy’s curse may be more than an ancient legend, as scientists warn that mummified remains sold online could harbor dangerous fungal spores and toxic embalming chemicals. Inadequate safety precautions and largely unregulated…",
-          "authors": ""
-        },
-        {
-          "title": "Blocking just one protein supercharges the immune system against cancer",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
-          "publishedDate": "Sat, 26 Dec 2026 20:41:20 EST",
-          "source": "sciencedaily.com",
-          "summary": "Scientists have found that blocking a single protein can reprogram immune cells, dramatically enhancing their ability to recognize and destroy cancer. The discovery could lead to powerful new treatments that supercharge the body’s natural…",
-          "authors": ""
-        },
-        {
-          "title": "Autism’s many genetic causes may share a surprising biological connection",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
-          "publishedDate": "Sat, 26 Dec 2026 19:46:06 EST",
-          "source": "sciencedaily.com",
-          "summary": "Scientists have discovered that different autism-linked genetic mutations disrupt many of the same processes during early brain development in mice. Surprisingly, many of these disruptions appear to be temporary developmental delays,…",
-          "authors": ""
-        },
-        {
-          "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-          "publishedDate": "Sat, 26 Dec 2026 08:54:53 EST",
-          "source": "sciencedaily.com",
-          "summary": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially…",
-          "authors": ""
-        },
-        {
-          "title": "Scientists discover a surprising reason why your heart can’t heal itself",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
-          "publishedDate": "Sat, 26 Dec 2026 07:50:01 EST",
-          "source": "sciencedaily.com",
-          "summary": "Scientists have discovered that the machinery responsible for keeping the heart beating also actively prevents its muscle cells from regenerating. Unlocking this suppressed ability could eventually lead to new ways of repairing damaged…",
           "authors": ""
         }
       ]
