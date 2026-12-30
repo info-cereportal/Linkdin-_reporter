@@ -1,18 +1,75 @@
 {
-  "generatedAt": "2026-12-29T04:23:28.491Z",
+  "generatedAt": "2026-12-30T02:58:36.567Z",
   "schemaVersion": 1,
   "categories": {
     "papers": {
       "label": "最新論文",
       "sublabel": "rss.arxiv.org",
-      "itemCount": 0,
-      "items": []
+      "itemCount": 6,
+      "items": [
+        {
+          "title": "What Prediction Error Leaves Out: Computational tractability and the representation of visual relations",
+          "url": "https://arxiv.org/abs/2612.42707",
+          "publishedDate": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Two line segments may be tilted in the same or in opposite directions. Would an observer be equally accurate in comparing their orientations if the two line segments were selected simultaneously or one after the other? In the present work,…",
+          "authors": "Rakesh Sengupta"
+        },
+        {
+          "title": "Decoding image categories with low-density EEG and fNIRS",
+          "url": "https://arxiv.org/abs/2612.43525",
+          "publishedDate": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Noninvasive brain decoding, such as classifying seen images from brain activity, is relatively well developed with functional magnetic resonance imaging (fMRI) and to some extent also with magnetoencephalography (MEG). However, both…",
+          "authors": "Gao Wang, Yingying Huang, Lan Luo, Sayan Ghosh, Kevin J. Mitchell, Lars F. Muckli, Daniele Faccio"
+        },
+        {
+          "title": "Gradient-Free Cross-Subject Generalization in Intracortical Motor Decoding",
+          "url": "https://arxiv.org/abs/2612.43560",
+          "publishedDate": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Intracortical motor decoders translate neural activity recorded by implanted electrode arrays into intended movements, restoring control of cursors or prosthetic limbs to people with paralysis. Transferring such a decoder to a new subject…",
+          "authors": "Tommaso Boccato, Michał Olak, Margarida Sousa, Moein Khajehnejad, Forough Habibollahi, Francesco Sheiban, Matteo Ferrante"
+        },
+        {
+          "title": "What Must a Brain Simulation Retain to Preserve Experience?",
+          "url": "https://arxiv.org/abs/2612.43578",
+          "publishedDate": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Does phenomenal experience depend only on the function a brain computes, or also on how it is computed? We take experience as fundamental and assume that its structure corresponds to realized mathematical structure. We hypothesize that…",
+          "authors": "Giulio Ruffini"
+        },
+        {
+          "title": "The Stochastic Parrot Meets the Real Parrot: Cages, Xenopsychology, and the Problem of Recognizing Artificial Minds",
+          "url": "https://arxiv.org/abs/2612.43579",
+          "publishedDate": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Persistence against an authorized modification can provide some of the clearest evidence that a disposition is maintained by an artificial system rather than by its prompt, although what sustains it still has to be identified. In…",
+          "authors": "Elise Varaela Voltura, Shawn Hansen, Haihua Chen"
+        },
+        {
+          "title": "Interpretable Parameter-Space Mapping of Multiplexed Coding in a Two-Compartment Burst-Propagation Model",
+          "url": "https://arxiv.org/abs/2612.43580",
+          "publishedDate": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Single neurons can multiplex somatic and dendritic inputs through distinct event- and burst-related outputs. Identifying parameter regimes that support this coding is difficult because input, noise, and coupling parameters interact…",
+          "authors": "Yusheng Huang, Zhiqiang Zhao"
+        }
+      ]
     },
     "market": {
       "label": "MARKET / 産業動向",
       "sublabel": "statnews.com",
       "itemCount": 6,
       "items": [
+        {
+          "title": "3 questions about drug and addiction policy to watch",
+          "url": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss",
+          "publishedDate": "Tue, 29 Dec 2026 09:30:00 +0000",
+          "source": "statnews.com",
+          "summary": "Overdoses are back to pre-pandemic levels. But addiction experts worry about treatment cuts and new trends in the drug supply.",
+          "authors": "Theresa Gaffney"
+        },
         {
           "title": "STAT+: 3 hurdles to major health care reforms that could trip up the new Congress",
           "url": "https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/?utm_campaign=rss",
@@ -52,14 +109,6 @@
           "source": "statnews.com",
           "summary": "Robert F. Kennedy Jr. has two more years to press his promise to end the chronic disease epidemic.",
           "authors": "Isabella Cueto and Elizabeth Cooney"
-        },
-        {
-          "title": "STAT+: CDC releases plan to eliminate measles again — but says it will take years",
-          "url": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/?utm_campaign=rss",
-          "publishedDate": "Tue, 22 Dec 2026 17:01:52 +0000",
-          "source": "statnews.com",
-          "summary": "Public health leaders warn funding cuts and mixed messages on vaccines could hamper the plan to regain measles elimination status.",
-          "authors": "Daniel Payne"
         }
       ]
     },
@@ -68,6 +117,30 @@
       "sublabel": "statnews.com + sciencedaily.com",
       "itemCount": 6,
       "items": [
+        {
+          "title": "Popular sugar substitute linked to brain cell damage and increased stroke risk",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
+          "publishedDate": "Tue, 29 Dec 2026 11:28:00 EST",
+          "source": "sciencedaily.com",
+          "summary": "New laboratory research suggests that erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening the body’s natural ability to break down blood clots. Surprisingly, researchers…",
+          "authors": ""
+        },
+        {
+          "title": "Scientists discover a hidden weakness in drug-resistant breast cancer",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
+          "publishedDate": "Tue, 29 Dec 2026 04:46:34 EST",
+          "source": "sciencedaily.com",
+          "summary": "Scientists have uncovered a hidden weakness in breast cancers that develop resistance to standard treatments. Targeting this vulnerability slowed tumor growth and extended survival in preclinical models, offering hope for a new treatment…",
+          "authors": ""
+        },
+        {
+          "title": "3 questions about drug and addiction policy to watch",
+          "url": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss",
+          "publishedDate": "Tue, 29 Dec 2026 09:30:00 +0000",
+          "source": "statnews.com",
+          "summary": "Overdoses are back to pre-pandemic levels. But addiction experts worry about treatment cuts and new trends in the drug supply.",
+          "authors": "Theresa Gaffney"
+        },
         {
           "title": "How just 20 minutes of meditation could help you make fewer mistakes",
           "url": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
@@ -91,91 +164,76 @@
           "source": "sciencedaily.com",
           "summary": "Vitamin D could help reduce cancer deaths, but its benefits may depend on how much of the vitamin people already have. An extensive analysis of UK Biobank data suggests that correcting vitamin D deficiency could reduce cancer mortality by…",
           "authors": ""
-        },
-        {
-          "title": "A common eye health supplement could supercharge cancer treatments",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
-          "publishedDate": "Mon, 28 Dec 2026 05:42:26 EST",
-          "source": "sciencedaily.com",
-          "summary": "A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer immunotherapy more effective, though its benefits in patients…",
-          "authors": ""
-        },
-        {
-          "title": "California extending genetic privacy protections to life and disability insurance on Jan. 1",
-          "url": "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss",
-          "publishedDate": "Mon, 28 Dec 2026 09:30:00 +0000",
-          "source": "statnews.com",
-          "summary": "A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers.",
-          "authors": "Megan Molteni"
-        },
-        {
-          "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
-          "publishedDate": "Sun, 27 Dec 2026 11:03:59 EST",
-          "source": "sciencedaily.com",
-          "summary": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its…",
-          "authors": ""
         }
       ]
     },
     "aineuro": {
       "label": "AI for NEURO",
       "sublabel": "rss.arxiv.org + rss.arxiv.org",
-      "itemCount": 0,
-      "items": []
+      "itemCount": 6,
+      "items": [
+        {
+          "title": "A Kitchen Equipment Layout Optimization Method to Reduce Cooking Time Using Evolutionary Algorithms",
+          "url": "https://arxiv.org/abs/2612.41822",
+          "publishedDate": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "In food services establishments, reducing the cooking time for multiple menu items contributes to enhancing the service quality. In particular, the layout of kitchen equipment significantly affects cooking time. However, it is difficult to…",
+          "authors": "Harukana Maeda, Hiroyasu Matsushima, Tomoki Yoshihisa"
+        },
+        {
+          "title": "Large Language Model-Empowered Co-Evolutionary Model Merging for Neural Vehicle Routing Solvers",
+          "url": "https://arxiv.org/abs/2612.43551",
+          "publishedDate": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Neural Combinatorial Optimization (NCO) for multi-task Vehicle Routing Problems (VRPs) often struggles to balance specialization and generalization, as multi-task learning may sacrifice specialized capabilities due to negative transfer.…",
+          "authors": "Zikang Yu, Jiahai Wang, Jinbiao Chen, Zhanhong Fang, Junyi Luo, Yi Chen"
+        },
+        {
+          "title": "Neuron-like Material Chaos Enables Energy-Efficient Machine Learning",
+          "url": "https://arxiv.org/abs/2612.43577",
+          "publishedDate": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Chaos is ubiquitous in biological systems, from the bursting dynamics of individual neurons to the collective activity of neural networks. Yet its potential remains largely unexplored in brain2 inspired computing, raising the question of…",
+          "authors": "Vivek Dey, Jaise Johnson, Guna Sai Chintada, Pramod Yadav, Uddipan Ghosh, Shubham Kumar Parate, Anchal Chaudhary, Utkarsh Khandelwal, Anshu Pandey, Ankit Rao, Vini Gautam, Ritesh Agarwal, Nithin Nagaraj, Pavan Nukala"
+        },
+        {
+          "title": "Theory of Evolutionary Computation: What, Why, and Where To",
+          "url": "https://arxiv.org/abs/2612.44453",
+          "publishedDate": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Evolutionary computation is a classical subfield of artificial intelligence that studies evolutionary algorithms (EAs), a class of randomized heuristic optimization algorithms. Inspired by the principles of natural evolution, particularly…",
+          "authors": "Chao Qian"
+        },
+        {
+          "title": "Training Deep Networks as Teams of Reinforcement Learning Agents",
+          "url": "https://arxiv.org/abs/2612.41475",
+          "publishedDate": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Backpropagation powers modern deep learning, yet it requires a separate backward pass through differentiable activations, leaving biologically motivated rules behind at scale. Prior work introduced Weight Maximization (WM), a local,…",
+          "authors": "Stephen Chung, Wenyu Du"
+        },
+        {
+          "title": "Toward Intelligence-as-a-Resource in Physical AI: Definition, Metrics, and Framework",
+          "url": "https://arxiv.org/abs/2612.41705",
+          "publishedDate": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "In physical AI systems, intelligence is delivered under dynamic resource, environmental, and task conditions. The intelligence a system can provide during operation is therefore not a fixed property of the deployed model. Current AI…",
+          "authors": "Ning Li, Xin Yuan, Quan Chen, Wenchao Xu, Song Guo, Haijun Zhang"
+        }
+      ]
     },
     "bci": {
       "label": "BCI / ニューラルインターフェース",
       "sublabel": "techcrunch.com + rss.arxiv.org +1",
-      "itemCount": 6,
+      "itemCount": 1,
       "items": [
         {
-          "title": "BrainQ aims to cure stroke and spinal cord injuries through mind-reader tech",
-          "url": "https://techcrunch.com/2018/02/27/brainq-aims-to-cure-stroke-and-spinal-cord-injuries-through-mind-reader-tech/",
-          "publishedDate": "Tue, 27 Feb 2018 18:34:06 +0000",
-          "source": "techcrunch.com",
-          "summary": "Israel-based BrainQ is a new neurotech startup hoping to take on brain-computer interface (BCI) companies Kernel and Neuralink. But it's early days in this industry, including for BrainQ, which plans to use a non-surgically embedded EEG…",
-          "authors": "Sarah Buhr"
-        },
-        {
-          "title": "Elon Musk-backed Neuralink to detail its progress on upgrading the brain to keep pace with AI",
-          "url": "https://techcrunch.com/2019/07/12/elon-musk-backed-neuralink-to-detail-its-progress-on-upgrading-the-brain-to-keep-pace-with-ai/",
-          "publishedDate": "Fri, 12 Jul 2019 14:02:04 +0000",
-          "source": "techcrunch.com",
-          "summary": "Elon Musk&#8217;s brain computer interface (BCI) venture Neuralink will provide some more insight into what they&#8217;ve been working on for the past two years, during which time we&#8217;ve heard very little in the way of updates on…",
-          "authors": "Darrell Etherington"
-        },
-        {
-          "title": "Neuralink human testing has reportedly received one FDA rejection already",
-          "url": "https://techcrunch.com/2023/03/02/neuralink-human-testing-has-reportedly-received-one-fda-rejection-already/",
-          "publishedDate": "Thu, 02 Mar 2023 18:15:34 +0000",
-          "source": "techcrunch.com",
-          "summary": "Neuralink&#8217;s ambition to provide a brain-computer interface orders of magnitude better than what&#8217;s out there now has hit headwinds with the FDA, Reuters reports. The agency reportedly rejected the company&#8217;s application to…",
-          "authors": "Devin Coldewey"
-        },
-        {
-          "title": "Elon Musk sets update on brain-computer interface company Neuralink for August 28",
-          "url": "https://techcrunch.com/2020/07/09/elon-musk-sets-update-on-brain-computer-interface-company-neuralink-for-august-28/",
-          "publishedDate": "Thu, 09 Jul 2020 12:59:03 +0000",
-          "source": "techcrunch.com",
-          "summary": "Elon Musk said on Twitter this week that Neuralink, the company he founded in 2016 to develop computer-brain interfaces for the explicit purpose of helping humans keep pace with advanced artificial intelligence, will provide an update on…",
-          "authors": "Darrell Etherington"
-        },
-        {
-          "title": "Researchers create first mind-controlled robot arm that works well without surgery",
-          "url": "https://techcrunch.com/2019/06/20/researchers-create-first-mind-controlled-robot-arm-that-works-well-without-surgery/",
-          "publishedDate": "Thu, 20 Jun 2019 17:19:21 +0000",
-          "source": "techcrunch.com",
-          "summary": "Carnegie Mellon researchers working with peers from the University of Minnesota have made a big breakthrough in brain-computer interface (BCI) and robotic technology: They&#8217;ve developed a way for a person to control a robot arm with…",
-          "authors": "Darrell Etherington"
-        },
-        {
-          "title": "After Neuralink, Max Hodak is building something even wilder",
-          "url": "https://techcrunch.com/2025/12/05/after-neuralink-max-hodak-is-building-something-stranger/",
-          "publishedDate": "Fri, 05 Dec 2025 12:56:47 +0000",
-          "source": "techcrunch.com",
-          "summary": "\"You could really, in a very fundamental sense, talk about redrawing the border around a brain,\" Hodak says, \"possibly to include four hemispheres, or a device, or a whole group of people.\"",
-          "authors": "Connie Loizos"
+          "title": "Improved SOCP Relaxation for SRI-Unknown Emitter Localization Using a Moving Receiver",
+          "url": "https://arxiv.org/abs/2612.41827",
+          "publishedDate": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Employing a single moving receiver for emitter localization offers numerous advantages, including low cost, ease of implementation, and elimination of clock synchronization. A novel localization method is proposed for a stationary emitter…",
+          "authors": "Sining Liu, Yaxing Yu, Jiayi Zhao, Zhiguo Shi, Guisheng Liao"
         }
       ]
     }

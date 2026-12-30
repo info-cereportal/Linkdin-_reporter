@@ -1,24 +1,27 @@
 {
-  "generatedAt": "2026-12-29T04:23:27.871Z",
-  "date": "2026-12-29",
-  "topic": "深層学習と学習",
-  "templateName": "future-vision",
+  "generatedAt": "2026-12-30T02:58:35.843Z",
+  "date": "2026-12-30",
+  "topic": "神経ダイナミクスと学習",
+  "templateName": "neuro-ai-bridge",
   "riskScore": 0,
-  "paperTitle": "Machine and deep learning for packing-based polymorphic malware detection: a KDD-based statistical and risk framework.",
-  "paperLink": "https://pubmed.ncbi.nlm.nih.gov/43249663/",
-  "formatted": "研究者もエンジニアも、この論文は必読です。\n\n2030年の脳科学は、今とは全く違う風景になる。\n\nその布石の一つが、\n深層学習と学習の最新研究です。\n\n🔬 深層学習 × 学習 × 畳み込みニューラルネットワーク(CNN) × Transformer\n\n📊 注目すべきデータ：\n→ Random Forest and XGBoost achieved the best results (F1-score 0.943&#x202f;&#xb1;&#x202f;0.006 and 0.943&#x202f;&#xb1;&#x202f;0.008; ROC-AUC 0.980 for both) and showed no...\n→ Cochran's Q confirmed overall differences in correctness (Q&#x202f;=&#x202f;322.83, df&#x202f;=&#x202f;5, p&#x202f;<&#x202f;0.001), and 13 of 15 pairwise comparisons were...\n\nこの研究が切り開く可能性：\n\n→ より精密なAIアーキテクチャの設計\n→ 神経疾患の早期診断・介入戦略\n→ ヒトの認知能力の理解と拡張\n\n基礎研究の一報が、\nこれだけの応用可能性を秘めている。\n\n研究者もエンジニアも、この流れは見逃せません。\n\n📄 Machine and deep learning for packing-based polymorphic malware detection: a KDD-based statistical and risk framework.\n🔗 https://pubmed.ncbi.nlm.nih.gov/43249663/\n\n---\n\nこの研究に衝撃を受けたのは私だけでしょうか？コメントで教えてください。\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #神経科学 #ニューロテック",
-  "summaryJP": "深層学習と学習 — 次世代へ続く布石（ニューロAI・計算論）",
-  "paperAuthors": "Liset S Rodriguez-Baca, Carlos F Cruzado, Katherine Delgado-Paucar, Ronny Ivan Gonzales Medina, Javier Linkolk L&#xf3;pez-Gonzales",
-  "publishedDate": "2026-12-28",
-  "paperId": "43249663",
-  "paperSource": "pubmed",
-  "themeArea": "ニューロAI・計算論",
+  "paperTitle": "Structured Learning of Behaviorally Relevant Neural Dynamics in Multimodal Neural Time-series",
+  "paperLink": "https://arxiv.org/abs/2611.05167",
+  "figureUrl": "https://arxiv.org/html/2611.05167/2611.05167v2/Figures/monkeys-01.png",
+  "formatted": "研究者もエンジニアも、この論文は必読です。\n\n脳科学とAI——その境界線が消えつつある。\n\n神経ダイナミクスと学習に関する本研究が、\n両分野を橋渡しする決定的な知見を示しています。\n\n🔬 神経ダイナミクス × 学習\n\n> Multimodal neural data can enable a more complete understanding of brain dynamics underlying behavior. Modalities such as neuronal spiking activity, local field potentials (LFPs), and behavioral signals capture diverse spatiotemporal aspects of brain processes.\n\n注目すべきは、\n脳の情報処理原理と\n最新のAIアルゴリズムの間に\n驚くほどの類似性が見られること。\n\n神経デコーディングの知見が\n次世代の計算モデルを設計するヒントになる。\nこの研究はその仮説を強力に支持しています。\n\n神経科学者とAIエンジニア、\n今こそ対話が必要な時です。\n\n📄 Structured Learning of Behaviorally Relevant Neural Dynamics in Multimodal Neural Time-series\n🔗 https://arxiv.org/abs/2611.05167\n\n---\n\n保存して後で読み返す価値がある研究です。いいね＆シェアで広めてください。\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #認知科学 #NeuralDecoding",
+  "summaryJP": "神経ダイナミクスと学習 — 脳科学とAIをつなぐ研究（神経デコーディング）",
+  "paperAuthors": "Parastoo Azizeddin, Eray Erturk, Maryam M. Shanechi",
+  "publishedDate": "Tue, 29 Dec 2026 00:00:00 -0500",
+  "paperId": "2611.05167",
+  "paperSource": "arxiv",
+  "themeArea": "神経デコーディング",
   "jpKeywords": [
-    "深層学習",
-    "学習",
-    "畳み込みニューラルネットワーク(CNN)",
-    "Transformer"
+    "神経ダイナミクス",
+    "学習"
   ],
-  "abstractExcerpt": "Packing and encryption allow a single malicious program to be distributed in many syntactically different forms, which weakens signature-based detection and makes packing a practical source of polymorphism. This study compared six…",
-  "figureUrls": []
+  "abstractExcerpt": "Multimodal neural data can enable a more complete understanding of brain dynamics underlying behavior. Modalities such as neuronal spiking activity, local field potentials (LFPs), and behavioral signals capture diverse spatiotemporal…",
+  "figureUrls": [
+    "https://arxiv.org/html/2611.05167/2611.05167v2/Figures/monkeys-01.png",
+    "https://arxiv.org/html/2611.05167/2611.05167v2/Figures/sabes_results_same_timescales_with_latents_updated.png",
+    "https://arxiv.org/html/2611.05167/2611.05167v2/Figures/figure_baselines-01.png"
+  ]
 }

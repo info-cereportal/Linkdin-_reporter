@@ -1,5 +1,32 @@
 [
   {
+    "generatedAt": "2026-12-30T02:58:35.843Z",
+    "date": "2026-12-30",
+    "topic": "神経ダイナミクスと学習",
+    "templateName": "neuro-ai-bridge",
+    "riskScore": 0,
+    "paperTitle": "Structured Learning of Behaviorally Relevant Neural Dynamics in Multimodal Neural Time-series",
+    "paperLink": "https://arxiv.org/abs/2611.05167",
+    "figureUrl": "https://arxiv.org/html/2611.05167/2611.05167v2/Figures/monkeys-01.png",
+    "formatted": "研究者もエンジニアも、この論文は必読です。\n\n脳科学とAI——その境界線が消えつつある。\n\n神経ダイナミクスと学習に関する本研究が、\n両分野を橋渡しする決定的な知見を示しています。\n\n🔬 神経ダイナミクス × 学習\n\n> Multimodal neural data can enable a more complete understanding of brain dynamics underlying behavior. Modalities such as neuronal spiking activity, local field potentials (LFPs), and behavioral signals capture diverse spatiotemporal aspects of brain processes.\n\n注目すべきは、\n脳の情報処理原理と\n最新のAIアルゴリズムの間に\n驚くほどの類似性が見られること。\n\n神経デコーディングの知見が\n次世代の計算モデルを設計するヒントになる。\nこの研究はその仮説を強力に支持しています。\n\n神経科学者とAIエンジニア、\n今こそ対話が必要な時です。\n\n📄 Structured Learning of Behaviorally Relevant Neural Dynamics in Multimodal Neural Time-series\n🔗 https://arxiv.org/abs/2611.05167\n\n---\n\n保存して後で読み返す価値がある研究です。いいね＆シェアで広めてください。\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #認知科学 #NeuralDecoding",
+    "summaryJP": "神経ダイナミクスと学習 — 脳科学とAIをつなぐ研究（神経デコーディング）",
+    "paperAuthors": "Parastoo Azizeddin, Eray Erturk, Maryam M. Shanechi",
+    "publishedDate": "Tue, 29 Dec 2026 00:00:00 -0500",
+    "paperId": "2611.05167",
+    "paperSource": "arxiv",
+    "themeArea": "神経デコーディング",
+    "jpKeywords": [
+      "神経ダイナミクス",
+      "学習"
+    ],
+    "abstractExcerpt": "Multimodal neural data can enable a more complete understanding of brain dynamics underlying behavior. Modalities such as neuronal spiking activity, local field potentials (LFPs), and behavioral signals capture diverse spatiotemporal…",
+    "figureUrls": [
+      "https://arxiv.org/html/2611.05167/2611.05167v2/Figures/monkeys-01.png",
+      "https://arxiv.org/html/2611.05167/2611.05167v2/Figures/sabes_results_same_timescales_with_latents_updated.png",
+      "https://arxiv.org/html/2611.05167/2611.05167v2/Figures/figure_baselines-01.png"
+    ]
+  },
+  {
     "generatedAt": "2026-12-29T04:23:27.871Z",
     "date": "2026-12-29",
     "topic": "深層学習と学習",
@@ -1218,37 +1245,6 @@
     "figureUrls": [
       "https://arxiv.org/html/2611.10617/2611.10617v1/fig9_method_b.png",
       "https://arxiv.org/html/2611.10617/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg=="
-    ]
-  },
-  {
-    "generatedAt": "2026-11-10T04:17:19.045Z",
-    "date": "2026-11-10",
-    "topic": "ニューロフィードバックとクローズドループ制御",
-    "templateName": "three-insights",
-    "riskScore": 0,
-    "paperTitle": "Multimodal Physiological Decoding Reveals Individualized Arousal Dynamics in Closed-Loop Neurofeedback",
-    "paperLink": "https://arxiv.org/abs/2610.04113",
-    "figureUrl": "https://arxiv.org/html/2610.04113/2610.04113v2/figure_1.png",
-    "formatted": "10年後「あの論文が転換点だった」と言われるかもしれない。\n\nこの研究から得られる3つの重要な示唆。\n\nニューロフィードバックとクローズドループ制御の最新成果を整理しました。\n\n🔬 ニューロフィードバック × クローズドループ制御 × ブレイン・コンピュータ・インターフェース(BCI) × 深層学習\n\n📊 注目すべきデータ：\n→ The peripheral decoder had a within-subject AUC of 93.0%.\n→ The EEG-only decoder had 85.2% and the FBCSP decoder had 79.8%.\n→ Per-trial deviations from this trajectory predicted performance (r = -0.28 to -0.24, p < 0.01).\n\n①【方法論の革新】\nこの研究が採用したアプローチ自体が、\nBCI・ニューラルインターフェースの今後の標準になり得る。\n\n②【分野横断の波及効果】\n神経科学に留まらず、\nAI設計やデータサイエンスへの応用可能性が高い。\n\n③【未解決の問い】\nこの成果が新たに投げかける問いにも注目すべき。\n次のブレイクスルーの種はここにある。\n\n📄 Multimodal Physiological Decoding Reveals Individualized Arousal Dynamics in Closed-Loop Neurofeedback\n🔗 https://arxiv.org/abs/2610.04113\n\n---\n\n異論・反論も大歓迎。あなたの見解を聞かせてください。\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #ニューロテック #NeuralDecoding",
-    "summaryJP": "ニューロフィードバックとクローズドループ制御 — 注目すべき3つの示唆（BCI・ニューラルインターフェース）",
-    "paperAuthors": "Anirudh Natarajan, Paul Sajda",
-    "publishedDate": "Mon, 09 Nov 2026 00:00:00 -0500",
-    "paperId": "2610.04113",
-    "paperSource": "arxiv",
-    "themeArea": "BCI・ニューラルインターフェース",
-    "jpKeywords": [
-      "ニューロフィードバック",
-      "クローズドループ制御",
-      "ブレイン・コンピュータ・インターフェース(BCI)",
-      "深層学習",
-      "学習",
-      "EEG"
-    ],
-    "abstractExcerpt": "Most arousal-based brain-computer interfaces (BCIs) use EEG to decode cognitive state. But arousal is an autonomic process. We examined if peripheral physiological signals give a better decode of task-related arousal. We used a public…",
-    "figureUrls": [
-      "https://arxiv.org/html/2610.04113/2610.04113v2/figure_1.png",
-      "https://arxiv.org/html/2610.04113/2610.04113v2/figure_2.png",
-      "https://arxiv.org/html/2610.04113/2610.04113v2/figure_3.png"
     ]
   }
 ]
