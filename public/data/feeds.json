@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T03:02:31.630Z",
+  "generatedAt": "2027-01-01T03:11:39.222Z",
   "schemaVersion": 1,
   "categories": {
     "papers": {
@@ -8,52 +8,52 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "Robustness of pinwheel stabilization by long-range interactions",
-          "url": "https://arxiv.org/abs/2612.45576",
-          "publishedDate": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "title": "Towards Sex and Gender Equity in Brain Foundation Models: Going Beyond Data Balance",
+          "url": "https://arxiv.org/abs/2612.47243",
+          "publishedDate": "Thu, 31 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Neurons in the mammalian primary visual cortex (V1) are often preferentially driven by only one of the two eyes and respond best to oriented bar stimuli at a particular position in the visual field. Most carnivorans and primates exhibit…",
-          "authors": "Fred Wolf, Kerstin E. Schmidt, Wolfgang Keil"
+          "summary": "Brain foundation models (BFMs) learn general representations of brain structure and function from vast collections of scans and recordings. By design, a single BFM serves as the backbone of numerous scientific and clinical applications.…",
+          "authors": "Karim Jerbi, Vanessa Hadid, Maroussia Lévesque, Islem Rekik, Tegan Maharaj, Robert-Paul Juster"
         },
         {
-          "title": "A high-performance language neuroprosthesis using precentral gyrus activity",
-          "url": "https://arxiv.org/abs/2612.46087",
-          "publishedDate": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "title": "Discrimination-guided experiments reveal hidden differences among competing models of human visual cortex",
+          "url": "https://arxiv.org/abs/2612.48753",
+          "publishedDate": "Thu, 31 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Many people with language disorders, including poststroke aphasia, are unlikely to benefit from neuroprostheses that decode only speech-motor neural correlates. This motivates developing neuroprostheses that can decode a wide range of…",
-          "authors": "Zachery M. Fogg (University of California, Davis - Department of Neurological Surgery), Nicholas S. Card (University of California, Davis - Department of Neurological Surgery), Jeremy D. Yeaton (University of California, Davis - Department of Neurological Surgery), Carrina Iacobacci (University of California, Davis - Department of Neurological Surgery), Tiffany Brailow (University of California, Davis - Department of Neurological Surgery), Beatrice Lowman (University of California, Davis - Department of Neurological Surgery), Leigh R. Hochberg (Center for Neurotechnology and Neurorecovery, Department of Neurology, Neuroscience Institute, Mass General Brigham, Harvard Medical School, Boston, MA, School of Engineering and Carney Institute for Brain Science, Brown University, Providence, RI, USA, VA Center for Neurorestoration and Neurotechnology, Rehabilitation Research Development and Translation Service, Department of Veterans Affairs, Providence, RI, USA), David M. Brandman (University of California, Davis - Department of Neurological Surgery), Sergey D. Stavisky (University of California, Davis - Department of Neurological Surgery)"
+          "summary": "Deep neural networks have emerged as powerful models of human cortical representation, and comparing their predictions with brain responses promises to reveal the computational principles underlying neural processing. However, even vastly…",
+          "authors": "Johannes Roth, Josefine Zerbe, Heiko H. Schütt, Colin Conwell, Nikolaus Kriegeskorte, Martin N. Hebart, Tal Golan"
         },
         {
-          "title": "An analytically tractable spiking neuron model with tunable bandwidth and efficiency of population coding",
-          "url": "https://arxiv.org/abs/2612.46501",
-          "publishedDate": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+          "url": "https://arxiv.org/abs/2612.49156",
+          "publishedDate": "Thu, 31 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Cortical neurons can transmit fast changing signals efficiently and faithfully at the level of cortical populations. Experiments have firmly established that in many neuron populations the cutoff fre- quencies of such population codes are…",
-          "authors": "Wei Wei, Andreas Neef, Fred Wolf"
+          "summary": "Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning…",
+          "authors": "Mu Nan, Changmin Chen, Chenghan Xie, Yujie Sun, Yiheng Zhang, Chunfeng Song, Michael Häusser, Zhiguo Zhang, He Cui, Andrew F. Luo"
         },
         {
-          "title": "Content and context in a computational model of cortical hierarchy",
-          "url": "https://arxiv.org/abs/2612.46620",
-          "publishedDate": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "title": "Modelling upper-limb task-space motion trajectories via elliptic paths and dynamical-system-generated velocity profiles",
+          "url": "https://arxiv.org/abs/2612.48288",
+          "publishedDate": "Thu, 31 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "How can cortical areas with a similar internal organisation perform such different computations? We develop a model in which a cortical area consists of minicolumns that describe the same range of patterns in different contexts.…",
-          "authors": "Vasily Morzhakov"
-        },
-        {
-          "title": "Emergence of Consciousness Traits in a SLM",
-          "url": "https://arxiv.org/abs/2612.46902",
-          "publishedDate": "Wed, 30 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "A small language model developed narrow forms of four traits of consciousness simply by learning to predict a simulated world, without ever being taught or rewarded for them. The four traits are access (using a fact from earlier),…",
-          "authors": "Shailesh Rana"
-        },
-        {
-          "title": "Revealing Structure in Movement Variability: A Multi-Domain Analysis of Human Upper-Limb 3D Transport Trajectories",
-          "url": "https://arxiv.org/abs/2612.47174",
-          "publishedDate": "Wed, 30 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Human movement variability is often treated as noise, yet it reflects structured and intrinsic properties of motor control. This study investigates the structure of variability in 3D hand trajectories during center-out transport tasks. We…",
+          "summary": "We present a novel model for human upper-limb movements in 3D task-space. Its suitability is demonstrated in an easily reproducible center-out task of transporting an object over a table, providing an averaged positional precision of about…",
           "authors": "Tim Sziburis, Susanne Blex, Tobias Glasmachers, Ioannis Iossifidis"
+        },
+        {
+          "title": "Toward Default Mode Network Connectivity-Guided Frequency Selection for taVNS in Major Depressive Disorder",
+          "url": "https://arxiv.org/abs/2612.48706",
+          "publishedDate": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Background: Transcutaneous auricular vagus nerve stimulation (taVNS) is a promising non-invasive intervention for major depressive disorder (MDD). However, stimulation frequencies are typically fixed across patients, despite considerable…",
+          "authors": "Sarah Alizadeh, José C. García Alanis, Svenja Jule Francke, Dorian Kock, Hamed Nili, Clara Nittel, Alexander von Lühmann, Ina Kluge, Sharmili Edwin Thanarajah, Andreas Jansen, Christoph Mulert, Benjamin Straube, Tilo Kircher, Hamidreza Jamalabadi, Felix P. Bernhard"
+        },
+        {
+          "title": "MtReNIRS: A Self-Supervised Foundation Model for Transferable Neurovascular Representations",
+          "url": "https://arxiv.org/abs/2610.36159",
+          "publishedDate": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "arxiv.org",
+          "summary": "Functional near-infrared spectroscopy (fNIRS) offers a promising approach for monitoring the hemodynamic correlates of neural activity in naturalistic settings. However, existing modeling methods for fNIRS are largely confined to…",
+          "authors": "Tony Chae, Kleanthis Avramidis, Dimitra Emmanouilidou, Ivan J. Tashev"
         }
       ]
     },
@@ -62,6 +62,30 @@
       "sublabel": "statnews.com",
       "itemCount": 6,
       "items": [
+        {
+          "title": "3 trends to watch in trust in science",
+          "url": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/?utm_campaign=rss",
+          "publishedDate": "Thu, 31 Dec 2026 09:30:00 +0000",
+          "source": "statnews.com",
+          "summary": "The year ahead will provide clues to whether efforts to restore trust in science and public health are paying off",
+          "authors": "Nicholas Florko"
+        },
+        {
+          "title": "STAT+: Inside one doctor’s efforts to preserve the lost art of breech births",
+          "url": "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/?utm_campaign=rss",
+          "publishedDate": "Thu, 31 Dec 2026 09:30:00 +0000",
+          "source": "statnews.com",
+          "summary": "One of the last doctors in the U.S. to offer women with breech babies an alternative to a C-section is planning to retire. Who will take her place?",
+          "authors": "Naomi Martin — Boston Globe"
+        },
+        {
+          "title": "STAT+: The top medical advances of 2026",
+          "url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss",
+          "publishedDate": "Thu, 31 Dec 2026 09:30:00 +0000",
+          "source": "statnews.com",
+          "summary": "By any measure, 2026 was a banner year for medical innovation.",
+          "authors": "Matthew Herper"
+        },
         {
           "title": "8 charts that show just how broken the U.S. health insurance system really is",
           "url": "https://www.statnews.com/2026/12/30/broken-us-healthcare-explained-8-charts-stat-series-out-of-pocket-out-of-reach/?utm_campaign=rss",
@@ -85,30 +109,6 @@
           "source": "statnews.com",
           "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
           "authors": "Daniel Payne"
-        },
-        {
-          "title": "STAT+: Inside Ron Wyden’s evolution on &#8216;Medicare for All&#8217;",
-          "url": "https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/?utm_campaign=rss",
-          "publishedDate": "Thu, 24 Dec 2026 09:30:00 +0000",
-          "source": "statnews.com",
-          "summary": "Wyden is teaming up with Sanders to push for a much larger government role in health care.",
-          "authors": "John Wilkerson"
-        },
-        {
-          "title": "New vaccine tested in mice may prevent stomach cancer",
-          "url": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/?utm_campaign=rss",
-          "publishedDate": "Wed, 23 Dec 2026 19:00:00 +0000",
-          "source": "statnews.com",
-          "summary": "H. pylori infection is the leading risk factor for gastric cancer. Scientists tested a vaccine in mice that prevented the bacteria from causing cancer.",
-          "authors": "Angus Chen"
-        },
-        {
-          "title": "How health insurance decides who deserves care and coverage",
-          "url": "https://www.statnews.com/2026/12/23/health-enws-how-health-insurance-systematically-fails-us/?utm_campaign=rss",
-          "publishedDate": "Wed, 23 Dec 2026 14:38:55 +0000",
-          "source": "statnews.com",
-          "summary": "Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. Then, when he turned to UnitedHealth for rehab care, everything changed.",
-          "authors": "Theresa Gaffney"
         }
       ]
     },
@@ -118,52 +118,52 @@
       "itemCount": 6,
       "items": [
         {
+          "title": "Scientists identify nearly 500 chemicals in pesticides that may increase breast cancer risk",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm",
+          "publishedDate": "Thu, 31 Dec 2026 12:11:49 EST",
+          "source": "sciencedaily.com",
+          "summary": "Scientists have identified nearly 500 chemicals used in pesticide products that may increase breast cancer risk, many of which receive limited safety scrutiny. The discovery raises troubling questions about everyday chemical exposures as…",
+          "authors": ""
+        },
+        {
+          "title": "A tiny chip reveals a hidden weakness in a rare kidney cancer",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261230080903.htm",
+          "publishedDate": "Thu, 31 Dec 2026 09:14:30 EST",
+          "source": "sciencedaily.com",
+          "summary": "Tiny tumor-on-a-chip models have revealed that two genetically similar cancers use surprisingly different strategies to secure their blood supply. The discovery exposes a hidden dependency in a rare kidney cancer that could point to new…",
+          "authors": ""
+        },
+        {
+          "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+          "publishedDate": "Thu, 31 Dec 2026 05:27:35 EST",
+          "source": "sciencedaily.com",
+          "summary": "Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties. The discovery could unlock sustainable production of valuable natural compounds that have long been…",
+          "authors": ""
+        },
+        {
+          "title": "3 trends to watch in trust in science",
+          "url": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/?utm_campaign=rss",
+          "publishedDate": "Thu, 31 Dec 2026 09:30:00 +0000",
+          "source": "statnews.com",
+          "summary": "The year ahead will provide clues to whether efforts to restore trust in science and public health are paying off",
+          "authors": "Nicholas Florko"
+        },
+        {
+          "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
+          "publishedDate": "Wed, 30 Dec 2026 23:05:50 EST",
+          "source": "sciencedaily.com",
+          "summary": "Scientists have discovered rare DNA molecules capable of identifying elusive “zombie cells” linked to aging and numerous diseases. The breakthrough in mouse cells could pave the way for therapies that selectively target these problematic…",
+          "authors": ""
+        },
+        {
           "title": "The secret to exercise’s brain-protecting power may be hiding in your blood",
           "url": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
           "publishedDate": "Wed, 30 Dec 2026 11:10:10 EST",
           "source": "sciencedaily.com",
           "summary": "Scientists have discovered that exercise enriches tiny circulating particles with a muscle-produced protein that helps protect memory. These particles improved memory in aging mice and prevented Alzheimer’s-related memory deficits in…",
           "authors": ""
-        },
-        {
-          "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
-          "publishedDate": "Wed, 30 Dec 2026 09:13:57 EST",
-          "source": "sciencedaily.com",
-          "summary": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference,…",
-          "authors": ""
-        },
-        {
-          "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
-          "publishedDate": "Wed, 30 Dec 2026 08:40:21 EST",
-          "source": "sciencedaily.com",
-          "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve…",
-          "authors": ""
-        },
-        {
-          "title": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
-          "publishedDate": "Wed, 30 Dec 2026 07:56:44 EST",
-          "source": "sciencedaily.com",
-          "summary": "A simple blood test accurately detected a hallmark of Alzheimer’s disease and pointed to the correct diagnosis in roughly three out of four cases that doctors initially got wrong. The FDA-cleared test could help patients get answers…",
-          "authors": ""
-        },
-        {
-          "title": "How low should your blood pressure go? Researchers make the case for going lower",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261222034139.htm",
-          "publishedDate": "Wed, 30 Dec 2026 06:38:12 EST",
-          "source": "sciencedaily.com",
-          "summary": "Targeting a systolic blood pressure below 120 mm Hg could prevent more heart attacks, strokes, and cases of heart failure, even when blood pressure measurements are imperfect. Researchers found that the overall health benefits outweighed…",
-          "authors": ""
-        },
-        {
-          "title": "STAT+: 3 key issues to watch at the FDA in 2027",
-          "url": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/?utm_campaign=rss",
-          "publishedDate": "Wed, 30 Dec 2026 09:30:00 +0000",
-          "source": "statnews.com",
-          "summary": "Bernie Sanders is in charge of a crucial funding bill. And the rise of AI presents major challenges.",
-          "authors": "Margaret Manto"
         }
       ]
     },
@@ -173,52 +173,52 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "A Living Bibliography of Learning Classifier Systems",
-          "url": "https://arxiv.org/abs/2612.45482",
-          "publishedDate": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "title": "Synchronous Cooperation of Optimizers: A method-agnostic framework for hybridizing population-based optimization methods",
+          "url": "https://arxiv.org/abs/2612.47271",
+          "publishedDate": "Thu, 31 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "The most extensive earlier bibliography of learning classifier systems (LCSs) covers publications up to 2014. Subsequent reviews have largely concentrated on particular research topics or short periods. We present a living bibliography of…",
-          "authors": "Olgierd Unold"
+          "summary": "Most hybrid metaheuristics are tailored to specific optimization method combinations. In this paper we study Synchronous Cooperation of Optimizers (SynCO), a novel parameter-free scheme implemented as part of the Python library Indago,…",
+          "authors": "Sini\\vsa Dru\\vzeta"
         },
         {
-          "title": "Same Weights, Different Dynamics: From an Ergodic Model with Descending Neurons to Its Spiking Realization",
-          "url": "https://arxiv.org/abs/2612.45668",
-          "publishedDate": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "title": "StreamDNA: Zero-Retrain Scaling, Activity-Normalized Plasticity, and Event-Driven Metabolic Digital Phylogeny from a 1-KB Two-Cell Genome",
+          "url": "https://arxiv.org/abs/2612.47639",
+          "publishedDate": "Thu, 31 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "In the five-unit descending neuron network of Gattuso et al. for the walking fruit fly, baseline walking before the presentation of an attractive odor and local search after odor loss correspond to two values of the contralateral…",
-          "authors": "Bogdan Udrea, Minda Myers, Tetiana Grinberg, Kevin Schmidt"
+          "summary": "Can an evolved local learning rule transfer to larger networks and unfamiliar bodies without retraining? We study five generations of StreamDNA using three evolutionary seeds per arm. Widening a frozen 2,560-byte rule from 64 to 2,048…",
+          "authors": "Yaonan Qu"
         },
         {
-          "title": "The NSGA-II Struggles to Approximate Pareto Fronts Beyond Two Objectives",
-          "url": "https://arxiv.org/abs/2612.46421",
-          "publishedDate": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "title": "Effect of genuine diversity-driven multiobjectivisation of individual-level operator selection in single-objective SHADE",
+          "url": "https://arxiv.org/abs/2612.47740",
+          "publishedDate": "Thu, 31 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "The non-dominated sorting genetic algorithm II (NSGA-II) is one of the most widely used multi-objective evolutionary algorithms (MOEAs). Recent theoretical studies have revealed its difficulties in covering entire Pareto fronts beyond two…",
-          "authors": "Jialin Tu, Weijie Zheng, Benjamin Doerr"
+          "summary": "Differential Evolution algorithms are susceptible to premature population convergence due to loss of diversity. Although adaptive operator selection can mitigate this issue, balancing fitness improvement and diversity preservation remains…",
+          "authors": "M\\uad\\ualina Andreea Mitran-Ene, Daniela Zaharie, Fabio Caraffini, Anna V. Kononova"
         },
         {
-          "title": "Benchmarking Neural Combinatorial Optimisation against Evolutionary and Local Search Methods for Multi-Objective Optimisation",
-          "url": "https://arxiv.org/abs/2612.46726",
-          "publishedDate": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "title": "Quantum-Inspired Optimization for Heterogeneous Drone Swarm Allocation in Complex Mountainous Terrain",
+          "url": "https://arxiv.org/abs/2612.48063",
+          "publishedDate": "Thu, 31 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Over the last decade, neural combinatorial optimisation (NCO) has emerged as a new paradigm for solving multi-objective combinatorial optimisation problems (MOCOPs). However, how NCO performs compared with traditional search methods (e.g.,…",
-          "authors": "Yinchu Feng, Qiuyue Liu, Zimin Liang, Chengrui Gao, Leandro L. Minku, Chao Qian, Miqing Li"
+          "summary": "Coordinated deployment of heterogeneous uncrewed aerial vehicle (UAV) swarms for suppression of enemy air defenses (SEAD) requires solving two tightly coupled problems: generating terrain-masked flight trajectories through mountainous…",
+          "authors": "Anoop A, Aditya Singh, Abhishek Chopra, Rut Lineswala, Kandula Eswara Sai Kumar"
         },
         {
-          "title": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
-          "url": "https://arxiv.org/abs/2612.47041",
-          "publishedDate": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "title": "Fully asynchronous simulation of sparse spiking networks",
+          "url": "https://arxiv.org/abs/2612.48624",
+          "publishedDate": "Thu, 31 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Mistral 5 Nano is a 95.2B-parameter language model that needs 58 GB in native 4-bit precision--nearly twice the 32 GB memory of a consumer RTX 5090. Spilling weights to system RAM collapses speed to 3.3 tok/s. Yet shrinking the routed…",
-          "authors": "Chafik Moucharaf, Ashish Gupta, Prayush Adhikari"
+          "summary": "Conventional Spiking Neural Network (SNN) simulators use a globally synchronised, time-stepped execution model: neuron states advance in discrete time steps, after which spikes generated during the step are communicated to all connected…",
+          "authors": "Leo Nguyen, Francisco Ferreira Ruiz, Anand Subramoney"
         },
         {
-          "title": "Beyond Warm Starts: When Does Better Discovery Translate into Better Self-Improvement?",
-          "url": "https://arxiv.org/abs/2612.45398",
-          "publishedDate": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "title": "Beyond Duplicates: A Theoretical Understanding of Why Maintaining Diversity in the Decision Space Matters in MOEAs",
+          "url": "https://arxiv.org/abs/2612.48988",
+          "publishedDate": "Thu, 31 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Evaluating self-improving agents by best-so-far candidates hides whether finite feedback can deploy discoveries or select useful parents. Under exact expressivity parity ($\\mathcalF_{\\mathcalL}=\\mathcalF_0$) across ten multifidelity…",
-          "authors": "Hang Diao, Fan Zhang"
+          "summary": "Multi-objective evolutionary algorithms (MOEAs) maintain diversity in the objective space to obtain a well-distributed approximation of the Pareto front and provide the decision-maker with diverse trade-off solutions. However,…",
+          "authors": "Zeqiong Lv, Shengjie Ren, Zimin Liang, Miqing Li, Chao Qian"
         }
       ]
     },
@@ -228,12 +228,12 @@
       "itemCount": 1,
       "items": [
         {
-          "title": "Preserving Clinical Features: A Critical Review of Biomedical Signal Denoising",
-          "url": "https://arxiv.org/abs/2612.46200",
-          "publishedDate": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "title": "Mechanism-Driven Input-Side Preprocessing for Cross-View Radar Gait Recognition: A Fifteen-Line Ablation and Reproducibility Study",
+          "url": "https://arxiv.org/abs/2612.47538",
+          "publishedDate": "Thu, 31 Dec 2026 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Denoising is a routine preprocessing step for electrocardiogram (ECG) and electroencephalogram (EEG) signals, but higher SNR does not guarantee a diagnostic signal: diagnostic features and noise overlap in time and frequency, and denoising…",
-          "authors": "Khalid Ibrahim, Aysha Almeree, Abdalla Elganbihy, Mohammed Alkrunz, Rizwan Qureshi"
+          "summary": "Cross-view recognition is the weakest protocol in millimeter-wave (mmWave) radar gait identification, whose dominant measurable distortion is geometric: the radial micro-Doppler observation makes a change of viewing angle $\\theta$ scale…",
+          "authors": "Jiongliang Li, Dongping Huang, Peisheng Liang, Guolong Wang, Xinyao Zhou, Kunpeng Wei, Yueliang Li, Wei Wang, Lichun Fan, Pengfei Zhang, Jian Luan"
         }
       ]
     }

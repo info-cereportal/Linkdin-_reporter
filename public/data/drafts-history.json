@@ -1,5 +1,32 @@
 [
   {
+    "generatedAt": "2027-01-01T03:11:38.589Z",
+    "date": "2027-01-01",
+    "topic": "デフォルトモードネットワーク(DMN)",
+    "templateName": "data-driven",
+    "riskScore": 0,
+    "paperTitle": "Toward Default Mode Network Connectivity-Guided Frequency Selection for taVNS in Major Depressive Disorder",
+    "paperLink": "https://arxiv.org/abs/2612.48706",
+    "figureUrl": "https://arxiv.org/html/2612.48706/2612.48706v1/figures/Fig1A_setup.png",
+    "formatted": "これを読んで、脳に対する見方が変わりました。\n\n数字が語る、デフォルトモードネットワーク(DMN)の新事実。\n\n最新の研究がインパクトのあるデータを示しています。\n\n🔬 デフォルトモードネットワーク(DMN) × fNIRS(近赤外分光法)\n\n📊 注目すべきデータ：\n→ Results: Larger baseline deviation from the template was associated with more severe symptoms ($\\rho$ = 0.58, p = 0.011; 95% CI [0.09, 0.87]).\n→ Compared with sham, the candidate frequency was not closer to the template than expected from selecting the best of four frequencies (p = 0.81).\n\nなぜこの数字が重要か。\n\n臨床・精神医学応用において、\n定量的な裏付けのある知見は\n仮説から「科学的事実」への転換点になり得る。\n\n再現性と実用性の両立——\nこの研究はその道筋を明確に示しています。\n\n📄 Toward Default Mode Network Connectivity-Guided Frequency Selection for taVNS in Major Depressive Disorder\n🔗 https://arxiv.org/abs/2612.48706\n\n---\n\n保存して後で読み返す価値がある研究です。いいね＆シェアで広めてください。\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #NeuroAI #DeepLearning",
+    "summaryJP": "デフォルトモードネットワーク(DMN) — 数値で示された新事実（臨床・精神医学応用）",
+    "paperAuthors": "Sarah Alizadeh, José C. García Alanis, Svenja Jule Francke, Dorian Kock, Hamed Nili, Clara Nittel, Alexander von Lühmann, Ina Kluge, Sharmili Edwin Thanarajah, Andreas Jansen, Christoph Mulert, Benjamin Straube, Tilo Kircher, Hamidreza Jamalabadi, Felix P. Bernhard",
+    "publishedDate": "Thu, 31 Dec 2026 00:00:00 -0500",
+    "paperId": "2612.48706",
+    "paperSource": "arxiv",
+    "themeArea": "臨床・精神医学応用",
+    "jpKeywords": [
+      "デフォルトモードネットワーク(DMN)",
+      "fNIRS(近赤外分光法)"
+    ],
+    "abstractExcerpt": "Background: Transcutaneous auricular vagus nerve stimulation (taVNS) is a promising non-invasive intervention for major depressive disorder (MDD). However, stimulation frequencies are typically fixed across patients, despite considerable…",
+    "figureUrls": [
+      "https://arxiv.org/html/2612.48706/2612.48706v1/figures/Fig1A_setup.png",
+      "https://arxiv.org/html/2612.48706/2612.48706v1/figures/panels/Fig1B_mne_brain.png",
+      "https://arxiv.org/html/2612.48706/2612.48706v1/Fig2.png"
+    ]
+  },
+  {
     "generatedAt": "2026-12-31T03:02:31.047Z",
     "date": "2026-12-31",
     "topic": "意識と言語処理",
@@ -1217,35 +1244,5 @@
     ],
     "abstractExcerpt": "Hand movement is a fundamental daily motor behavior. Precision grip and power grip reflect distinct post-stroke recovery stages and neuroplasticity, making their neural mechanisms critical for motor control and neurorehabilitation. This…",
     "figureUrls": []
-  },
-  {
-    "generatedAt": "2026-11-12T03:19:12.358Z",
-    "date": "2026-11-12",
-    "topic": "ブレイン・コンピュータ・インターフェース(BCI)と表現学習",
-    "templateName": "neuro-ai-bridge",
-    "riskScore": 0,
-    "paperTitle": "ScaleBrain: A Scale-Consistent Framework for EEG Foundation Models",
-    "paperLink": "https://arxiv.org/abs/2611.14035",
-    "figureUrl": "https://arxiv.org/html/2611.14035/2611.14035v1/motivation.png",
-    "formatted": "脳科学の「常識」が、また一つ書き換えられました。\n\n脳科学とAI——その境界線が消えつつある。\n\nブレイン・コンピュータ・インターフェース(BCI)と表現学習に関する本研究が、\n両分野を橋渡しする決定的な知見を示しています。\n\n🔬 EEG × ブレイン・コンピュータ・インターフェース(BCI) × 表現学習 × 注意機構\n\n📊 注目すべきデータ：\n→ Extensive evaluations on six public BCI benchmarks against 12 representative baselines show that ScaleBrain achieves the highest mean Balanced Accuracy on five datasets and ranks...\n\n注目すべきは、\n脳の情報処理原理と\n最新のAIアルゴリズムの間に\n驚くほどの類似性が見られること。\n\nBCI・ニューラルインターフェースの知見が\n次世代の計算モデルを設計するヒントになる。\nこの研究はその仮説を強力に支持しています。\n\n神経科学者とAIエンジニア、\n今こそ対話が必要な時です。\n\n📄 ScaleBrain: A Scale-Consistent Framework for EEG Foundation Models\n🔗 https://arxiv.org/abs/2611.14035\n\n---\n\nこの研究の次の展開、あなたはどう予測しますか？\n\n#Neuroscience #BCI #脳科学 #ComputationalNeuroscience #DeepLearning",
-    "summaryJP": "ブレイン・コンピュータ・インターフェース(BCI)と表現学習 — 脳科学とAIをつなぐ研究（BCI・ニューラルインターフェース）",
-    "paperAuthors": "Minyu Zhou, Yajing Wu, Yongqiang Tang, Wang Jia, Wensheng Zhang",
-    "publishedDate": "Wed, 11 Nov 2026 00:00:00 -0500",
-    "paperId": "2611.14035",
-    "paperSource": "arxiv",
-    "themeArea": "BCI・ニューラルインターフェース",
-    "jpKeywords": [
-      "EEG",
-      "ブレイン・コンピュータ・インターフェース(BCI)",
-      "表現学習",
-      "注意機構",
-      "学習"
-    ],
-    "abstractExcerpt": "Foundation models pre-trained on large unlabeled electroencephalography (EEG) corpora have emerged as a transformative paradigm for Brain-Computer Interface (BCI) applications. Recent EEG foundation models have shown that multi-scale…",
-    "figureUrls": [
-      "https://arxiv.org/html/2611.14035/2611.14035v1/motivation.png",
-      "https://arxiv.org/html/2611.14035/2611.14035v1/framework.png",
-      "https://arxiv.org/html/2611.14035/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg=="
-    ]
   }
 ]
