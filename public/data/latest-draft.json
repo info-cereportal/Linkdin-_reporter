@@ -1,27 +1,25 @@
 {
-  "generatedAt": "2027-01-01T03:11:38.589Z",
-  "date": "2027-01-01",
-  "topic": "デフォルトモードネットワーク(DMN)",
-  "templateName": "data-driven",
+  "generatedAt": "2027-01-02T02:54:48.646Z",
+  "date": "2027-01-02",
+  "topic": "コネクトーム",
+  "templateName": "three-insights",
   "riskScore": 0,
-  "paperTitle": "Toward Default Mode Network Connectivity-Guided Frequency Selection for taVNS in Major Depressive Disorder",
-  "paperLink": "https://arxiv.org/abs/2612.48706",
-  "figureUrl": "https://arxiv.org/html/2612.48706/2612.48706v1/figures/Fig1A_setup.png",
-  "formatted": "これを読んで、脳に対する見方が変わりました。\n\n数字が語る、デフォルトモードネットワーク(DMN)の新事実。\n\n最新の研究がインパクトのあるデータを示しています。\n\n🔬 デフォルトモードネットワーク(DMN) × fNIRS(近赤外分光法)\n\n📊 注目すべきデータ：\n→ Results: Larger baseline deviation from the template was associated with more severe symptoms ($\\rho$ = 0.58, p = 0.011; 95% CI [0.09, 0.87]).\n→ Compared with sham, the candidate frequency was not closer to the template than expected from selecting the best of four frequencies (p = 0.81).\n\nなぜこの数字が重要か。\n\n臨床・精神医学応用において、\n定量的な裏付けのある知見は\n仮説から「科学的事実」への転換点になり得る。\n\n再現性と実用性の両立——\nこの研究はその道筋を明確に示しています。\n\n📄 Toward Default Mode Network Connectivity-Guided Frequency Selection for taVNS in Major Depressive Disorder\n🔗 https://arxiv.org/abs/2612.48706\n\n---\n\n保存して後で読み返す価値がある研究です。いいね＆シェアで広めてください。\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #NeuroAI #DeepLearning",
-  "summaryJP": "デフォルトモードネットワーク(DMN) — 数値で示された新事実（臨床・精神医学応用）",
-  "paperAuthors": "Sarah Alizadeh, José C. García Alanis, Svenja Jule Francke, Dorian Kock, Hamed Nili, Clara Nittel, Alexander von Lühmann, Ina Kluge, Sharmili Edwin Thanarajah, Andreas Jansen, Christoph Mulert, Benjamin Straube, Tilo Kircher, Hamidreza Jamalabadi, Felix P. Bernhard",
-  "publishedDate": "Thu, 31 Dec 2026 00:00:00 -0500",
-  "paperId": "2612.48706",
+  "paperTitle": "How far the wiring goes: added connections carry most of the inborn behavior in a 302-neuron model of C. elegans",
+  "paperLink": "https://arxiv.org/abs/2612.50854",
+  "figureUrl": "https://arxiv.org/html/2612.50854/2612.50854v1/fig4_movement.png",
+  "formatted": "脳科学の「常識」が、また一つ書き換えられました。\n\nこの研究から得られる3つの重要な示唆。\n\nコネクトームの最新成果を整理しました。\n\n🔬 コネクトーム\n\n📊 注目すべきデータ：\n→ With 42 connections that we added by hand, which we call lines and which supply 79 to 95% of the drive to the five command cell types, 15 abilities meet their marks on at least 17...\n\n①【方法論の革新】\nこの研究が採用したアプローチ自体が、\nコネクトミクス・回路解析の今後の標準になり得る。\n\n②【分野横断の波及効果】\n神経科学に留まらず、\nAI設計やデータサイエンスへの応用可能性が高い。\n\n③【未解決の問い】\nこの成果が新たに投げかける問いにも注目すべき。\n次のブレイクスルーの種はここにある。\n\n📄 How far the wiring goes: added connections carry most of the inborn behavior in a 302-neuron model of C. elegans\n🔗 https://arxiv.org/abs/2612.50854\n\n---\n\n保存して後で読み返す価値がある研究です。いいね＆シェアで広めてください。\n\n#Neuroscience #脳科学 #ComputationalNeuroscience #DeepLearning #神経科学",
+  "summaryJP": "コネクトーム — 注目すべき3つの示唆（コネクトミクス・回路解析）",
+  "paperAuthors": "Frank E. Bobe III",
+  "publishedDate": "Fri, 01 Jan 2027 00:00:00 -0500",
+  "paperId": "2612.50854",
   "paperSource": "arxiv",
-  "themeArea": "臨床・精神医学応用",
+  "themeArea": "コネクトミクス・回路解析",
   "jpKeywords": [
-    "デフォルトモードネットワーク(DMN)",
-    "fNIRS(近赤外分光法)"
+    "コネクトーム"
   ],
-  "abstractExcerpt": "Background: Transcutaneous auricular vagus nerve stimulation (taVNS) is a promising non-invasive intervention for major depressive disorder (MDD). However, stimulation frequencies are typically fixed across patients, despite considerable…",
+  "abstractExcerpt": "The roundworm C. elegans has 302 neurons and a published wiring map. We ask how much inborn behavior a simulated worm gets from that map. We wired a 302-neuron network from the adult connectome, put it in a two-dimensional body on a…",
   "figureUrls": [
-    "https://arxiv.org/html/2612.48706/2612.48706v1/figures/Fig1A_setup.png",
-    "https://arxiv.org/html/2612.48706/2612.48706v1/figures/panels/Fig1B_mne_brain.png",
-    "https://arxiv.org/html/2612.48706/2612.48706v1/Fig2.png"
+    "https://arxiv.org/html/2612.50854/2612.50854v1/fig4_movement.png",
+    "https://arxiv.org/html/2612.50854/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg=="
   ]
 }

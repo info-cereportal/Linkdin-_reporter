@@ -1,59 +1,51 @@
 {
-  "generatedAt": "2027-01-01T03:11:39.222Z",
+  "generatedAt": "2027-01-02T02:54:49.238Z",
   "schemaVersion": 1,
   "categories": {
     "papers": {
       "label": "最新論文",
       "sublabel": "rss.arxiv.org",
-      "itemCount": 6,
+      "itemCount": 5,
       "items": [
         {
-          "title": "Towards Sex and Gender Equity in Brain Foundation Models: Going Beyond Data Balance",
-          "url": "https://arxiv.org/abs/2612.47243",
-          "publishedDate": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "title": "Should I Drill or Should I Scan? Optimal Visual Search Strategies in Volumetric Medical Images",
+          "url": "https://arxiv.org/abs/2612.49638",
+          "publishedDate": "Fri, 01 Jan 2027 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Brain foundation models (BFMs) learn general representations of brain structure and function from vast collections of scans and recordings. By design, a single BFM serves as the backbone of numerous scientific and clinical applications.…",
-          "authors": "Karim Jerbi, Vanessa Hadid, Maroussia Lévesque, Islem Rekik, Tegan Maharaj, Robert-Paul Juster"
+          "summary": "Radiologists search through volumetric stacks of image slices for signs of disease. Because reading time is limited, radiologists develop efficient strategies. They scroll through slices while maintaining gaze (drilling), make multiple eye…",
+          "authors": "Anqi Zhang, Miguel P. Eckstein"
         },
         {
-          "title": "Discrimination-guided experiments reveal hidden differences among competing models of human visual cortex",
-          "url": "https://arxiv.org/abs/2612.48753",
-          "publishedDate": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "title": "Stiffness and sloppiness in simple information theoretic optimization problems",
+          "url": "https://arxiv.org/abs/2612.50521",
+          "publishedDate": "Fri, 01 Jan 2027 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Deep neural networks have emerged as powerful models of human cortical representation, and comparing their predictions with brain responses promises to reveal the computational principles underlying neural processing. However, even vastly…",
-          "authors": "Johannes Roth, Josefine Zerbe, Heiko H. Schütt, Colin Conwell, Nikolaus Kriegeskorte, Martin N. Hebart, Tal Golan"
+          "summary": "It is an old idea that the brain encodes sensory data to maximize information transmission with limited resources. Simple examples include matching the correlations of multidimensional signals or the probability distribution of a single…",
+          "authors": "William Bialek, Stephanie E. Palmer"
         },
         {
-          "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
-          "url": "https://arxiv.org/abs/2612.49156",
-          "publishedDate": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "title": "Reusable skills for EEG analysis with AI agents",
+          "url": "https://arxiv.org/abs/2612.50781",
+          "publishedDate": "Fri, 01 Jan 2027 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning…",
-          "authors": "Mu Nan, Changmin Chen, Chenghan Xie, Yujie Sun, Yiheng Zhang, Chunfeng Song, Michael Häusser, Zhiguo Zhang, He Cui, Andrew F. Luo"
+          "summary": "AI agents can write and run electroencephalography (EEG) analyses, but a plausible result can hide a wrong event code, time window or averaging rule. We present Automated EEG Analysis, an open library of reusable skills and recipes that…",
+          "authors": "Dengzhe Hou"
         },
         {
-          "title": "Modelling upper-limb task-space motion trajectories via elliptic paths and dynamical-system-generated velocity profiles",
-          "url": "https://arxiv.org/abs/2612.48288",
-          "publishedDate": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "title": "How far the wiring goes: added connections carry most of the inborn behavior in a 302-neuron model of C. elegans",
+          "url": "https://arxiv.org/abs/2612.50854",
+          "publishedDate": "Fri, 01 Jan 2027 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "We present a novel model for human upper-limb movements in 3D task-space. Its suitability is demonstrated in an easily reproducible center-out task of transporting an object over a table, providing an averaged positional precision of about…",
-          "authors": "Tim Sziburis, Susanne Blex, Tobias Glasmachers, Ioannis Iossifidis"
+          "summary": "The roundworm C. elegans has 302 neurons and a published wiring map. We ask how much inborn behavior a simulated worm gets from that map. We wired a 302-neuron network from the adult connectome, put it in a two-dimensional body on a…",
+          "authors": "Frank E. Bobe III"
         },
         {
-          "title": "Toward Default Mode Network Connectivity-Guided Frequency Selection for taVNS in Major Depressive Disorder",
-          "url": "https://arxiv.org/abs/2612.48706",
-          "publishedDate": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "title": "A single inference process underlies the behavior and neural circuits of working memory",
+          "url": "https://arxiv.org/abs/2611.22054",
+          "publishedDate": "Fri, 01 Jan 2027 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Background: Transcutaneous auricular vagus nerve stimulation (taVNS) is a promising non-invasive intervention for major depressive disorder (MDD). However, stimulation frequencies are typically fixed across patients, despite considerable…",
-          "authors": "Sarah Alizadeh, José C. García Alanis, Svenja Jule Francke, Dorian Kock, Hamed Nili, Clara Nittel, Alexander von Lühmann, Ina Kluge, Sharmili Edwin Thanarajah, Andreas Jansen, Christoph Mulert, Benjamin Straube, Tilo Kircher, Hamidreza Jamalabadi, Felix P. Bernhard"
-        },
-        {
-          "title": "MtReNIRS: A Self-Supervised Foundation Model for Transferable Neurovascular Representations",
-          "url": "https://arxiv.org/abs/2610.36159",
-          "publishedDate": "Thu, 31 Dec 2026 00:00:00 -0500",
-          "source": "arxiv.org",
-          "summary": "Functional near-infrared spectroscopy (fNIRS) offers a promising approach for monitoring the hemodynamic correlates of neural activity in naturalistic settings. However, existing modeling methods for fNIRS are largely confined to…",
-          "authors": "Tony Chae, Kleanthis Avramidis, Dimitra Emmanouilidou, Ivan J. Tashev"
+          "summary": "Working memory holds past inputs online for future behavior. Despite decades of research, accounts of working memory remain divided across levels of analysis, with long-standing debates on whether its capacity reflects discrete slots or…",
+          "authors": "Dongyu Gong, Mario Belledonne, Ilker Yildirim"
         }
       ]
     },
@@ -118,6 +110,38 @@
       "itemCount": 6,
       "items": [
         {
+          "title": "A natural molecule could help you lose weight without losing the joy of eating",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261218221253.htm",
+          "publishedDate": "Fri, 01 Jan 2027 20:02:57 EST",
+          "source": "sciencedaily.com",
+          "summary": "Researchers have uncovered a previously unknown appetite-regulating system that could lead to weight-loss drugs with fewer side effects than Ozempic and Wegovy. A naturally occurring peptide called BRP3 helped obese mice lose 10% of their…",
+          "authors": ""
+        },
+        {
+          "title": "A natural compound in green tea may help build muscle and fight fat",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261218221248.htm",
+          "publishedDate": "Fri, 01 Jan 2027 10:05:26 EST",
+          "source": "sciencedaily.com",
+          "summary": "Scientists have discovered that a powerful compound in green tea may activate a hidden gut-brain signaling pathway that regulates metabolism, appetite, and muscle growth. Animal experiments suggest this mechanism could help control blood…",
+          "authors": ""
+        },
+        {
+          "title": "Avoiding these three risk factors could mean living 13 more years without dementia",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215075928.htm",
+          "publishedDate": "Fri, 01 Jan 2027 09:34:43 EST",
+          "source": "sciencedaily.com",
+          "summary": "People who avoided three major risk factors in midlife (high blood pressure, diabetes, and smoking) lived nearly 13 years longer without dementia than those with all three. The findings suggest that protecting cardiovascular health could…",
+          "authors": ""
+        },
+        {
+          "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+          "publishedDate": "Fri, 01 Jan 2027 07:53:41 EST",
+          "source": "sciencedaily.com",
+          "summary": "Scientists have identified two types of brain cells with altered gene activity in people with depression, revealing disruptions in systems that regulate mood, stress, and inflammation. The breakthrough could open the door to an entirely…",
+          "authors": ""
+        },
+        {
           "title": "Scientists identify nearly 500 chemicals in pesticides that may increase breast cancer risk",
           "url": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm",
           "publishedDate": "Thu, 31 Dec 2026 12:11:49 EST",
@@ -132,38 +156,6 @@
           "source": "sciencedaily.com",
           "summary": "Tiny tumor-on-a-chip models have revealed that two genetically similar cancers use surprisingly different strategies to secure their blood supply. The discovery exposes a hidden dependency in a rare kidney cancer that could point to new…",
           "authors": ""
-        },
-        {
-          "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
-          "publishedDate": "Thu, 31 Dec 2026 05:27:35 EST",
-          "source": "sciencedaily.com",
-          "summary": "Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties. The discovery could unlock sustainable production of valuable natural compounds that have long been…",
-          "authors": ""
-        },
-        {
-          "title": "3 trends to watch in trust in science",
-          "url": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/?utm_campaign=rss",
-          "publishedDate": "Thu, 31 Dec 2026 09:30:00 +0000",
-          "source": "statnews.com",
-          "summary": "The year ahead will provide clues to whether efforts to restore trust in science and public health are paying off",
-          "authors": "Nicholas Florko"
-        },
-        {
-          "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
-          "publishedDate": "Wed, 30 Dec 2026 23:05:50 EST",
-          "source": "sciencedaily.com",
-          "summary": "Scientists have discovered rare DNA molecules capable of identifying elusive “zombie cells” linked to aging and numerous diseases. The breakthrough in mouse cells could pave the way for therapies that selectively target these problematic…",
-          "authors": ""
-        },
-        {
-          "title": "The secret to exercise’s brain-protecting power may be hiding in your blood",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
-          "publishedDate": "Wed, 30 Dec 2026 11:10:10 EST",
-          "source": "sciencedaily.com",
-          "summary": "Scientists have discovered that exercise enriches tiny circulating particles with a muscle-produced protein that helps protect memory. These particles improved memory in aging mice and prevented Alzheimer’s-related memory deficits in…",
-          "authors": ""
         }
       ]
     },
@@ -173,52 +165,52 @@
       "itemCount": 6,
       "items": [
         {
-          "title": "Synchronous Cooperation of Optimizers: A method-agnostic framework for hybridizing population-based optimization methods",
-          "url": "https://arxiv.org/abs/2612.47271",
-          "publishedDate": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "title": "Spiking Encoder-Only Active Inference: Dynamic Control through Neuromorphic Joint-Embedding Learning",
+          "url": "https://arxiv.org/abs/2612.49355",
+          "publishedDate": "Fri, 01 Jan 2027 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Most hybrid metaheuristics are tailored to specific optimization method combinations. In this paper we study Synchronous Cooperation of Optimizers (SynCO), a novel parameter-free scheme implemented as part of the Python library Indago,…",
-          "authors": "Sini\\vsa Dru\\vzeta"
+          "summary": "In this work, we develop and study a novel instantiation of active inference in the context of neuromorphic computing; concretely, we propose the framework for what we call spiking active inference (Sp-AIF). Our computational formulation…",
+          "authors": "Viet Dung Nguyen, Alexander Ororbia"
         },
         {
-          "title": "StreamDNA: Zero-Retrain Scaling, Activity-Normalized Plasticity, and Event-Driven Metabolic Digital Phylogeny from a 1-KB Two-Cell Genome",
-          "url": "https://arxiv.org/abs/2612.47639",
-          "publishedDate": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "title": "Transferring tuned configurations of continuous metaheuristics to subset selection: a parameter-swap study on maximum coverage",
+          "url": "https://arxiv.org/abs/2612.49547",
+          "publishedDate": "Fri, 01 Jan 2027 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Can an evolved local learning rule transfer to larger networks and unfamiliar bodies without retraining? We study five generations of StreamDNA using three evolutionary seeds per arm. Widening a frozen 2,560-byte rule from 64 to 2,048…",
-          "authors": "Yaonan Qu"
+          "summary": "Continuous metaheuristics can solve subset-selection problems by decoding a real-valued vector into a subset, but their parameters are often tuned on continuous benchmark functions. How well such configurations transfer, and which…",
+          "authors": "Piotr Urbańczyk, Aleksandra Urbańczyk"
         },
         {
-          "title": "Effect of genuine diversity-driven multiobjectivisation of individual-level operator selection in single-objective SHADE",
-          "url": "https://arxiv.org/abs/2612.47740",
-          "publishedDate": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "title": "A Tight Runtime Lower Bound for the GSEMO on LOTZ",
+          "url": "https://arxiv.org/abs/2612.50047",
+          "publishedDate": "Fri, 01 Jan 2027 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Differential Evolution algorithms are susceptible to premature population convergence due to loss of diversity. Although adaptive operator selection can mitigate this issue, balancing fitness improvement and diversity preservation remains…",
-          "authors": "M\\uad\\ualina Andreea Mitran-Ene, Daniela Zaharie, Fabio Caraffini, Anna V. Kononova"
+          "summary": "The GSEMO is one of the most extensively studied algorithms in the theory of multi-objective evolutionary computation. For the classic LeadingOnesTrailingZeros (LOTZ) benchmark, an $O(n^3)$ upper bound on the expected runtime of the GSEMO…",
+          "authors": "Mingfeng Li, Songpan Gao, Weijie Zheng, Benjamin Doerr"
         },
         {
-          "title": "Quantum-Inspired Optimization for Heterogeneous Drone Swarm Allocation in Complex Mountainous Terrain",
-          "url": "https://arxiv.org/abs/2612.48063",
-          "publishedDate": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "title": "The Language Model Proposes, the Swarm Refines: Automated Design of Optimization Algorithms",
+          "url": "https://arxiv.org/abs/2612.50818",
+          "publishedDate": "Fri, 01 Jan 2027 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Coordinated deployment of heterogeneous uncrewed aerial vehicle (UAV) swarms for suppression of enemy air defenses (SEAD) requires solving two tightly coupled problems: generating terrain-masked flight trajectories through mountainous…",
-          "authors": "Anoop A, Aditya Singh, Abhishek Chopra, Rut Lineswala, Kandula Eswara Sai Kumar"
+          "summary": "Language models can write optimization algorithms, but in the usual loop every change costs a call. We present SwarmRefine, which separates writing from refining: the model only proposes algorithms, and a swarm of agents---programs with no…",
+          "authors": "Camilo Chacón Sartori"
         },
         {
-          "title": "Fully asynchronous simulation of sparse spiking networks",
-          "url": "https://arxiv.org/abs/2612.48624",
-          "publishedDate": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "title": "ReflexNN: A Neural Architecture for Editable Memory and Procedural Control",
+          "url": "https://arxiv.org/abs/2612.50852",
+          "publishedDate": "Fri, 01 Jan 2027 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Conventional Spiking Neural Network (SNN) simulators use a globally synchronised, time-stepped execution model: neuron states advance in discrete time steps, after which spikes generated during the step are communicated to all connected…",
-          "authors": "Leo Nguyen, Francisco Ferreira Ruiz, Anand Subramoney"
+          "summary": "A correction to one memory can change the next instruction and, through it, an entire computation. We propose ReflexNN, a neural architecture that makes this dependence explicit. A sparse recurrent network retrieves symbols and their…",
+          "authors": "Hailong Jiang"
         },
         {
-          "title": "Beyond Duplicates: A Theoretical Understanding of Why Maintaining Diversity in the Decision Space Matters in MOEAs",
-          "url": "https://arxiv.org/abs/2612.48988",
-          "publishedDate": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "title": "Test functions with controlled locality via heterogeneous fixed-depth recursive space-filling orderings for multiobjective structural bias",
+          "url": "https://arxiv.org/abs/2612.51067",
+          "publishedDate": "Fri, 01 Jan 2027 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Multi-objective evolutionary algorithms (MOEAs) maintain diversity in the objective space to obtain a well-distributed approximation of the Pareto front and provide the decision-maker with diverse trade-off solutions. However,…",
-          "authors": "Zeqiong Lv, Shengjie Ren, Zimin Liang, Miqing Li, Chao Qian"
+          "summary": "Structural bias in multiobjective optimisation describes systematic nonuniformity in decision-space sampling that originates from the optimisation algorithm rather than the objective functions. Existing tests rely on deliberately…",
+          "authors": "Jakub K\\rudela, Niki van Stein, Anna V. Kononova"
         }
       ]
     },
@@ -228,12 +220,12 @@
       "itemCount": 1,
       "items": [
         {
-          "title": "Mechanism-Driven Input-Side Preprocessing for Cross-View Radar Gait Recognition: A Fifteen-Line Ablation and Reproducibility Study",
-          "url": "https://arxiv.org/abs/2612.47538",
-          "publishedDate": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "title": "ICA-Based Massive Grant-Free Access Design Under Imperfect Synchronization",
+          "url": "https://arxiv.org/abs/2612.49960",
+          "publishedDate": "Fri, 01 Jan 2027 00:00:00 -0500",
           "source": "arxiv.org",
-          "summary": "Cross-view recognition is the weakest protocol in millimeter-wave (mmWave) radar gait identification, whose dominant measurable distortion is geometric: the radial micro-Doppler observation makes a change of viewing angle $\\theta$ scale…",
-          "authors": "Jiongliang Li, Dongping Huang, Peisheng Liang, Guolong Wang, Xinyao Zhou, Kunpeng Wei, Yueliang Li, Wei Wang, Lichun Fan, Pengfei Zhang, Jian Luan"
+          "summary": "This paper investigates a grant-free non-orthogonal multiple access (GF-NOMA) system in the presence of both timing offsets (TOs) and carrier frequency offsets (CFOs). To mitigate the effects of these offsets, we propose a receiver…",
+          "authors": "Takanori Hara"
         }
       ]
     }
